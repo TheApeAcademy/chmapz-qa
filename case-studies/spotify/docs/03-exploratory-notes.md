@@ -22,3 +22,4 @@ Charter: find out what a developer app can do, what limits apply, what mode it r
 
 ## Candidate test cases (feeds 04-test-cases.md)
 - 
+| - | Skip 6 times in a row | Skips freely | Blocked after 6, message shown | Android | screenshot: skip-limit.png |
