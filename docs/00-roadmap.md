@@ -36,3 +36,8 @@ Rule: Playwright + TypeScript stays the main tool. Everything below produces evi
 
 ## Phase 5: Ship
 - GitHub Actions running Playwright + API tests, HTML report, release report, README, 6 CV bullets with real numbers
+
+## Updates 2026-12-02
+- Phase 1.5 (new): Selenium + Cucumber moved up to right after Phase 1 (API). Use selenium-webdriver and cucumber-js in TypeScript on Champzz login, 3 Gherkin scenarios. No Java unless a posting demands it. Reason: Selenium is in Ayesa's Madrid posting and a friend in a QA group says it is in demand.
+- Team workflow track (runs through all phases): GitHub Issues for every bug and test task, feature branches + pull requests with a self-review checklist, Jira free project with 2-week sprints, daily standup note, retro doc, definition of done. Ask a friend to review one PR. Add a "How I work" section to the README. Reason: solo projects do not prove teamwork, and employers ask for it.
+- P1 security tests on Champzz remain the launch gate.
