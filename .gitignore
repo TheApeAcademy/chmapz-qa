@@ -6,3 +6,11 @@ node_modules/
 /blob-report/
 /playwright/.cache/
 /playwright/.auth/
+
+.env
+playwright/.auth/
+node_modules/
+test-results/
+playwright-report/
+
+case-studies/spotify/.env
