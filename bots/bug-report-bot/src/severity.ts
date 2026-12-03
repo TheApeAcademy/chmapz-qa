@@ -117,7 +117,7 @@ export function triageHints(f: Failure): TriageHint[] {
     hints.push({ id: "timeout-waiting", likelyType: "Unknown", text: `The test ran out of time${f.waitingFor ? ` waiting for ${f.waitingFor}` : ""}. Check whether that element still exists on the page the test is on, before raising timeouts.` });
   }
   if (f.matcher === "toHaveURL") {
-    hints.push({ id: "navigation", likelyType: "Unknown", text: "Navigation ended on a different URL than expected. Check the redirect rules for this flow. If the destination differs between runs, treat it as flaky and measure it (flaky-test-hunter)." });
+    hints.push({ id: "navigation", likelyType: "Unknown", text: "Navigation ended on a different URL than expected. Check the redirect rules for this flow. If the destination differs between runs, treat it as flaky and measure it over repeated runs (--repeat-each)." });
   }
   if (differsOnlyInCase(stripQuotes(f.expected), stripQuotes(f.received))) {
     hints.push({ id: "case-only", likelyType: "Test", text: "Expected and actual text differ only in letter case. Confirm whether the copy or design changed on purpose." });

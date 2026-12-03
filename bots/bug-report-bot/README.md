@@ -114,6 +114,6 @@ npm run typecheck
 - Does not classify product vs test vs environment defects. Hints are pattern matches, not diagnosis.
 - Severity rules are keyword based. Titles that do not describe what the test protects get the default (Medium).
 - Steps are only as good as the report: without `test.step` and with a changed spec file, only the few lines in the error's code frame are available.
-- One report file per run. Merging several runs is the job of [flaky-test-hunter](../flaky-test-hunter/).
+- One report file per run; it does not compare runs or detect flaky tests.
 - Links inside `issues.json` bodies are relative to the output folder; they will not resolve inside a GitHub issue.
 - Does not post issues, read traces or open screenshots.
