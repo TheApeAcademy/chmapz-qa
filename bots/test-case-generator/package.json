@@ -1,0 +1,27 @@
+{
+  "name": "test-case-generator",
+  "version": "1.0.0",
+  "description": "Generates test cases from a structured feature spec with equivalence partitioning, boundary values, decision tables, pairwise and role matrices.",
+  "type": "module",
+  "private": true,
+  "bin": {
+    "test-case-generator": "src/cli.ts"
+  },
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "start": "node src/cli.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "demo": "node src/cli.ts demo/champzz-signup.yaml --out demo/output/champzz-signup --playwright && node src/cli.ts demo/spotify-playlist-rename.yaml --out demo/output/spotify-playlist-rename"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "yaml": "^2.9.1"
+  }
+}

@@ -1,0 +1,8 @@
+2026-12-03: demo/output/champzz-signup/champzz-signup.spec.ts copied into a scratch folder with @playwright/test 1.63.0 installed.
+No browser was opened and no site was contacted: every case is test.fixme.
+
+$ npx playwright test --list | tail -1
+Total: 71 tests in 1 file
+
+$ npx playwright test --reporter=line | tail -1
+  71 skipped

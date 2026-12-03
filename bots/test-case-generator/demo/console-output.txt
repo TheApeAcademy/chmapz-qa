@@ -1,0 +1,5 @@
+Champzz adult sign-up (/signup): 71 cases (EP 33, BVA 22, DT 7, PW 9, ROLE 0); 2 questions for the owner -> demo/output/champzz-signup
+  pairwise "Sign-up environments": 9 rows instead of 36
+  decision table "Sign-up outcome": 16 combinations, 2 gaps, 0 conflicts, 0 unreachable rules
+Spotify playlist rename and description: 47 cases (EP 11, BVA 12, DT 0, PW 16, ROLE 8); 9 questions for the owner -> demo/output/spotify-playlist-rename
+  pairwise "Rename across clients": 16 rows instead of 96

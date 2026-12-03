@@ -1,0 +1,72 @@
+id,technique,area,title,input,value,expected,valid,priority
+CHZ-SU-EP-001,EP,Your name,typical valid value,"""Ada␣Okafor"" (10 chars)",Ada Okafor,Accepted,true,P1
+CHZ-SU-EP-002,EP,Your name,empty (required),""""" (empty)",,"Rejected: ""Please enter your name.""",false,P2
+CHZ-SU-EP-003,EP,Your name,spaces only,"""␣␣␣"" (3 chars)","   ","Rejected: ""Please enter your name.""",false,P2
+CHZ-SU-EP-004,EP,Your name,valid value with surrounding spaces,"""␣␣Ada␣Okafor␣␣"" (14 chars)","  Ada Okafor  ",Accepted,true,P1
+CHZ-SU-EP-005,EP,Your name,far below the minimum length,"""A"" (1 char)",A,"Rejected: ""Please enter your name.""",false,P2
+CHZ-SU-EP-006,EP,Your name,far above the maximum length,"""AdaokfrAdaok…"" (130 chars)",AdaokfrAdaokfrAdaokfrAdaokfrAdaokfrAdaokfrAdaokfrAdaokfrAdaokfrAdaokfrAdaokfrAdaokfrAdaokfrAdaokfrAdaokfrAdaokfrAdaokfrAdaokfrAdao,Rejected (too long),false,P2
+CHZ-SU-EP-007,EP,Username,typical valid value,"""qa_ada.01"" (9 chars)",qa_ada.01,Accepted,true,P1
+CHZ-SU-EP-008,EP,Username,empty (required),""""" (empty)",,"Rejected: ""Usernames are 3 to 24 letters, numbers, dots or underscores.""",false,P2
+CHZ-SU-EP-009,EP,Username,spaces only,"""␣␣␣"" (3 chars)","   ","Rejected: ""Usernames are 3 to 24 letters, numbers, dots or underscores.""",false,P2
+CHZ-SU-EP-010,EP,Username,valid value with surrounding spaces,"""␣␣qa_ada.01␣␣"" (13 chars)","  qa_ada.01  ",Accepted,true,P1
+CHZ-SU-EP-011,EP,Username,upper-case letters (lower-cased before checking),"""QA_ADA.01"" (9 chars)",QA_ADA.01,Accepted,true,P1
+CHZ-SU-EP-012,EP,Username,"character not allowed (""-"")","""qa_a-a.01"" (9 chars)",qa_a-a.01,"Rejected: ""Usernames are 3 to 24 letters, numbers, dots or underscores.""",false,P2
+CHZ-SU-EP-013,EP,Username,far below the minimum length,"""q"" (1 char)",q,"Rejected: ""Usernames are 3 to 24 letters, numbers, dots or underscores.""",false,P2
+CHZ-SU-EP-014,EP,Username,far above the maximum length,"""qa_user.0123…"" (34 chars)",qa_user.0123456789qa_user.01234567,"Rejected: ""Usernames are 3 to 24 letters, numbers, dots or underscores.""",false,P2
+CHZ-SU-EP-015,EP,Username,space inside (not removed by trim),"""qa␣ada"" (6 chars)",qa ada,"Rejected: ""Usernames are 3 to 24 letters, numbers, dots or underscores.""",false,P2
+CHZ-SU-EP-016,EP,Username,non-ASCII letter,"""qa_adé"" (6 chars)",qa_adé,"Rejected: ""Usernames are 3 to 24 letters, numbers, dots or underscores.""",false,P2
+CHZ-SU-EP-017,EP,Email (optional),valid address,"""qa.ada@example.org"" (18 chars)",qa.ada@example.org,Accepted,true,P1
+CHZ-SU-EP-018,EP,Email (optional),empty (optional),""""" (empty)",,Accepted,true,P1
+CHZ-SU-EP-019,EP,Email (optional),no @,"""qa.user.example.com"" (19 chars)",qa.user.example.com,"Rejected: ""Please enter a valid email.""",false,P2
+CHZ-SU-EP-020,EP,Email (optional),nothing before @,"""@example.com"" (12 chars)",@example.com,"Rejected: ""Please enter a valid email.""",false,P2
+CHZ-SU-EP-021,EP,Email (optional),nothing after @,"""qa.user@"" (8 chars)",qa.user@,"Rejected: ""Please enter a valid email.""",false,P2
+CHZ-SU-EP-022,EP,Email (optional),no top-level domain,"""qa.user@example"" (15 chars)",qa.user@example,"Rejected: ""Please enter a valid email.""",false,P2
+CHZ-SU-EP-023,EP,Email (optional),space inside,"""qa␣user@example.com"" (19 chars)",qa user@example.com,"Rejected: ""Please enter a valid email.""",false,P2
+CHZ-SU-EP-024,EP,Password,typical valid value,"""correct-horse-battery"" (21 chars)",correct-horse-battery,Accepted,true,P1
+CHZ-SU-EP-025,EP,Password,empty (required),""""" (empty)",,"Rejected: ""Use at least 8 characters.""",false,P2
+CHZ-SU-EP-026,EP,Password,spaces only (not trimmed),"""␣␣␣␣␣␣␣␣"" (8 chars)","        ",Accepted,true,P1
+CHZ-SU-EP-027,EP,Password,far below the minimum length,"""P"" (1 char)",P,"Rejected: ""Use at least 8 characters.""",false,P2
+CHZ-SU-EP-028,EP,Password,far above the maximum length,"""Pa55word!Pa5…"" (138 chars)",Pa55word!Pa55word!Pa55word!Pa55word!Pa55word!Pa55word!Pa55word!Pa55word!Pa55word!Pa55word!Pa55word!Pa55word!Pa55word!Pa55word!Pa55word!Pa5,Rejected (too long),false,P2
+CHZ-SU-EP-029,EP,next (hidden redirect target),none,""""" (empty)",,Accepted; after sign-up goes to /onboarding,true,P1
+CHZ-SU-EP-030,EP,next (hidden redirect target),same-site path,"""/clubs"" (6 chars)",/clubs,Accepted; after sign-up goes to /clubs,true,P1
+CHZ-SU-EP-031,EP,next (hidden redirect target),protocol-relative URL (open redirect attempt),"""//evil.example"" (14 chars)",//evil.example,"Ignored; goes to /onboarding, never to evil.example",true,P1
+CHZ-SU-EP-032,EP,next (hidden redirect target),backslash trick,"""/\evil.example"" (14 chars)",/\evil.example,Ignored; goes to /onboarding,true,P1
+CHZ-SU-EP-033,EP,next (hidden redirect target),absolute URL,"""https://evil.example/"" (21 chars)",https://evil.example/,Ignored; goes to /onboarding,true,P1
+CHZ-SU-BVA-001,BVA,Your name,length 1 (just below minimum),"""A"" (1 char)",A,"Rejected: ""Please enter your name.""",false,P2
+CHZ-SU-BVA-002,BVA,Your name,length 2 (at minimum),"""Ad"" (2 chars)",Ad,Accepted,true,P2
+CHZ-SU-BVA-003,BVA,Your name,length 3 (just above minimum),"""Ada"" (3 chars)",Ada,Accepted,true,P2
+CHZ-SU-BVA-004,BVA,Your name,length 119 (just below maximum),"""AdaokfrAdaok…"" (119 chars)",AdaokfrAdaokfrAdaokfrAdaokfrAdaokfrAdaokfrAdaokfrAdaokfrAdaokfrAdaokfrAdaokfrAdaokfrAdaokfrAdaokfrAdaokfrAdaokfrAdaokfr,Accepted,true,P2
+CHZ-SU-BVA-005,BVA,Your name,length 120 (at maximum),"""AdaokfrAdaok…"" (120 chars)",AdaokfrAdaokfrAdaokfrAdaokfrAdaokfrAdaokfrAdaokfrAdaokfrAdaokfrAdaokfrAdaokfrAdaokfrAdaokfrAdaokfrAdaokfrAdaokfrAdaokfrA,Accepted,true,P2
+CHZ-SU-BVA-006,BVA,Your name,length 121 (just above maximum),"""AdaokfrAdaok…"" (121 chars)",AdaokfrAdaokfrAdaokfrAdaokfrAdaokfrAdaokfrAdaokfrAdaokfrAdaokfrAdaokfrAdaokfrAdaokfrAdaokfrAdaokfrAdaokfrAdaokfrAdaokfrAd,Rejected (too long),false,P2
+CHZ-SU-BVA-007,BVA,Your name,"length 2 after trimming, 4 before","""␣Ad␣"" (4 chars)"," Ad ",Accepted,true,P2
+CHZ-SU-BVA-008,BVA,Your name,"length 1 after trimming, 3 before","""␣A␣"" (3 chars)"," A ","Rejected: ""Please enter your name.""",false,P2
+CHZ-SU-BVA-009,BVA,Username,length 2 (just below minimum),"""qa"" (2 chars)",qa,"Rejected: ""Usernames are 3 to 24 letters, numbers, dots or underscores.""",false,P2
+CHZ-SU-BVA-010,BVA,Username,length 3 (at minimum),"""qa_"" (3 chars)",qa_,Accepted,true,P2
+CHZ-SU-BVA-011,BVA,Username,length 4 (just above minimum),"""qa_u"" (4 chars)",qa_u,Accepted,true,P2
+CHZ-SU-BVA-012,BVA,Username,length 23 (just below maximum),"""qa_user.0123456789qa_us"" (23 chars)",qa_user.0123456789qa_us,Accepted,true,P2
+CHZ-SU-BVA-013,BVA,Username,length 24 (at maximum),"""qa_user.0123456789qa_use"" (24 chars)",qa_user.0123456789qa_use,Accepted,true,P2
+CHZ-SU-BVA-014,BVA,Username,length 25 (just above maximum),"""qa_user.0123…"" (25 chars)",qa_user.0123456789qa_user,"Rejected: ""Usernames are 3 to 24 letters, numbers, dots or underscores.""",false,P2
+CHZ-SU-BVA-015,BVA,Username,"length 3 after trimming, 5 before","""␣qa_␣"" (5 chars)"," qa_ ",Accepted,true,P2
+CHZ-SU-BVA-016,BVA,Username,"length 2 after trimming, 4 before","""␣qa␣"" (4 chars)"," qa ","Rejected: ""Usernames are 3 to 24 letters, numbers, dots or underscores.""",false,P2
+CHZ-SU-BVA-017,BVA,Password,length 7 (just below minimum),"""Pa55wor"" (7 chars)",Pa55wor,"Rejected: ""Use at least 8 characters.""",false,P2
+CHZ-SU-BVA-018,BVA,Password,length 8 (at minimum),"""Pa55word"" (8 chars)",Pa55word,Accepted,true,P2
+CHZ-SU-BVA-019,BVA,Password,length 9 (just above minimum),"""Pa55word!"" (9 chars)",Pa55word!,Accepted,true,P2
+CHZ-SU-BVA-020,BVA,Password,length 127 (just below maximum),"""Pa55word!Pa5…"" (127 chars)",Pa55word!Pa55word!Pa55word!Pa55word!Pa55word!Pa55word!Pa55word!Pa55word!Pa55word!Pa55word!Pa55word!Pa55word!Pa55word!Pa55word!P,Accepted,true,P2
+CHZ-SU-BVA-021,BVA,Password,length 128 (at maximum),"""Pa55word!Pa5…"" (128 chars)",Pa55word!Pa55word!Pa55word!Pa55word!Pa55word!Pa55word!Pa55word!Pa55word!Pa55word!Pa55word!Pa55word!Pa55word!Pa55word!Pa55word!Pa,Accepted,true,P2
+CHZ-SU-BVA-022,BVA,Password,length 129 (just above maximum),"""Pa55word!Pa5…"" (129 chars)",Pa55word!Pa55word!Pa55word!Pa55word!Pa55word!Pa55word!Pa55word!Pa55word!Pa55word!Pa55word!Pa55word!Pa55word!Pa55word!Pa55word!Pa5,Rejected (too long),false,P2
+CHZ-SU-DT-001,DT,Sign-up outcome,Rule R1,"Email given=N, Username taken=N, Email registered=N, Email send limit hit=N",,Account created and signed in; redirect to next or /onboarding,true,P1
+CHZ-SU-DT-002,DT,Sign-up outcome,Rule R2,"Email given=N, Username taken=Y, Email registered=N, Email send limit hit=N",,"""That username is taken. Try another.""",true,P1
+CHZ-SU-DT-003,DT,Sign-up outcome,Rule R3 (covers 4 combinations; one tested),"Email given=Y, Username taken=N, Email registered=Y, Email send limit hit=N",,"""An account with that email already exists. Sign in instead, or reset your password."" (CHZ-SEC-001: reveals the address is registered)",true,P1
+CHZ-SU-DT-004,DT,Sign-up outcome,Rule R4,"Email given=Y, Username taken=N, Email registered=N, Email send limit hit=Y",,"""Too many emails just now. Wait a minute, then try again.""",true,P1
+CHZ-SU-DT-005,DT,Sign-up outcome,Rule R5,"Email given=Y, Username taken=N, Email registered=N, Email send limit hit=N",,"""We sent a confirmation link to <email>..."" (or redirect, if Supabase returns a session)",true,P1
+CHZ-SU-DT-006,DT,Sign-up outcome,Gap: no rule covers this combination,"Email given=Y, Username taken=Y, Email registered=N, Email send limit hit=Y",,QUESTION: outcome not specified; ask the product owner,question,P1
+CHZ-SU-DT-007,DT,Sign-up outcome,Gap: no rule covers this combination,"Email given=Y, Username taken=Y, Email registered=N, Email send limit hit=N",,QUESTION: outcome not specified; ask the product owner,question,P1
+CHZ-SU-PW-001,PW,Sign-up environments,Combination 1 of 9,"browser=chromium, device=Pixel 7, email=given, next=none",,Feature works as specified for this combination,true,P3
+CHZ-SU-PW-002,PW,Sign-up environments,Combination 2 of 9,"browser=chromium, device=Desktop 1280x720, email=blank, next=/clubs",,Feature works as specified for this combination,true,P3
+CHZ-SU-PW-003,PW,Sign-up environments,Combination 3 of 9,"browser=firefox, device=Pixel 7, email=blank, next=//evil.example",,Feature works as specified for this combination,true,P3
+CHZ-SU-PW-004,PW,Sign-up environments,Combination 4 of 9,"browser=firefox, device=Desktop 1280x720, email=given, next=none",,Feature works as specified for this combination,true,P3
+CHZ-SU-PW-005,PW,Sign-up environments,Combination 5 of 9,"browser=webkit, device=Pixel 7, email=given, next=/clubs",,Feature works as specified for this combination,true,P3
+CHZ-SU-PW-006,PW,Sign-up environments,Combination 6 of 9,"browser=webkit, device=Desktop 1280x720, email=blank, next=none",,Feature works as specified for this combination,true,P3
+CHZ-SU-PW-007,PW,Sign-up environments,Combination 7 of 9,"browser=chromium, device=Desktop 1280x720, email=given, next=//evil.example",,Feature works as specified for this combination,true,P3
+CHZ-SU-PW-008,PW,Sign-up environments,Combination 8 of 9,"browser=firefox, device=Pixel 7, email=given, next=/clubs",,Feature works as specified for this combination,true,P3
+CHZ-SU-PW-009,PW,Sign-up environments,Combination 9 of 9,"browser=webkit, device=Pixel 7, email=given, next=//evil.example",,Feature works as specified for this combination,true,P3

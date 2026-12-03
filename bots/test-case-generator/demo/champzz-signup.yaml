@@ -1,0 +1,119 @@
+feature: Champzz adult sign-up (/signup)
+idPrefix: CHZ-SU
+source: >-
+  CHAMPZZ src/features/auth/server/actions.ts (signUpSchema, signUp, safeNext) and
+  src/app/signup/page.tsx (form fields), read on 2026-12-03. Code reading, not reproduced.
+notes:
+  - The server validates fullName, username, email and password with zod 4.6.7 and shows only the first error (parsed.error.issues[0]). Cases change one field at a time; the other fields hold valid values.
+  - "Client/server mismatch: the Your name input has maxLength=80 in page.tsx, the server allows 120. Lengths 81 to 120 can only be sent by bypassing the browser (e.g. a direct form post)."
+  - The password input has minLength=8 in the browser too, so short passwords are first stopped by the browser; the server message is only seen when the browser check is bypassed.
+  - tooLong messages are zod defaults (not customised), so the text is not checked.
+
+fields:
+  - name: fullName
+    label: Your name
+    type: string
+    required: true
+    trim: true
+    minLength: 2
+    maxLength: 120
+    validExample: Ada Okafor
+    fillChars: Adaokfr
+    messages:
+      required: Please enter your name.
+      tooShort: Please enter your name.
+
+  - name: username
+    label: Username
+    type: string
+    required: true
+    trim: true
+    lowercase: true
+    minLength: 3
+    maxLength: 24
+    pattern: "^[a-z0-9._]{3,24}$"
+    fillChars: "qa_user.0123456789"
+    invalidChar: "-"
+    validExample: qa_ada.01
+    messages:
+      required: Usernames are 3 to 24 letters, numbers, dots or underscores.
+      tooShort: Usernames are 3 to 24 letters, numbers, dots or underscores.
+      tooLong: Usernames are 3 to 24 letters, numbers, dots or underscores.
+      pattern: Usernames are 3 to 24 letters, numbers, dots or underscores.
+    classes:
+      - name: space inside (not removed by trim)
+        value: qa ada
+        valid: false
+        expected: 'Rejected: "Usernames are 3 to 24 letters, numbers, dots or underscores."'
+      - name: non-ASCII letter
+        value: qa_adé
+        valid: false
+        expected: 'Rejected: "Usernames are 3 to 24 letters, numbers, dots or underscores."'
+
+  - name: email
+    label: Email (optional)
+    type: email
+    required: false
+    validExample: qa.ada@example.org
+    messages:
+      format: Please enter a valid email.
+
+  - name: password
+    label: Password
+    type: string
+    required: true
+    minLength: 8
+    maxLength: 128
+    validExample: correct-horse-battery
+    fillChars: "Pa55word!"
+    messages:
+      required: Use at least 8 characters.
+      tooShort: Use at least 8 characters.
+
+  - name: next
+    label: next (hidden redirect target)
+    type: string
+    classesOnly: true
+    classes:
+      - { name: none, value: "", valid: true, expected: "Accepted; after sign-up goes to /onboarding" }
+      - { name: same-site path, value: /clubs, valid: true, expected: "Accepted; after sign-up goes to /clubs" }
+      - { name: protocol-relative URL (open redirect attempt), value: //evil.example, valid: true, expected: "Ignored; goes to /onboarding, never to evil.example" }
+      - { name: backslash trick, value: '/\evil.example', valid: true, expected: "Ignored; goes to /onboarding" }
+      - { name: absolute URL, value: "https://evil.example/", valid: true, expected: "Ignored; goes to /onboarding" }
+
+decisionTables:
+  - name: Sign-up outcome
+    source: signUp() in actions.ts. Username-taken handling on the email path is not in signUp().
+    conditions:
+      - name: Email given
+      - name: Username taken
+      - name: Email registered
+      - name: Email send limit hit
+    rules:
+      - when: { Email given: N, Email registered: Y }
+        impossible: true
+      - when: { Email given: N, Email send limit hit: Y }
+        impossible: true
+      - id: R1
+        when: { Email given: N, Username taken: N }
+        then: Account created and signed in; redirect to next or /onboarding
+      - id: R2
+        when: { Email given: N, Username taken: Y }
+        then: '"That username is taken. Try another."'
+      - id: R3
+        when: { Email given: Y, Email registered: Y }
+        then: '"An account with that email already exists. Sign in instead, or reset your password." (CHZ-SEC-001: reveals the address is registered)'
+      - id: R4
+        when: { Email given: Y, Username taken: N, Email registered: N, Email send limit hit: Y }
+        then: '"Too many emails just now. Wait a minute, then try again."'
+      - id: R5
+        when: { Email given: Y, Username taken: N, Email registered: N, Email send limit hit: N }
+        then: '"We sent a confirmation link to <email>..." (or redirect, if Supabase returns a session)'
+
+pairwise:
+  - name: Sign-up environments
+    parameters:
+      browser: [chromium, firefox, webkit]
+      device: [Pixel 7, Desktop 1280x720]
+      email: [given, blank]
+      next: [none, /clubs, //evil.example]

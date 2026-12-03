@@ -1,0 +1,55 @@
+feature: Spotify playlist rename and description
+idPrefix: SP-PL
+source: >-
+  case-studies/spotify/docs/04-test-cases.md, SP-TC-010 and SP-TC-012 (executed 2026-12-02 on the owner's
+  Premium account). The 100-character name and 300-character description limits were observed in SP-TC-012
+  and confirmed by the owner. Everything else below is marked as an assumption or a question.
+notes:
+  - Manual cases only. Spotify is an external app; the repo rules forbid automating its website, so no Playwright skeleton is generated for this spec.
+  - "SP-TC-012 recorded that symbols (<>&\"') and emoji were saved and displayed correctly."
+  - "Whether the limits count characters or UTF-16 units is not known. The generator turns emoji at the limit into questions instead of guessing."
+  - "Role expectations are assumptions (see the matrix notes) until checked with the owner's own account and a second test account."
+
+fields:
+  - name: name
+    label: Playlist name
+    type: string
+    required: true
+    maxLength: 100
+    unicode: true
+    validExample: QA rename check
+    fillChars: "Playlist "
+    classes:
+      - { name: "HTML special characters (SP-TC-012: pass)", value: "<b>Rock & Roll</b> \"live\" 'mix'", valid: true, expected: "Saved and shown as typed, not as HTML" }
+      - { name: "emoji (SP-TC-012: pass)", value: "Road trip 🚗🎶", valid: true, expected: "Saved and shown as typed" }
+      - { name: right-to-left text, value: "قائمة تشغيل", valid: null }
+      - { name: empty name, value: "", valid: null, expected: "QUESTION: is an empty name refused, or replaced by a default?" }
+      - { name: leading and trailing spaces, value: "  Chill  ", valid: null, expected: "QUESTION: are spaces trimmed?" }
+
+  - name: description
+    label: Playlist description
+    type: string
+    required: false
+    maxLength: 300
+    unicode: true
+    fillChars: "Songs for focus. "
+    validExample: Songs for focus while testing.
+
+pairwise:
+  - name: Rename across clients
+    parameters:
+      client: [desktop app, web player, Android app, iOS app]
+      name content: [plain ASCII, emoji, HTML symbols, 100 characters]
+      description: [empty, short, 300 characters]
+      check on: [same device, another device]
+
+roles:
+  - name: Who can rename a playlist
+    source: Assumptions to confirm; only the owner case was executed (SP-TC-010, pass).
+    roles: [owner, collaborator, follower, other user]
+    actions: [rename, edit description]
+    expect:
+      owner: { rename: "allow (SP-TC-010)", edit description: allow }
+      collaborator: { rename: unknown, edit description: unknown }
+      follower: { rename: deny (assumption), edit description: deny (assumption) }
+      other user: { rename: deny (assumption), edit description: deny (assumption) }
