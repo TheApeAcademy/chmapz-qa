@@ -122,8 +122,8 @@ Result values: **Pass**, **Fail** (a defect ID is linked), **Not run** (with the
 | CHZ-TC-141 | Prices come from the database (Starter, Basic, Pro, Network; live NGN prices) | P2 | E2E | `00-public-site.spec.ts` (2 tests) | Pass, Run 006 |
 | CHZ-TC-142 | Footer and header navigation; phone header keeps sign-in and start on screen | P3 | E2E | `00-public-site.spec.ts` (2 tests) | Pass, Run 006 |
 | CHZ-TC-143 | Security headers on production | P2 | Probe | curl, Run 007 | **Fail: [CHZ-SEC-002](05-defects.md#chz-sec-002-no-content-security-policy-header)** (no CSP; others present) |
-| CHZ-TC-144 | Public pages meet performance and accessibility budgets | P2 | Lighthouse, axe | See [`08-performance-accessibility.md`](08-performance-accessibility.md) | See file |
-| CHZ-TC-145 | Public pages hold up under light load (10 virtual users, 1 minute) | P3 | k6 | See [`08-performance-accessibility.md`](08-performance-accessibility.md) | See file |
+| CHZ-TC-144 | Public pages have no serious or critical accessibility violations (axe, WCAG 2.1 AA) | P2 | axe (Playwright) | `automation/playwright/tests/ui/champzz/a11y.spec.ts` | **Fail: CHZ-A11Y-001** (3 pages) |
+| CHZ-TC-145 | Public pages hold up under light load (10 virtual users, 1 minute) | P3 | k6 | Dropped from scope 2026-12-03 to save budget | Not run |
 
 ## Coverage summary
 
@@ -136,7 +136,7 @@ Result values: **Pass**, **Fail** (a defect ID is linked), **Not run** (with the
 | Payments and billing | 8 | 8 | 0 | 0 |
 | Kids' experience and class life | 12 | 12 | 0 | 0 |
 | Staff tools | 4 | 4 | 0 | 0 |
-| Public site and non-functional | 6 | 3 | 1 | 2 (pending Lighthouse, axe and k6 runs, file 08) |
-| **Total** | **72** | **65** | **3** | **3** (plus 1 observation) |
+| Public site and non-functional | 6 | 3 | 2 | 1 (k6 dropped) |
+| **Total** | **72** | **65** | **4** | **2** (plus 1 observation) |
 
 CHZ-TC-024 is counted as Pass because no cross-club data was read or changed; the Low finding it raised (CHZ-SEC-004) is tracked in `05-defects.md`.

@@ -61,6 +61,7 @@ TD-003 and TD-007 are Medium: while they fail, a real regression in "pending clu
 | CHZ-SEC-002 | No Content-Security-Policy header on any page | Medium | P2 | Open |
 | CHZ-SEC-003 | No throttle on sign-up; username sign-up bypasses Supabase's own limits | Medium | P2 | Open (confirmed on production, Run 009) |
 | CHZ-SEC-004 | `approve_kid` reveals another club's kid state before checking the caller's role | Low | P3 | Open |
+| CHZ-A11Y-001 | Public pages fail WCAG 2.1 AA checks (axe serious/critical): `/` 1 critical (list contains invalid children) plus colour contrast ×4, label-in-name mismatch, scrollable region not keyboard-reachable; `/clubs` colour contrast ×10; `/safety` colour contrast ×1. Evidence: [`automation/evidence/2026-12-03-champzz-axe.json`](../../automation/evidence/2026-12-03-champzz-axe.json) | Medium | P2 | Open |
 
 ### CHZ-SEC-001: Sign-up reveals whether an email address is registered
 
