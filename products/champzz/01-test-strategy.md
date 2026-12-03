@@ -61,7 +61,7 @@ Every failure is triaged before it is reported: **test defect** (the test is wro
 - Keep the product's own suites green and trusted first (stale tests fixed, Run 006: 60 of 60).
 - Security probes are small, readable scripts that produce JSON evidence; each has one purpose and can be re-run.
 - No test depends on another's data on production; QA clubs are created through the real UI.
-- The flaky-test hunter bot (`bots/flaky-test-hunter`) takes the real E2E reports as input, to track intermittent behaviour such as OBS-002.
+- The bug-report bot (`bots/bug-report-bot`) turns failed runs into defect reports; on Run 002 it grouped 14 failures into the same 10 root causes as the manual triage.
 
 ## 8. What is deliberately not tested
 

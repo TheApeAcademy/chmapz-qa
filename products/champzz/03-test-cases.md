@@ -26,7 +26,7 @@ Result values: **Pass**, **Fail** (a defect ID is linked), **Not run** (with the
 | CHZ-TC-007 | Sign-up does not reveal whether an email is registered | P1 | Probe + Manual | `automation/probes/signup-enumeration.cjs`, production | **Fail: [CHZ-SEC-001](05-defects.md#chz-sec-001-sign-up-reveals-whether-an-email-address-is-registered)**, Run 007 |
 | CHZ-TC-008 | Repeated sign-ups from one client are throttled | P2 | Probe | `automation/probes/signup-burst.cjs`, local and production | **Fail: [CHZ-SEC-003](05-defects.md#chz-sec-003-no-throttle-on-sign-up-the-username-path-bypasses-supabases-limits)**, Runs 008 and 009 |
 | CHZ-TC-009 | Sign-up with an email the provider rejects explains the problem | P3 | Probe | `signup-enumeration.cjs` control case | Observation OBS-003, Run 007 |
-| CHZ-TC-010 | Kid sign-out returns the kid to their club's sign-in page | P2 | E2E | `03-auth.spec.ts` | Pass, Run 006; intermittent destination logged as OBS-002 (1 of 11) |
+| CHZ-TC-010 | Kid sign-out returns the kid to their club's sign-in page | P2 | E2E | `03-auth.spec.ts` | Pass, Run 006 |
 | CHZ-TC-011 | A signed-out visitor opening any staff page is sent to sign-in and sees no data | P1 | Probe | `automation/probes/role-matrix.cjs`, 27 pages | Pass, Run 012 |
 
 ## 2. Tenant isolation and roles (R1, R2)

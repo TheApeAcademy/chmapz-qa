@@ -79,7 +79,7 @@ Coverage gap created by stale tests: org lifecycle and payments (TD-009), cross-
 | 004 | 17:33 | 54 passed, 6 failed | Lifecycle tests still assumed new clubs start pending; Clubhouse test still used a private club; kid sign-out landed on the club page (Run 002 had seen `/login?kid=1`) |
 | 005 | 17:44 | 57 passed, 3 failed | The 3 failures were ENV-002 (my payment stand-in address lacked `/v3`). Rerun of `01-org-lifecycle.spec.ts` after the fix: **5 of 5 passed** |
 
-Kid sign-out probe (17:47 UTC): a temporary spec signed a kid in and out 10 times (`--repeat-each=10`). All 10 landed on `/k/<club>`. Across all runs, 1 of 11 observed sign-outs landed on `/login?kid=1`, only inside a full-suite run. Logged as OBS-002 (intermittent).
+Kid sign-out probe (17:47 UTC): a temporary spec signed a kid in and out 10 times (`--repeat-each=10`); all 10 landed on `/k/<club>`. **Correction (added later the same day):** this probe was based on a misreading. In Run 002 the sign-out step itself passed; the failing assertions were the next step, where a kid page opened without a valid session redirects to `/login?kid=1` (consistently). OBS-002 was withdrawn; see `05-defects.md`.
 
 ## Run 006: E2E clean full run (headline result)
 

@@ -40,9 +40,9 @@ Production SQL is read-only except for that documented cleanup.
 
 Not by itself. With Supabase, row-level security filters the target out, so PostgREST returns 200 with zero rows changed. My probes count the returned rows and check the data before and after, instead of trusting status codes. Equally, a 400 can mean my test was wrong: two of my early cases returned `PGRST204` (unknown column). I discarded those and reran them with the right columns rather than reporting them.
 
-### 7. "How did you handle a flaky test?"
+### 7. "Tell me about a time you got something wrong."
 
-The kid sign-out test sometimes landed on `/login?kid=1` instead of the club's page: once in 11 observations, only inside the full suite. I reproduced it in isolation with `--repeat-each=10` (10 of 10 went to the club page). I logged it as an observation with the numbers and a hypothesis (a race between the club page and the kids' home guard). I widened the assertion to accept both valid sign-out destinations, because both log the kid out correctly. I didn't hide it: it's tracked as OBS-002 with the numbers, so it can be watched over future runs.
+During triage I logged an "intermittent" kid sign-out: I believed one sign-out in eleven landed on `/login?kid=1` instead of the club page. Later, while reviewing the output of my own bug-report bot against the same run, the line numbers didn't fit my story. Re-reading the raw Playwright JSON showed the sign-out step had passed every time. The failures were the next assertion: a kid page opened without a valid session redirects to `/login?kid=1`, consistently and by design. So there was no flakiness at all. I withdrew the observation, wrote a correction in the execution log, and fixed every document that repeated it. Lesson: read the failing line and the error, not just the test title, before calling something flaky.
 
 ### 8. "What's the difference between your tests and the developer's tests here?"
 

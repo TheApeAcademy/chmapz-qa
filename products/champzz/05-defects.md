@@ -48,7 +48,7 @@ TD-003 and TD-007 are Medium: while they fail, a real regression in "pending clu
 | ID | Observation | Suggested priority |
 |---|---|---|
 | OBS-001 | A signed-in adult on the team invite page (`/join/<token>`) has no way to sign out or switch account | P3 |
-| OBS-002 | Kid sign-out destination intermittent: 10 of 11 observed sign-outs landed on `/k/<club>`, 1 on `/login?kid=1` (full-suite run only). Likely cause under investigation: the club page still sees the session and forwards to `/home`, whose guard (`src/features/kids/server/data.ts:40`) no longer does | P3 |
+| OBS-002 | **Withdrawn 2026-12-03.** First logged as an intermittent kid sign-out destination. Re-reading the Run 002 report showed the sign-out assertion (`03-auth.spec.ts:60`, lands on `/k/<club>`) passed; the failures were at line 62 and `04-isolation.spec.ts:44`, where a kid page opened without a valid session redirects to `/login?kid=1`. That redirect is consistent, by design, and already covered by TD-010. Error found during bot demo review | n/a |
 | OBS-003 | Sign-up with an address Supabase rejects as invalid shows "We could not create your account. Please try again." instead of saying the email is not valid, so the user retries the same address | P3 |
 
 ## Product defects (security)
