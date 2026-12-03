@@ -1,0 +1,38 @@
+=== https://champzz.vercel.app/  (2026-12-03T17:49:50Z)
+HTTP/1.1 200 Connection Established
+HTTP/2 200 
+permissions-policy: camera=(), geolocation=(), microphone=(self)
+referrer-policy: strict-origin-when-cross-origin
+server: Vercel
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+x-content-type-options: nosniff
+x-frame-options: DENY
+=== https://champzz.vercel.app/login  (2026-12-03T17:49:53Z)
+HTTP/1.1 200 Connection Established
+HTTP/2 200 
+permissions-policy: camera=(), geolocation=(), microphone=(self)
+referrer-policy: strict-origin-when-cross-origin
+server: Vercel
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+x-content-type-options: nosniff
+x-frame-options: DENY
+=== https://doberman-kappa.vercel.app/  (2026-12-03T17:49:54Z)
+HTTP/1.1 200 Connection Established
+HTTP/2 200 
+access-control-allow-origin: *
+server: Vercel
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+x-content-type-options: nosniff
+x-frame-options: DENY
+x-xss-protection: 1; mode=block
+=== https://zebraish.com/  (2026-12-03T17:49:54Z)
+HTTP/1.1 200 Connection Established
+HTTP/2 200 
+content-security-policy: default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: blob: https:; font-src 'self' data: https://fonts.gstatic.com; media-src 'self'; frame-src https:; connect-src 'self' blob: https://rxyqoaucuwdgpbzgfjqp.supabase.co https://api.flutterwave.com; frame-ancestors 'self'; base-uri 'self'; form-action 'self'
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+server: Vercel
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+x-content-type-options: nosniff
+x-frame-options: SAMEORIGIN
+x-powered-by: Next.js
