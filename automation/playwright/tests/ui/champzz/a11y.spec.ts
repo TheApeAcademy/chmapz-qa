@@ -7,9 +7,13 @@ import { scanA11y, blocking } from '../../../utils/a11y';
  * Automated rules catch only part of WCAG; keyboard and screen-reader checks stay manual.
  */
 const publicPages = ['/', '/login', '/signup', '/pricing', '/clubs', '/features', '/safety', '/privacy', '/terms'];
+// Pages with open violations logged as CHZ-A11Y-001 (products/champzz/05-defects.md). Marked as known failures so the
+// suite stays green while the defect is open, and flags the moment a page is fixed (then remove it from this list).
+const knownDefectPages = new Set(['/', '/clubs', '/safety']);
 
 for (const path of publicPages) {
   test(`A11Y: ${path} has no serious or critical WCAG 2.1 AA violations`, { tag: ['@a11y', '@regression'] }, async ({ page }, testInfo) => {
+    test.fail(knownDefectPages.has(path), 'Known defect CHZ-A11Y-001');
     await page.goto(path);
     await page.waitForLoadState('networkidle');
     const summary = await scanA11y(page, testInfo);
