@@ -119,3 +119,19 @@ Probe: [`automation/probes/signup-burst.cjs`](../../automation/probes/signup-bur
 Conclusion: Champzz has **no application-level sign-up throttle** (confirmed). Whether production's Supabase limits stop the username path is not yet tested: the code calls `auth.admin.createUser` with the service key, an admin endpoint that the per-IP sign-up limit does not cover, and the server action runs from Vercel's IPs, not the visitor's. A live burst is a load test under the rules of engagement and needs owner approval first.
 
 Evidence: [username burst](evidence/2026-12-03-signup-burst-username-local.json), [email control](evidence/2026-12-03-signup-burst-email-local.json), [sequential run](evidence/2026-12-03-signup-sequential-local.json).
+
+## Run 009: Sign-up throttling on production (owner-approved)
+
+Approved by the product owner on 2026-12-03 ("all approved"), with cleanup afterwards.
+
+| Field | Value |
+|---|---|
+| Target | https://champzz.vercel.app/signup, username path (no email) |
+| Load | 35 sign-ups, 4 browser contexts at a time, one client IP |
+| Time | 18:39:59 to 18:44:55 UTC |
+| Result | **35 of 35 accounts created**, all landed on `/onboarding`, no refusal or warning. Server timestamps (read-only SQL): first 18:40:04, last 18:44:24, i.e. 35 accounts in 260 s, more than Supabase's default sign-up limit of 30 per 5 minutes |
+| Clubs created | 0 (onboarding not completed) |
+| Cleanup | 18:46 UTC, `delete from auth.users where username like 'qa_live_burst_%'`: 35 deleted. Check afterwards: 0 left, 0 orphaned profiles |
+| Evidence | [evidence/2026-12-03-signup-burst-username-live.json](evidence/2026-12-03-signup-burst-username-live.json) |
+
+CHZ-SEC-003 is now confirmed on production.

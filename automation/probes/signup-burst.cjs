@@ -6,7 +6,7 @@ const [base, n, mode] = [process.argv[2], Number(process.argv[3]), process.argv[
   async function one(i) {
     const ctx = await b.newContext(); const p = await ctx.newPage();
     const tag = Math.random().toString(36).slice(2, 6);
-    const username = `qa_${mode === "email" ? "em" : "bu"}_${i}_${tag}`;
+    const username = `qa_live_burst_${i}_${tag}`;
     await p.goto(base + "/signup");
     await p.getByLabel("Your name").fill("QA Burst Probe");
     await p.getByLabel("Username").fill(username);

@@ -57,7 +57,7 @@ TD-003 and TD-007 are Medium: while they fail, a real regression in "pending clu
 |---|---|---|---|---|
 | CHZ-SEC-001 | Sign-up reveals whether an email address is registered | Medium | P2 | Open |
 | CHZ-SEC-002 | No Content-Security-Policy header on any page | Medium | P2 | Open |
-| CHZ-SEC-003 | No throttle on sign-up; username sign-up bypasses Supabase's own limits | Medium | P2 | Open (local confirmed, live pending approval) |
+| CHZ-SEC-003 | No throttle on sign-up; username sign-up bypasses Supabase's own limits | Medium | P2 | Open (confirmed on production, Run 009) |
 
 ### CHZ-SEC-001: Sign-up reveals whether an email address is registered
 
@@ -89,4 +89,5 @@ TD-003 and TD-007 are Medium: while they fail, a real regression in "pending clu
 - **Root cause:** `src/features/auth/server/actions.ts` creates username accounts with `supabaseAdmin().auth.admin.createUser(...)`. That is an admin call made with the service key, so Supabase's per-IP sign-up limit does not apply, and the app adds no limit of its own (the kid PIN path has one, `rate_limited` in the foundation migration; adult sign-up does not).
 - **Impact:** Scripted creation of unlimited accounts and clubs: database growth, fake clubs listed on `/clubs`, and abuse of the 14-day trial.
 - **Suggested fix:** Reuse the database throttle pattern from the kid PIN check (per IP and per time window) before `createUser`; add a bot challenge (for example Cloudflare Turnstile) to sign-up.
-- **Evidence:** [username burst](evidence/2026-12-03-signup-burst-username-local.json).
+- **Production (Run 009):** 35 of 35 accounts created in 260 s from one client, 18:40–18:44 UTC; accounts deleted afterwards.
+- **Evidence:** [local burst](evidence/2026-12-03-signup-burst-username-local.json), [production burst](evidence/2026-12-03-signup-burst-username-live.json).
