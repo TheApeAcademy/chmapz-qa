@@ -216,7 +216,7 @@ Not callable meaningfully on production (no target rows exist yet): concern repl
 
 Expected access was taken from the code first: every staff page calls `requireOrgRole(slug, roles)` (`src/lib/auth/viewer.ts:94`), which returns 404 when the viewer has none of the roles; exports check for `org_admin` in `src/app/o/[org]/export/[kind]/route.ts`. Admin-only: `audit`, `seasons`, `settings`, `team`, both exports. Everything else under `/o/<club>`: Org Admin and Teacher.
 
-Setup (22:14 UTC, through the live UI): QA admin A created a single-use invite link; a new adult account `qa_iso_teacher_a` signed up and accepted it, landing on `/o/qa-isolation-a`. QA admin B then opened the same link and pressed Accept: refused with "This invite link has expired, been used, or been cancelled." (single-use works).
+Setup (22:08 UTC, through the live UI): QA admin A created a single-use invite link; a new adult account `qa_iso_teacher_a` signed up and accepted it, landing on `/o/qa-isolation-a`. QA admin B then opened the same link and pressed Accept: refused with "This invite link has expired, been used, or been cancelled." (single-use works).
 
 Probe: [`automation/probes/role-matrix.cjs`](../../automation/probes/role-matrix.cjs). Evidence: [evidence/2026-12-03-role-matrix-live.json](evidence/2026-12-03-role-matrix-live.json).
 
