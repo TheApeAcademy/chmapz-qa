@@ -1,0 +1,10 @@
+{
+  "$id": "booking-ids",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["bookingid"],
+    "properties": { "bookingid": { "type": "integer", "minimum": 1 } }
+  }
+}

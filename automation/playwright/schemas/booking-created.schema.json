@@ -1,0 +1,10 @@
+{
+  "$id": "booking-created",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["bookingid", "booking"],
+  "properties": {
+    "bookingid": { "type": "integer", "minimum": 1 },
+    "booking": { "$ref": "booking" }
+  }
+}

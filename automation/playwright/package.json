@@ -1,16 +1,27 @@
 {
-  "name": "apeacademy-qa",
+  "name": "qa-playwright-framework",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "scripts": {},
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "private": true,
+  "description": "Playwright (TypeScript) UI, API and accessibility test framework",
   "type": "commonjs",
+  "scripts": {
+    "test": "playwright test",
+    "test:smoke": "playwright test --grep @smoke",
+    "test:regression": "playwright test --grep @regression",
+    "test:api": "playwright test --grep @api",
+    "test:a11y": "playwright test --grep @a11y",
+    "test:saucedemo": "playwright test --project=saucedemo-chromium",
+    "test:restful-booker": "playwright test --project=restful-booker-api",
+    "test:champzz": "playwright test --project=champzz-chromium",
+    "typecheck": "tsc --noEmit",
+    "report": "playwright show-report reports/html"
+  },
   "devDependencies": {
-    "@playwright/test": "^1.65.1",
-    "@types/node": "^26.6.11"
+    "@axe-core/playwright": "4.14.1",
+    "@playwright/test": "1.63.0",
+    "@types/node": "^22.10.0",
+    "ajv": "^8.17.1",
+    "typescript": "^5.7.0"
   },
   "dependencies": {
     "dotenv": "^18.0.10"
