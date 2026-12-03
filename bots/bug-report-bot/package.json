@@ -1,0 +1,24 @@
+{
+  "name": "bug-report-bot",
+  "version": "1.0.0",
+  "description": "Turns failed tests in a Playwright JSON report into defect reports (Markdown and GitHub issue JSON).",
+  "type": "module",
+  "private": true,
+  "bin": {
+    "bug-report-bot": "src/cli.ts"
+  },
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "start": "node src/cli.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "demo": "node src/cli.ts ../../products/champzz/evidence/2026-12-03-e2e-local.json --out demo/output --source-root /home/user/CHAMPZZ/tests/e2e --base-url http://localhost:3000 --commit b49f153 --browser \"Chromium, Pixel 7 profile\" --env \"Local staging (Champzz Run 002)\" --id-prefix BUG --github-json"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
+  }
+}

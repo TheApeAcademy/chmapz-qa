@@ -1,0 +1,60 @@
+{
+  "default": "Medium",
+  "defaultReason": "No rule matched. Medium until a person triages it.",
+  "rules": [
+    {
+      "id": "child-safety-tag",
+      "severity": "Critical",
+      "tags": ["@child-safety", "@safeguarding"],
+      "reason": "Test is tagged as a child-safety check. A failure may expose children's data or let unsafe content through."
+    },
+    {
+      "id": "child-safety-title",
+      "severity": "Critical",
+      "title": "distress|safeguard|names? never sent|child data|kid data|concern note",
+      "reason": "Test title describes a child-safety or child-privacy check."
+    },
+    {
+      "id": "tenant-isolation",
+      "severity": "Critical",
+      "title": "isolation|cannot reach (org|club|tenant)|cross[- ](club|org|tenant)",
+      "reason": "Test checks that one club or tenant cannot see another's data (Critical in docs/severity-priority.md)."
+    },
+    {
+      "id": "security-tag",
+      "severity": "High",
+      "tags": ["@security", "@auth"],
+      "reason": "Test is tagged as a security check."
+    },
+    {
+      "id": "security-title",
+      "severity": "High",
+      "title": "password|\\bPIN\\b|lock(ed)? ?out|forged|signature|token|permission|\\brole\\b|refused|invite|sign(s)? (in|out)",
+      "reason": "Test title describes an authentication or access-control check."
+    },
+    {
+      "id": "payment",
+      "severity": "High",
+      "title": "payment|checkout|webhook|paid|refund|invoice",
+      "reason": "Test covers a payment journey (money lost or a core journey blocked)."
+    },
+    {
+      "id": "content-exposure",
+      "severity": "High",
+      "title": "drafts? (are|is) not|private|not public|hidden",
+      "reason": "Test checks that unpublished or private content stays hidden."
+    },
+    {
+      "id": "cosmetic-tag",
+      "severity": "Low",
+      "tags": ["@cosmetic", "@visual"],
+      "reason": "Test is tagged as cosmetic."
+    },
+    {
+      "id": "case-only-text",
+      "severity": "Low",
+      "caseOnlyTextDifference": true,
+      "reason": "Expected and actual text differ only in letter case (cosmetic)."
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+14 failed tests -> 10 defect reports in demo/output
+  BUG-001  Low      x1  [00-public-site] the logo reads CHAMPZZ, never just CHAMP: expected "CHAMPZZ", got "Champzz"
+  BUG-002  High     x4  [01-org-lifecycle and 3 more] sign up -> pending -> active by online payment (hosted checkout and redirect): getByLabel('Email') matched more than one element
+  BUG-003  Critical x2  [03-auth and 1 more] Kid signs in with username + picture PIN and out: expected /\/k\/club-a28e0e97$/, got "http://localhost:3000/login?kid=1"
+  BUG-004  High     x1  [03-auth] Wrong adult password is refused: expected "That email and password do not match.", got "That username/email and password do not match."
+  BUG-005  Medium   x1  [05-kids-core] daily visit, points, streak, Welcome trophy, teacher star, Shining Star: expected "1", got "2"
+  BUG-006  Medium   x1  [05-kids-core] Little Champs mode follows the class age band: expected "little", got ""
+  BUG-007  High     x1  [07-team-tools] team: invite link, join, change role, remove; links work once: timed out waiting for getByRole('button', { name: 'Sign out' })
+  BUG-008  Medium   x1  [07-team-tools] club settings: motto, colour, faith mode and a checked logo upload: getByText('Where every kid is a champ') matched more than one element
+  BUG-009  Critical x1  [10-delight] Champ Buddy: Pro plan, club switch and parent consent; names never sent; distress never reaches the AI: expected "Rainbows happen when sunlight ...
+  BUG-010  High     x1  [11-parity] Clubhouse posts: published news is public, drafts are not: expected "Fun day this Saturday", got element(s) not found
