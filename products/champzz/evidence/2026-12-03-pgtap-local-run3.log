@@ -1,0 +1,28 @@
+Target: local stack (127.0.0.1:54322)
+psql:/home/user/CHAMPZZ/supabase/tests/01_structure.test.sql:4: NOTICE:  extension "pgtap" already exists, skipping
+/home/user/CHAMPZZ/supabase/tests/01_structure.test.sql ..... ok
+psql:/home/user/CHAMPZZ/supabase/tests/02_isolation.test.sql:5: NOTICE:  extension "pgtap" already exists, skipping
+/home/user/CHAMPZZ/supabase/tests/02_isolation.test.sql ..... ok
+psql:/home/user/CHAMPZZ/supabase/tests/03_lifecycle.test.sql:3: NOTICE:  extension "pgtap" already exists, skipping
+/home/user/CHAMPZZ/supabase/tests/03_lifecycle.test.sql ..... ok
+psql:/home/user/CHAMPZZ/supabase/tests/04_kids_core.test.sql:3: NOTICE:  extension "pgtap" already exists, skipping
+/home/user/CHAMPZZ/supabase/tests/04_kids_core.test.sql ..... ok
+psql:/home/user/CHAMPZZ/supabase/tests/05_class_life.test.sql:3: NOTICE:  extension "pgtap" already exists, skipping
+/home/user/CHAMPZZ/supabase/tests/05_class_life.test.sql .... ok
+psql:/home/user/CHAMPZZ/supabase/tests/06_team_tools.test.sql:3: NOTICE:  extension "pgtap" already exists, skipping
+/home/user/CHAMPZZ/supabase/tests/06_team_tools.test.sql .... ok
+psql:/home/user/CHAMPZZ/supabase/tests/07_parents.test.sql:3: NOTICE:  extension "pgtap" already exists, skipping
+/home/user/CHAMPZZ/supabase/tests/07_parents.test.sql ....... ok
+psql:/home/user/CHAMPZZ/supabase/tests/08_games.test.sql:4: NOTICE:  extension "pgtap" already exists, skipping
+/home/user/CHAMPZZ/supabase/tests/08_games.test.sql ......... ok
+psql:/home/user/CHAMPZZ/supabase/tests/09_delight.test.sql:3: NOTICE:  extension "pgtap" already exists, skipping
+/home/user/CHAMPZZ/supabase/tests/09_delight.test.sql ....... ok
+psql:/home/user/CHAMPZZ/supabase/tests/10_parity.test.sql:3: NOTICE:  extension "pgtap" already exists, skipping
+/home/user/CHAMPZZ/supabase/tests/10_parity.test.sql ........ ok
+psql:/home/user/CHAMPZZ/supabase/tests/11_directory.test.sql:3: NOTICE:  extension "pgtap" already exists, skipping
+/home/user/CHAMPZZ/supabase/tests/11_directory.test.sql ..... ok
+psql:/home/user/CHAMPZZ/supabase/tests/12_collectibles.test.sql:3: NOTICE:  extension "pgtap" already exists, skipping
+/home/user/CHAMPZZ/supabase/tests/12_collectibles.test.sql .. ok
+All tests successful.
+Files=12, Tests=1142,  1 wallclock secs ( 0.08 usr  0.02 sys +  0.08 cusr  0.09 csys =  0.27 CPU)
+Result: PASS

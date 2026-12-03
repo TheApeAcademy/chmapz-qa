@@ -35,6 +35,7 @@ TD-003 and TD-007 are Medium: while they fail, a real regression in "pending clu
 | ID | Title | Status |
 |---|---|---|
 | ENV-001 | Local AI stand-in address not set in the QA environment (my configuration) | Fixed 2026-12-03, Champ Buddy test passed on rerun |
+| ENV-002 | Local payment stand-in base URL missing `/v3` (my configuration) | Fixed 2026-12-03, payment tests 5/5 on rerun |
 
 ## Queries to the product owner
 
@@ -47,7 +48,33 @@ TD-003 and TD-007 are Medium: while they fail, a real regression in "pending clu
 | ID | Observation | Suggested priority |
 |---|---|---|
 | OBS-001 | A signed-in adult on the team invite page (`/join/<token>`) has no way to sign out or switch account | P3 |
+| OBS-002 | Kid sign-out destination intermittent: 10 of 11 observed sign-outs landed on `/k/<club>`, 1 on `/login?kid=1` (full-suite run only). Likely cause under investigation: the club page still sees the session and forwards to `/home`, whose guard (`src/features/kids/server/data.ts:40`) no longer does | P3 |
+| OBS-003 | Sign-up with an address Supabase rejects as invalid shows "We could not create your account. Please try again." instead of saying the email is not valid, so the user retries the same address | P3 |
 
-## Product defects
+## Product defects (security)
 
-None confirmed yet.
+| ID | Title | Severity | Priority | Status |
+|---|---|---|---|---|
+| CHZ-SEC-001 | Sign-up reveals whether an email address is registered | Medium | P2 | Open |
+| CHZ-SEC-002 | No Content-Security-Policy header on any page | Medium | P2 | Open |
+
+### CHZ-SEC-001: Sign-up reveals whether an email address is registered
+
+- **Environment:** production, https://champzz.vercel.app/signup, Chromium (Playwright), 2026-12-03 17:56 UTC
+- **Steps:** 1. Open `/signup`. 2. Enter any name, a new username, the email of an existing account (test account `teacher.grace@example.com`) and a password. 3. Select Create account.
+- **Expected:** The same response whether or not the email is registered (OWASP ASVS 4.0.3 V2.2 / V3 anti-enumeration; the login and password-reset forms already do this).
+- **Actual:** "An account with that email already exists. Sign in instead, or reset your password."
+- **Root cause:** `src/features/auth/server/actions.ts` checks `res.user.identities.length === 0`, which is how Supabase signals an existing account while deliberately returning a normal response, and turns it into an explicit message. The same applies to the `user_already_exists` branch.
+- **Impact:** Anyone can test a list of emails to find which parents and staff use Champzz, then target them with phishing that mentions their child's club. On a children's platform that matters more than usual.
+- **Suggested fix:** Return the same neutral message for new and existing emails ("Check your email to finish creating your account") and, for an existing account, send that address a "someone tried to sign up with your email" notice instead.
+- **Evidence:** [screenshot](evidence/2026-12-03-live-signup-existing-email.png); Supabase auth log `user_repeated_signup` at 17:56:15 UTC.
+- **Related, by design:** username sign-up says "That username is taken". Usernames must be unique and visible, so this is accepted, but it should be rate-limited (see the username sign-up rate-limit test in `07-security-assessment.md`).
+
+### CHZ-SEC-002: No Content-Security-Policy header
+
+- **Environment:** production, `/` and `/login`, 2026-12-03 17:49 UTC
+- **Expected:** A CSP that limits script sources (OWASP ASVS V14.4.3).
+- **Actual:** No `Content-Security-Policy` header. Other headers are good: HSTS with preload, `X-Content-Type-Options: nosniff`, `X-Frame-Options: DENY`, `Referrer-Policy`, a tight `Permissions-Policy`.
+- **Impact:** Champzz shows text written by users (posts, journals, messages, concern notes). If an XSS bug ever slips in, there is no second line of defence.
+- **Suggested fix:** Add a CSP in `next.config.ts` headers (start with `Content-Security-Policy-Report-Only`, using nonces for Next.js scripts), then enforce.
+- **Evidence:** [headers](evidence/2026-12-03-security-headers-live.txt).
