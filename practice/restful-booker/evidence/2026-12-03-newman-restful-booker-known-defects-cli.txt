@@ -1,0 +1,36 @@
+newman
+
+Restful-Booker API checks
+
+❏ 07 Known defects (expected to fail)
+↳ Create with required fields missing (defect RB-001)
+  POST https://restful-booker.herokuapp.com/booking [500 Internal Server Error, 773B, 212ms]
+  ✓  responds within 3000 ms
+  1. RB-001 missing fields should be 400 Bad Request
+
+┌─────────────────────────┬────────────────────┬───────────────────┐
+│                         │           executed │            failed │
+├─────────────────────────┼────────────────────┼───────────────────┤
+│              iterations │                  1 │                 0 │
+├─────────────────────────┼────────────────────┼───────────────────┤
+│                requests │                  1 │                 0 │
+├─────────────────────────┼────────────────────┼───────────────────┤
+│            test-scripts │                  2 │                 0 │
+├─────────────────────────┼────────────────────┼───────────────────┤
+│      prerequest-scripts │                  1 │                 0 │
+├─────────────────────────┼────────────────────┼───────────────────┤
+│              assertions │                  2 │                 1 │
+├─────────────────────────┴────────────────────┴───────────────────┤
+│ total run duration: 263ms                                        │
+├──────────────────────────────────────────────────────────────────┤
+│ total data received: 21B (approx)                                │
+├──────────────────────────────────────────────────────────────────┤
+│ average response time: 212ms [min: 212ms, max: 212ms, s.d.: 0µs] │
+└──────────────────────────────────────────────────────────────────┘
+
+  #  failure         detail                                                                                             
+                                                                                                                        
+ 1.  AssertionError  RB-001 missing fields should be 400 Bad Request                                                    
+                     expected response to have status code 400 but got 500                                              
+                     at assertion:0 in test-script                                                                      
+                     inside "07 Known defects (expected to fail) / Create with required fields missing (defect RB-001)" 

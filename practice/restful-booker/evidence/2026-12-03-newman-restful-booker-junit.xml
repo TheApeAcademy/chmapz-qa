@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="Restful-Booker API checks" tests="14" time="4.997">
+  <testsuite name="01 Health / Ping" id="9e2010d9-45d8-471c-bbad-3e19c4c89a28" timestamp="2026-12-03T22:14:07.606Z" tests="2" failures="0" errors="0" time="0.356">
+    <testcase name="responds within 3000 ms" time="0.356" classname="01HealthPing"/>
+    <testcase name="RB-Q01 health check answers 201 Created" time="0.356" classname="01HealthPing"/>
+  </testsuite>
+  <testsuite name="02 Auth / Create token (valid credentials)" id="97e2567e-c99a-464c-814a-8ca279cb1013" timestamp="2026-12-03T22:14:07.606Z" tests="3" failures="0" errors="0" time="0.382">
+    <testcase name="responds within 3000 ms" time="0.382" classname="02AuthCreateTokenValidCredentials"/>
+    <testcase name="status 200" time="0.382" classname="02AuthCreateTokenValidCredentials"/>
+    <testcase name="token is a 15-character hex string" time="0.382" classname="02AuthCreateTokenValidCredentials"/>
+  </testsuite>
+  <testsuite name="02 Auth / Create token (wrong password)" id="3cfba9ec-3dec-4b88-89e9-360349939856" timestamp="2026-12-03T22:14:07.606Z" tests="3" failures="0" errors="0" time="0.355">
+    <testcase name="responds within 3000 ms" time="0.355" classname="02AuthCreateTokenWrongPassword"/>
+    <testcase name="RB-Q02 failed login answers 200 (not 401)" time="0.355" classname="02AuthCreateTokenWrongPassword"/>
+    <testcase name="no token, reason Bad credentials" time="0.355" classname="02AuthCreateTokenWrongPassword"/>
+  </testsuite>
+  <testsuite name="03 Booking CRUD / Create booking" id="1632634b-3b4f-4123-a981-a80d258417da" timestamp="2026-12-03T22:14:07.606Z" tests="4" failures="0" errors="0" time="0.358">
+    <testcase name="responds within 3000 ms" time="0.358" classname="03BookingCrudCreateBooking"/>
+    <testcase name="RB-Q03 create answers 200 (not 201)" time="0.358" classname="03BookingCrudCreateBooking"/>
+    <testcase name="body matches the booking-created schema" time="0.358" classname="03BookingCrudCreateBooking"/>
+    <testcase name="echoes the sent data" time="0.358" classname="03BookingCrudCreateBooking"/>
+  </testsuite>
+  <testsuite name="03 Booking CRUD / Get booking" id="6adc17c1-e297-4a68-92bc-f9be42454231" timestamp="2026-12-03T22:14:07.606Z" tests="3" failures="0" errors="0" time="0.366">
+    <testcase name="responds within 3000 ms" time="0.366" classname="03BookingCrudGetBooking"/>
+    <testcase name="status 200" time="0.366" classname="03BookingCrudGetBooking"/>
+    <testcase name="returns the stored booking" time="0.366" classname="03BookingCrudGetBooking"/>
+  </testsuite>
+  <testsuite name="03 Booking CRUD / Update booking (token cookie)" id="d971d8ce-67bf-4d39-8fd7-6cf705779c59" timestamp="2026-12-03T22:14:07.606Z" tests="3" failures="0" errors="0" time="0.374">
+    <testcase name="responds within 3000 ms" time="0.374" classname="03BookingCrudUpdateBookingTokenCookie"/>
+    <testcase name="status 200" time="0.374" classname="03BookingCrudUpdateBookingTokenCookie"/>
+    <testcase name="fields updated" time="0.374" classname="03BookingCrudUpdateBookingTokenCookie"/>
+  </testsuite>
+  <testsuite name="03 Booking CRUD / Partial update booking" id="24cc0a1d-1a39-4316-9b96-087ce1e78e76" timestamp="2026-12-03T22:14:07.606Z" tests="3" failures="0" errors="0" time="0.328">
+    <testcase name="responds within 3000 ms" time="0.328" classname="03BookingCrudPartialUpdateBooking"/>
+    <testcase name="status 200" time="0.328" classname="03BookingCrudPartialUpdateBooking"/>
+    <testcase name="only the sent field changed" time="0.328" classname="03BookingCrudPartialUpdateBooking"/>
+  </testsuite>
+  <testsuite name="04 Filters / Filter by name" id="f13445a2-11d2-4867-a013-ba8f07784bbb" timestamp="2026-12-03T22:14:07.606Z" tests="3" failures="0" errors="0" time="0.406">
+    <testcase name="responds within 3000 ms" time="0.406" classname="04FiltersFilterByName"/>
+    <testcase name="status 200" time="0.406" classname="04FiltersFilterByName"/>
+    <testcase name="exactly the created booking" time="0.406" classname="04FiltersFilterByName"/>
+  </testsuite>
+  <testsuite name="04 Filters / Filter by checkin date" id="a258cde0-12c8-404e-86ad-b12493a341c0" timestamp="2026-12-03T22:14:07.606Z" tests="3" failures="0" errors="0" time="0.319">
+    <testcase name="responds within 3000 ms" time="0.319" classname="04FiltersFilterByCheckinDate"/>
+    <testcase name="status 200" time="0.319" classname="04FiltersFilterByCheckinDate"/>
+    <testcase name="includes the created booking" time="0.319" classname="04FiltersFilterByCheckinDate"/>
+  </testsuite>
+  <testsuite name="05 Negative / Update without token" id="fb4a9d10-6702-455e-bb67-d03a48f276dc" timestamp="2026-12-03T22:14:07.606Z" tests="2" failures="0" errors="0" time="0.356">
+    <testcase name="responds within 3000 ms" time="0.356" classname="05NegativeUpdateWithoutToken"/>
+    <testcase name="RB-Q06 refused with 403 (convention 401)" time="0.356" classname="05NegativeUpdateWithoutToken"/>
+  </testsuite>
+  <testsuite name="05 Negative / Get missing booking" id="89f8ad19-fb47-49b5-b3d4-f4ef7464cdc3" timestamp="2026-12-03T22:14:07.606Z" tests="2" failures="0" errors="0" time="0.422">
+    <testcase name="responds within 3000 ms" time="0.422" classname="05NegativeGetMissingBooking"/>
+    <testcase name="status 404" time="0.422" classname="05NegativeGetMissingBooking"/>
+  </testsuite>
+  <testsuite name="05 Negative / Create with malformed JSON" id="bcb4f411-c7bd-4ef4-b301-80aa1b6200e6" timestamp="2026-12-03T22:14:07.606Z" tests="2" failures="0" errors="0" time="0.344">
+    <testcase name="responds within 3000 ms" time="0.344" classname="05NegativeCreateWithMalformedJson"/>
+    <testcase name="status 400" time="0.344" classname="05NegativeCreateWithMalformedJson"/>
+  </testsuite>
+  <testsuite name="06 Clean-up / Delete booking" id="b23e3a6a-8f74-4b1a-b1b9-e3b78c3acde1" timestamp="2026-12-03T22:14:07.606Z" tests="2" failures="0" errors="0" time="0.309">
+    <testcase name="responds within 3000 ms" time="0.309" classname="06CleanUpDeleteBooking"/>
+    <testcase name="RB-Q05 delete answers 201 (convention 204)" time="0.309" classname="06CleanUpDeleteBooking"/>
+  </testsuite>
+  <testsuite name="06 Clean-up / Get deleted booking" id="4c1362ef-0a78-4b97-884b-1e9a89e64772" timestamp="2026-12-03T22:14:07.606Z" tests="2" failures="0" errors="0" time="0.322">
+    <testcase name="responds within 3000 ms" time="0.322" classname="06CleanUpGetDeletedBooking"/>
+    <testcase name="status 404 after delete" time="0.322" classname="06CleanUpGetDeletedBooking"/>
+  </testsuite>
+</testsuites>

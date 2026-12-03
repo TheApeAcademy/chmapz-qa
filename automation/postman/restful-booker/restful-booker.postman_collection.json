@@ -1,0 +1,532 @@
+{
+  "info": {
+    "name": "Restful-Booker API checks",
+    "description": "Functional checks for the public Restful-Booker practice API. Runs in order: health, auth, CRUD, filters, negative cases, clean-up. Quirks observed on 2026-12-03 are asserted as observed and labelled RB-Qnn; see practice/restful-booker/README.md.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "type": "text/javascript",
+        "exec": [
+          "if (!pm.collectionVariables.get('runId')) { pm.collectionVariables.set('runId', 'Nm' + Date.now().toString(36)); }"
+        ]
+      }
+    },
+    {
+      "listen": "test",
+      "script": {
+        "type": "text/javascript",
+        "exec": [
+          "pm.test('responds within 3000 ms', function () { pm.expect(pm.response.responseTime).to.be.below(3000); });"
+        ]
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "runId",
+      "value": ""
+    },
+    {
+      "key": "token",
+      "value": ""
+    },
+    {
+      "key": "bookingId",
+      "value": ""
+    }
+  ],
+  "item": [
+    {
+      "name": "01 Health",
+      "item": [
+        {
+          "name": "Ping",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/ping"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('RB-Q01 health check answers 201 Created', function () { pm.response.to.have.status(201); });"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "02 Auth",
+      "item": [
+        {
+          "name": "Create token (valid credentials)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"username\": \"{{username}}\", \"password\": \"{{password}}\"}"
+            },
+            "url": "{{baseUrl}}/auth"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('status 200', function () { pm.response.to.have.status(200); });",
+                  "const body = pm.response.json();",
+                  "pm.test('token is a 15-character hex string', function () { pm.expect(body.token).to.match(/^[a-f0-9]{15}$/); });",
+                  "pm.collectionVariables.set('token', body.token);"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Create token (wrong password)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"username\": \"{{username}}\", \"password\": \"wrong\"}"
+            },
+            "url": "{{baseUrl}}/auth"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('RB-Q02 failed login answers 200 (not 401)', function () { pm.response.to.have.status(200); });",
+                  "pm.test('no token, reason Bad credentials', function () { pm.expect(pm.response.json()).to.eql({ reason: 'Bad credentials' }); });"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "03 Booking CRUD",
+      "item": [
+        {
+          "name": "Create booking",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"firstname\": \"QaNewman\", \"lastname\": \"{{runId}}\", \"totalprice\": 180, \"depositpaid\": true, \"bookingdates\": {\"checkin\": \"2027-04-01\", \"checkout\": \"2027-04-03\"}, \"additionalneeds\": \"Breakfast\"}"
+            },
+            "url": "{{baseUrl}}/booking"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('RB-Q03 create answers 200 (not 201)', function () { pm.response.to.have.status(200); });",
+                  "const schema = { type: 'object', required: ['bookingid', 'booking'], properties: { bookingid: { type: 'integer' }, booking: { type: 'object', required: ['firstname','lastname','totalprice','depositpaid','bookingdates'], properties: { firstname: {type:'string'}, lastname: {type:'string'}, totalprice: {type:'number'}, depositpaid: {type:'boolean'}, bookingdates: { type: 'object', required: ['checkin','checkout'] }, additionalneeds: {type:'string'} } } } };",
+                  "pm.test('body matches the booking-created schema', function () { pm.response.to.have.jsonSchema(schema); });",
+                  "const body = pm.response.json();",
+                  "pm.test('echoes the sent data', function () { pm.expect(body.booking.lastname).to.eql(pm.collectionVariables.get('runId')); pm.expect(body.booking.totalprice).to.eql(180); });",
+                  "pm.collectionVariables.set('bookingId', body.bookingid);"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Get booking",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{baseUrl}}/booking/{{bookingId}}"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('status 200', function () { pm.response.to.have.status(200); });",
+                  "pm.test('returns the stored booking', function () { const b = pm.response.json(); pm.expect(b.firstname).to.eql('QaNewman'); pm.expect(b.bookingdates).to.eql({ checkin: '2027-04-01', checkout: '2027-04-03' }); });"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Update booking (token cookie)",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Cookie",
+                "value": "token={{token}}"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"firstname\": \"QaNewmanUpd\", \"lastname\": \"{{runId}}\", \"totalprice\": 220, \"depositpaid\": false, \"bookingdates\": {\"checkin\": \"2027-04-01\", \"checkout\": \"2027-04-04\"}, \"additionalneeds\": \"Dinner\"}"
+            },
+            "url": "{{baseUrl}}/booking/{{bookingId}}"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('status 200', function () { pm.response.to.have.status(200); });",
+                  "pm.test('fields updated', function () { const b = pm.response.json(); pm.expect(b.firstname).to.eql('QaNewmanUpd'); pm.expect(b.totalprice).to.eql(220); pm.expect(b.depositpaid).to.eql(false); });"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Partial update booking",
+          "request": {
+            "method": "PATCH",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Cookie",
+                "value": "token={{token}}"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"additionalneeds\": \"Late checkout\"}"
+            },
+            "url": "{{baseUrl}}/booking/{{bookingId}}"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('status 200', function () { pm.response.to.have.status(200); });",
+                  "pm.test('only the sent field changed', function () { const b = pm.response.json(); pm.expect(b.additionalneeds).to.eql('Late checkout'); pm.expect(b.firstname).to.eql('QaNewmanUpd'); });"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "04 Filters",
+      "item": [
+        {
+          "name": "Filter by name",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/booking?firstname=QaNewmanUpd&lastname={{runId}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "booking"
+              ],
+              "query": [
+                {
+                  "key": "firstname",
+                  "value": "QaNewmanUpd"
+                },
+                {
+                  "key": "lastname",
+                  "value": "{{runId}}"
+                }
+              ]
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('status 200', function () { pm.response.to.have.status(200); });",
+                  "pm.test('exactly the created booking', function () { pm.expect(pm.response.json()).to.eql([{ bookingid: Number(pm.collectionVariables.get('bookingId')) }]); });"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Filter by checkin date",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/booking?checkin=2027-03-31",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "booking"
+              ],
+              "query": [
+                {
+                  "key": "checkin",
+                  "value": "2027-03-31"
+                }
+              ]
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('status 200', function () { pm.response.to.have.status(200); });",
+                  "pm.test('includes the created booking', function () { const ids = pm.response.json().map(function (x) { return x.bookingid; }); pm.expect(ids).to.include(Number(pm.collectionVariables.get('bookingId'))); });"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "05 Negative",
+      "item": [
+        {
+          "name": "Update without token",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"firstname\": \"Hacker\", \"lastname\": \"X\", \"totalprice\": 1, \"depositpaid\": true, \"bookingdates\": {\"checkin\": \"2027-04-01\", \"checkout\": \"2027-04-03\"}}"
+            },
+            "url": "{{baseUrl}}/booking/{{bookingId}}"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('RB-Q06 refused with 403 (convention 401)', function () { pm.response.to.have.status(403); });"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Get missing booking",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{baseUrl}}/booking/999999999"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('status 404', function () { pm.response.to.have.status(404); });"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Create with malformed JSON",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"firstname\": \"broken\""
+            },
+            "url": "{{baseUrl}}/booking"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('status 400', function () { pm.response.to.have.status(400); });"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "06 Clean-up",
+      "item": [
+        {
+          "name": "Delete booking",
+          "request": {
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "Cookie",
+                "value": "token={{token}}"
+              }
+            ],
+            "url": "{{baseUrl}}/booking/{{bookingId}}"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('RB-Q05 delete answers 201 (convention 204)', function () { pm.response.to.have.status(201); });"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Get deleted booking",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{baseUrl}}/booking/{{bookingId}}"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('status 404 after delete', function () { pm.response.to.have.status(404); });"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "07 Known defects (expected to fail)",
+      "description": "Assertions that state the correct behaviour for defects observed on 2026-12-03. They fail while the defect exists. CI runs this folder as a non-gating step.",
+      "item": [
+        {
+          "name": "Create with required fields missing (defect RB-001)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"firstname\": \"OnlyFirstName\"}"
+            },
+            "url": "{{baseUrl}}/booking"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "// Expected 400. Observed 500 on 2026-12-03 (RB-001). This assertion records the defect: it fails while the defect exists.",
+                  "pm.test('RB-001 missing fields should be 400 Bad Request', function () { pm.response.to.have.status(400); });"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "qa-postman-newman",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Postman collections run headless with Newman",
+  "scripts": {
+    "test:restful-booker": "newman run restful-booker/restful-booker.postman_collection.json -e restful-booker/restful-booker.postman_environment.json --folder \"01 Health\" --folder \"02 Auth\" --folder \"03 Booking CRUD\" --folder \"04 Filters\" --folder \"05 Negative\" --folder \"06 Clean-up\" --reporters cli,junit,json,htmlextra --reporter-junit-export reports/restful-booker-junit.xml --reporter-json-export reports/restful-booker.json --reporter-htmlextra-export reports/restful-booker.html",
+    "test:restful-booker:known-defects": "newman run restful-booker/restful-booker.postman_collection.json -e restful-booker/restful-booker.postman_environment.json --folder \"07 Known defects (expected to fail)\" --reporters cli,junit --reporter-junit-export reports/restful-booker-known-defects-junit.xml"
+  },
+  "devDependencies": {
+    "newman": "6.2.3",
+    "newman-reporter-htmlextra": "1.23.1"
+  }
+}

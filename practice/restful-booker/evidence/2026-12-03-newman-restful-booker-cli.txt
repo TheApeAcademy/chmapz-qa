@@ -1,0 +1,108 @@
+newman
+
+Restful-Booker API checks
+
+❏ 01 Health
+↳ Ping
+  GET https://restful-booker.herokuapp.com/ping [201 Created, 747B, 356ms]
+  ✓  responds within 3000 ms
+  ✓  RB-Q01 health check answers 201 Created
+
+❏ 02 Auth
+↳ Create token (valid credentials)
+  POST https://restful-booker.herokuapp.com/auth [200 OK, 766B, 382ms]
+  ✓  responds within 3000 ms
+  ✓  status 200
+  ✓  token is a 15-character hex string
+
+↳ Create token (wrong password)
+  POST https://restful-booker.herokuapp.com/auth [200 OK, 767B, 355ms]
+  ✓  responds within 3000 ms
+  ✓  RB-Q02 failed login answers 200 (not 401)
+  ✓  no token, reason Bad credentials
+
+❏ 03 Booking CRUD
+↳ Create booking
+  POST https://restful-booker.herokuapp.com/booking [200 OK, 947B, 358ms]
+  ✓  responds within 3000 ms
+  ✓  RB-Q03 create answers 200 (not 201)
+  ✓  body matches the booking-created schema
+  ✓  echoes the sent data
+
+↳ Get booking
+  GET https://restful-booker.herokuapp.com/booking/1644 [200 OK, 918B, 366ms]
+  ✓  responds within 3000 ms
+  ✓  status 200
+  ✓  returns the stored booking
+
+↳ Update booking (token cookie)
+  PUT https://restful-booker.herokuapp.com/booking/1644 [200 OK, 919B, 374ms]
+  ✓  responds within 3000 ms
+  ✓  status 200
+  ✓  fields updated
+
+↳ Partial update booking
+  PATCH https://restful-booker.herokuapp.com/booking/1644 [200 OK, 926B, 328ms]
+  ✓  responds within 3000 ms
+  ✓  status 200
+  ✓  only the sent field changed
+
+❏ 04 Filters
+↳ Filter by name
+  GET https://restful-booker.herokuapp.com/booking?firstname=QaNewmanUpd&lastname=Nmmx843p4y [200 OK, 759B, 406ms]
+  ✓  responds within 3000 ms
+  ✓  status 200
+  ✓  exactly the created booking
+
+↳ Filter by checkin date
+  GET https://restful-booker.herokuapp.com/booking?checkin=2027-03-31 [200 OK, 763B, 319ms]
+  ✓  responds within 3000 ms
+  ✓  status 200
+  ✓  includes the created booking
+
+❏ 05 Negative
+↳ Update without token
+  PUT https://restful-booker.herokuapp.com/booking/1644 [403 Forbidden, 751B, 356ms]
+  ✓  responds within 3000 ms
+  ✓  RB-Q06 refused with 403 (convention 401)
+
+↳ Get missing booking
+  GET https://restful-booker.herokuapp.com/booking/999999999 [404 Not Found, 751B, 422ms]
+  ✓  responds within 3000 ms
+  ✓  status 404
+
+↳ Create with malformed JSON
+  POST https://restful-booker.herokuapp.com/booking [400 Bad Request, 764B, 344ms]
+  ✓  responds within 3000 ms
+  ✓  status 400
+
+❏ 06 Clean-up
+↳ Delete booking
+  DELETE https://restful-booker.herokuapp.com/booking/1644 [201 Created, 755B, 309ms]
+  ✓  responds within 3000 ms
+  ✓  RB-Q05 delete answers 201 (convention 204)
+
+↳ Get deleted booking
+  GET https://restful-booker.herokuapp.com/booking/1644 [404 Not Found, 759B, 322ms]
+  ✓  responds within 3000 ms
+  ✓  status 404 after delete
+
+┌─────────────────────────┬────────────────────┬────────────────────┐
+│                         │           executed │             failed │
+├─────────────────────────┼────────────────────┼────────────────────┤
+│              iterations │                  1 │                  0 │
+├─────────────────────────┼────────────────────┼────────────────────┤
+│                requests │                 14 │                  0 │
+├─────────────────────────┼────────────────────┼────────────────────┤
+│            test-scripts │                 28 │                  0 │
+├─────────────────────────┼────────────────────┼────────────────────┤
+│      prerequest-scripts │                 14 │                  0 │
+├─────────────────────────┼────────────────────┼────────────────────┤
+│              assertions │                 37 │                  0 │
+├─────────────────────────┴────────────────────┴────────────────────┤
+│ total run duration: 5.4s                                          │
+├───────────────────────────────────────────────────────────────────┤
+│ total data received: 897B (approx)                                │
+├───────────────────────────────────────────────────────────────────┤
+│ average response time: 356ms [min: 309ms, max: 422ms, s.d.: 31ms] │
+└───────────────────────────────────────────────────────────────────┘
