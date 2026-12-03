@@ -11,6 +11,7 @@ Date: 2026-12-03. Everything below was observed in this session (repo contents, 
 | `DOBERMAN-` | Vite + React app, Chrome extension (MV3, `<all_urls>`), 4 edge functions, 1 migration | 53b33b3, 2026-06-02 |
 | `PM-PORTFOLIO-` | Personal PM portfolio site (React + Vite + Three.js). Not ApeAcademy | 3060a79 |
 | `ZEBRAISH-` | Pitch decks, proposals, collaboration agreements (HTML, PDF, PPTX). Not a website codebase | 61eb0fc |
+| `BANKYS-PORTFOLIO` | **The real Zebraish product** (confirmed by the product owner 2026-12-03). npm-workspace monorepo: `apps/studio` (public site, `/start` configurator, Flutterwave checkout, webhook, client tracker, collaborator dashboard), `apps/admin` (founder admin with MFA, payments, payouts, audit log, cron routes), `packages/lib` (auth, rate limit, contact), 42 Supabase migrations. Read-only clone in this session | 5363ec1, 2026-10-08 |
 
 No ApeAcademy code repository is attached to this session.
 
@@ -20,7 +21,7 @@ No ApeAcademy code repository is attached to this session.
 |---|---|---|---|
 | Champzz | champzz.vercel.app (Vercel project `champzz`) | `champzz`, ACTIVE_HEALTHY | 22 auth users, 12 organisations (all demo clubs incl. test club `grace-kids-lekki`), 68 public tables, 18 migrations applied (latest 20261203154907) |
 | DOBERMAN | doberman-kappa.vercel.app (Vercel projects `doberman`, `doberman.eec`) | `DOBERMAN`, ACTIVE_HEALTHY | 8 auth users, 30 public tables, 18 deployed edge functions |
-| Zebraish | Unknown (only `zebraish-dealer-demo` on Vercel) | `zebraish`, INACTIVE (paused) | Website location not confirmed |
+| Zebraish | zebraish.com and www.zebraish.com (308 to apex), Vercel project `bankys-portfolio` (Next.js) | `zebraish` (`rxyqoaucuwdgpbzgfjqp`), INACTIVE (paused) | Front end domain attached. With the backend paused, every feature that reads the database (login, `/start`, `/track`, dashboards, checkout) is expected to fail on live. Not yet verified: no network access from this session. Admin app domain unknown |
 | ApeAcademy | Several Vercel projects (`theapeacademy`, `the-ape-academy`, `the_ape_academy_v2`, others) | `theapeacademy`, INACTIVE | Being rebuilt; no code in this session |
 
 Reachability from this cloud session: **blocked**. The session's network proxy refused HTTPS to champzz.vercel.app and doberman-kappa.vercel.app (CONNECT 403). The environment allowlist needs updating before any live UI, API or security test can run from here.
@@ -40,7 +41,8 @@ Reachability from this cloud session: **blocked**. The session's network proxy r
 |---|---|
 | Champzz | Local Supabase stack from the repo migrations for all write, destructive, fuzz and load tests. Production used read-only plus UI tests with the existing test-club accounts. Optional later: a Supabase branch (paid) |
 | DOBERMAN | Second Supabase project would exceed the free-plan cap. Proposal: test production with `qa-user-a` / `qa-user-b`, read-only SQL, no load. Paid endpoints called a capped number of times |
-| Zebraish, ApeAcademy | Pending answers (where is the site, where is the code) |
+| Zebraish | Local Supabase stack from the 42 repo migrations for checkout, webhook, payouts and role tests. Live zebraish.com for read-only UI, SEO, a11y and performance once the backend is restored |
+| ApeAcademy | Pending answer (where is the code) |
 
 ## 5. Blocked until answered
 
