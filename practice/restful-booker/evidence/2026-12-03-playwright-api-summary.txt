@@ -1,0 +1,29 @@
+Report: reports/results.json
+Started: 2026-12-03T22:10:36.316Z  Duration: 91.5 s
+Totals (Playwright stats): expected=139 unexpected=3 flaky=0 skipped=4
+
+Per project:
+┌────────────────────┬───────┬────────┬─────────────────────────────────┬────────┬───────┬─────────┐
+│ (index)            │ total │ passed │ expected-failure (known defect) │ failed │ flaky │ skipped │
+├────────────────────┼───────┼────────┼─────────────────────────────────┼────────┼───────┼─────────┤
+│ restful-booker-api │ 35    │ 30     │ 5                               │ 0      │ 0     │ 0       │
+└────────────────────┴───────┴────────┴─────────────────────────────────┴────────┴───────┴─────────┘
+
+Known-defect tests (marked test.fail; failing as expected):
+  [restful-booker-api] RB-001  Restful-Booker input validation > RB-TC-052 invalid booking is rejected with 400: required fields missing  -> still failing (defect present)
+  [restful-booker-api] RB-002  Restful-Booker input validation > RB-TC-052 invalid booking is rejected with 400: totalprice is not a number  -> still failing (defect present)
+  [restful-booker-api] RB-003  Restful-Booker input validation > RB-TC-052 invalid booking is rejected with 400: checkout is before checkin  -> still failing (defect present)
+  [restful-booker-api] RB-004  Restful-Booker input validation > RB-TC-052 invalid booking is rejected with 400: checkin is not a date  -> still failing (defect present)
+  [restful-booker-api] RB-005  Restful-Booker input validation > RB-TC-052 invalid booking is rejected with 400: totalprice is negative  -> still failing (defect present)
+
+Recorded observations:
+  [restful-booker-api] Restful-Booker booking CRUD > RB-TC-012 read a booking as XML: content-type = text/html; charset=utf-8
+  [restful-booker-api] Restful-Booker input validation > RB-TC-052 invalid booking is rejected with 400: required fields missing: observed-status = 500
+  [restful-booker-api] Restful-Booker input validation > RB-TC-052 invalid booking is rejected with 400: totalprice is not a number: observed-status = 200
+  [restful-booker-api] Restful-Booker input validation > RB-TC-052 invalid booking is rejected with 400: totalprice is not a number: stored-as = {"firstname":"QaPw","lastname":"Runmx840p2s8869","totalprice":null,"depositpaid":true,"bookingdates":{"checkin":"2027-03-01","checkout":"2027-03-05"},"additionalneeds":"Breakfast"}
+  [restful-booker-api] Restful-Booker input validation > RB-TC-052 invalid booking is rejected with 400: checkout is before checkin: observed-status = 200
+  [restful-booker-api] Restful-Booker input validation > RB-TC-052 invalid booking is rejected with 400: checkout is before checkin: stored-as = {"firstname":"QaPw","lastname":"Runmx840p3b4328","totalprice":245,"depositpaid":true,"bookingdates":{"checkin":"2027-02-10","checkout":"2027-02-01"},"additionalneeds":"Breakfast"}
+  [restful-booker-api] Restful-Booker input validation > RB-TC-052 invalid booking is rejected with 400: checkin is not a date: observed-status = 200
+  [restful-booker-api] Restful-Booker input validation > RB-TC-052 invalid booking is rejected with 400: checkin is not a date: stored-as = {"firstname":"QaPw","lastname":"Runmx840p2s7323","totalprice":245,"depositpaid":true,"bookingdates":{"checkin":"0NaN-aN-aN","checkout":"2027-02-01"},"additionalneeds":"Breakfast"}
+  [restful-booker-api] Restful-Booker input validation > RB-TC-052 invalid booking is rejected with 400: totalprice is negative: observed-status = 200
+  [restful-booker-api] Restful-Booker input validation > RB-TC-052 invalid booking is rejected with 400: totalprice is negative: stored-as = {"firstname":"QaPw","lastname":"Runmx840p3b1414","totalprice":-50,"depositpaid":true,"bookingdates":{"checkin":"2027-03-01","checkout":"2027-03-05"},"additionalneeds":"Breakfast"}

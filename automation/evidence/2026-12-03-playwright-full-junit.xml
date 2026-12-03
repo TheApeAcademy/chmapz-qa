@@ -1,0 +1,910 @@
+<testsuites id="" name="" tests="146" failures="3" skipped="4" errors="0" time="91.53413200000001">
+<testsuite name="ui/champzz/auth.setup.ts" timestamp="2026-12-03T22:10:36.437Z" hostname="champzz-setup" tests="3" failures="0" skipped="3" time="0.587" errors="0">
+<testcase name="TC-001: log in as leader and save the session" classname="ui/champzz/auth.setup.ts">
+<properties>
+<property name="skip" value="LEADER_USER / _PASS not set in .env">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="TC-001: log in as teacher and save the session" classname="ui/champzz/auth.setup.ts">
+<properties>
+<property name="skip" value="TEACHER_USER / _PASS not set in .env">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="TC-001: log in as parent and save the session" classname="ui/champzz/auth.setup.ts">
+<properties>
+<property name="skip" value="PARENT_USER / _PASS not set in .env">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="ui/champzz/a11y.spec.ts" timestamp="2026-12-03T22:10:36.437Z" hostname="champzz-chromium" tests="10" failures="3" skipped="0" time="42.636" errors="0">
+<testcase name="A11Y: / has no serious or critical WCAG 2.1 AA violations" classname="ui/champzz/a11y.spec.ts" time="8.141">
+<properties>
+<property name="axe-critical" value="aria-required-children (1 nodes): Certain ARIA roles must contain particular children">
+</property>
+<property name="axe-serious" value="color-contrast (4 nodes): Elements must meet minimum color contrast ratio thresholds">
+</property>
+<property name="axe-serious" value="label-content-name-mismatch (2 nodes): Elements must have their visible text as part of their accessible name">
+</property>
+<property name="axe-serious" value="scrollable-region-focusable (1 nodes): Scrollable region must have keyboard access">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/a11y-A11Y-has-no-serious-or-critical-WCAG-2-1-AA-violations-champzz-chromium/test-failed-1.png]]
+
+[[ATTACHMENT|../test-results/a11y-A11Y-has-no-serious-or-critical-WCAG-2-1-AA-violations-champzz-chromium/error-context.md]]
+
+[[ATTACHMENT|../test-results/a11y-A11Y-has-no-serious-or-critical-WCAG-2-1-AA-violations-champzz-chromium/trace.zip]]
+]]>
+</system-out>
+<failure message="[" type="expect.toEqual">
+<![CDATA[  [champzz-chromium] › ui/champzz/a11y.spec.ts:12:7 › A11Y: / has no serious or critical WCAG 2.1 AA violations @a11y @regression 
+
+    Error: [
+      {
+        "id": "aria-required-children",
+        "impact": "critical",
+        "help": "Certain ARIA roles must contain particular children",
+        "nodes": 1,
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-required-children?application=playwright"
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "nodes": 4,
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright"
+      },
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "help": "Elements must have their visible text as part of their accessible name",
+        "nodes": 2,
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright"
+      },
+      {
+        "id": "scrollable-region-focusable",
+        "impact": "serious",
+        "help": "Scrollable region must have keyboard access",
+        "nodes": 1,
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/scrollable-region-focusable?application=playwright"
+      }
+    ]
+
+    expect(received).toEqual(expected) // deep equality
+
+    - Expected  -  1
+    + Received  + 30
+
+    - Array []
+    + Array [
+    +   Object {
+    +     "help": "Certain ARIA roles must contain particular children",
+    +     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-required-children?application=playwright",
+    +     "id": "aria-required-children",
+    +     "impact": "critical",
+    +     "nodes": 1,
+    +   },
+    +   Object {
+    +     "help": "Elements must meet minimum color contrast ratio thresholds",
+    +     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+    +     "id": "color-contrast",
+    +     "impact": "serious",
+    +     "nodes": 4,
+    +   },
+    +   Object {
+    +     "help": "Elements must have their visible text as part of their accessible name",
+    +     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright",
+    +     "id": "label-content-name-mismatch",
+    +     "impact": "serious",
+    +     "nodes": 2,
+    +   },
+    +   Object {
+    +     "help": "Scrollable region must have keyboard access",
+    +     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/scrollable-region-focusable?application=playwright",
+    +     "id": "scrollable-region-focusable",
+    +     "impact": "serious",
+    +     "nodes": 1,
+    +   },
+    + ]
+
+      15 |     const summary = await scanA11y(page, testInfo);
+      16 |     for (const v of summary.violations) testInfo.annotations.push({ type: `axe-${v.impact}`, description: `${v.id} (${v.nodes} nodes): ${v.help}` });
+    > 17 |     expect(blocking(summary), JSON.stringify(blocking(summary), null, 2)).toEqual([]);
+         |                                                                           ^
+      18 |   });
+      19 | }
+      20 |
+        at /home/user/chmapz-qa/.claude/worktrees/agent-a2fb9c6a2af80a102/automation/playwright/tests/ui/champzz/a11y.spec.ts:17:75
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../test-results/a11y-A11Y-has-no-serious-or-critical-WCAG-2-1-AA-violations-champzz-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../test-results/a11y-A11Y-has-no-serious-or-critical-WCAG-2-1-AA-violations-champzz-chromium/error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../test-results/a11y-A11Y-has-no-serious-or-critical-WCAG-2-1-AA-violations-champzz-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace ../test-results/a11y-A11Y-has-no-serious-or-critical-WCAG-2-1-AA-violations-champzz-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="A11Y: /login has no serious or critical WCAG 2.1 AA violations" classname="ui/champzz/a11y.spec.ts" time="6.157">
+</testcase>
+<testcase name="A11Y: /signup has no serious or critical WCAG 2.1 AA violations" classname="ui/champzz/a11y.spec.ts" time="5.188">
+</testcase>
+<testcase name="A11Y: /pricing has no serious or critical WCAG 2.1 AA violations" classname="ui/champzz/a11y.spec.ts" time="4.094">
+</testcase>
+<testcase name="A11Y: /clubs has no serious or critical WCAG 2.1 AA violations" classname="ui/champzz/a11y.spec.ts" time="3.759">
+<properties>
+<property name="axe-serious" value="color-contrast (10 nodes): Elements must meet minimum color contrast ratio thresholds">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/a11y-A11Y-clubs-has-no-ser-f70e5-ical-WCAG-2-1-AA-violations-champzz-chromium/test-failed-1.png]]
+
+[[ATTACHMENT|../test-results/a11y-A11Y-clubs-has-no-ser-f70e5-ical-WCAG-2-1-AA-violations-champzz-chromium/error-context.md]]
+
+[[ATTACHMENT|../test-results/a11y-A11Y-clubs-has-no-ser-f70e5-ical-WCAG-2-1-AA-violations-champzz-chromium/trace.zip]]
+]]>
+</system-out>
+<failure message="[" type="expect.toEqual">
+<![CDATA[  [champzz-chromium] › ui/champzz/a11y.spec.ts:12:7 › A11Y: /clubs has no serious or critical WCAG 2.1 AA violations @a11y @regression 
+
+    Error: [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "nodes": 10,
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright"
+      }
+    ]
+
+    expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 9
+
+    - Array []
+    + Array [
+    +   Object {
+    +     "help": "Elements must meet minimum color contrast ratio thresholds",
+    +     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+    +     "id": "color-contrast",
+    +     "impact": "serious",
+    +     "nodes": 10,
+    +   },
+    + ]
+
+      15 |     const summary = await scanA11y(page, testInfo);
+      16 |     for (const v of summary.violations) testInfo.annotations.push({ type: `axe-${v.impact}`, description: `${v.id} (${v.nodes} nodes): ${v.help}` });
+    > 17 |     expect(blocking(summary), JSON.stringify(blocking(summary), null, 2)).toEqual([]);
+         |                                                                           ^
+      18 |   });
+      19 | }
+      20 |
+        at /home/user/chmapz-qa/.claude/worktrees/agent-a2fb9c6a2af80a102/automation/playwright/tests/ui/champzz/a11y.spec.ts:17:75
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../test-results/a11y-A11Y-clubs-has-no-ser-f70e5-ical-WCAG-2-1-AA-violations-champzz-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../test-results/a11y-A11Y-clubs-has-no-ser-f70e5-ical-WCAG-2-1-AA-violations-champzz-chromium/error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../test-results/a11y-A11Y-clubs-has-no-ser-f70e5-ical-WCAG-2-1-AA-violations-champzz-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace ../test-results/a11y-A11Y-clubs-has-no-ser-f70e5-ical-WCAG-2-1-AA-violations-champzz-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="A11Y: /features has no serious or critical WCAG 2.1 AA violations" classname="ui/champzz/a11y.spec.ts" time="3.196">
+</testcase>
+<testcase name="A11Y: /safety has no serious or critical WCAG 2.1 AA violations" classname="ui/champzz/a11y.spec.ts" time="3.31">
+<properties>
+<property name="axe-serious" value="color-contrast (1 nodes): Elements must meet minimum color contrast ratio thresholds">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/a11y-A11Y-safety-has-no-se-fc72b-ical-WCAG-2-1-AA-violations-champzz-chromium/test-failed-1.png]]
+
+[[ATTACHMENT|../test-results/a11y-A11Y-safety-has-no-se-fc72b-ical-WCAG-2-1-AA-violations-champzz-chromium/error-context.md]]
+
+[[ATTACHMENT|../test-results/a11y-A11Y-safety-has-no-se-fc72b-ical-WCAG-2-1-AA-violations-champzz-chromium/trace.zip]]
+]]>
+</system-out>
+<failure message="[" type="expect.toEqual">
+<![CDATA[  [champzz-chromium] › ui/champzz/a11y.spec.ts:12:7 › A11Y: /safety has no serious or critical WCAG 2.1 AA violations @a11y @regression 
+
+    Error: [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "nodes": 1,
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright"
+      }
+    ]
+
+    expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 9
+
+    - Array []
+    + Array [
+    +   Object {
+    +     "help": "Elements must meet minimum color contrast ratio thresholds",
+    +     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+    +     "id": "color-contrast",
+    +     "impact": "serious",
+    +     "nodes": 1,
+    +   },
+    + ]
+
+      15 |     const summary = await scanA11y(page, testInfo);
+      16 |     for (const v of summary.violations) testInfo.annotations.push({ type: `axe-${v.impact}`, description: `${v.id} (${v.nodes} nodes): ${v.help}` });
+    > 17 |     expect(blocking(summary), JSON.stringify(blocking(summary), null, 2)).toEqual([]);
+         |                                                                           ^
+      18 |   });
+      19 | }
+      20 |
+        at /home/user/chmapz-qa/.claude/worktrees/agent-a2fb9c6a2af80a102/automation/playwright/tests/ui/champzz/a11y.spec.ts:17:75
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../test-results/a11y-A11Y-safety-has-no-se-fc72b-ical-WCAG-2-1-AA-violations-champzz-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../test-results/a11y-A11Y-safety-has-no-se-fc72b-ical-WCAG-2-1-AA-violations-champzz-chromium/error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../test-results/a11y-A11Y-safety-has-no-se-fc72b-ical-WCAG-2-1-AA-violations-champzz-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace ../test-results/a11y-A11Y-safety-has-no-se-fc72b-ical-WCAG-2-1-AA-violations-champzz-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="A11Y: /privacy has no serious or critical WCAG 2.1 AA violations" classname="ui/champzz/a11y.spec.ts" time="3.409">
+</testcase>
+<testcase name="A11Y: /terms has no serious or critical WCAG 2.1 AA violations" classname="ui/champzz/a11y.spec.ts" time="2.479">
+</testcase>
+<testcase name="A11Y: login form fields have accessible names and the error is announced" classname="ui/champzz/a11y.spec.ts" time="2.903">
+</testcase>
+</testsuite>
+<testsuite name="ui/champzz/auth.spec.ts" timestamp="2026-12-03T22:10:36.437Z" hostname="champzz-chromium" tests="3" failures="0" skipped="1" time="5.777" errors="0">
+<testcase name="TC-002: unknown user is rejected with an error" classname="ui/champzz/auth.spec.ts" time="3.663">
+</testcase>
+<testcase name="TC-003: wrong password shows the same message as an unknown user" classname="ui/champzz/auth.spec.ts">
+<properties>
+<property name="skip" value="LEADER_USER not set in .env">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="TC-006: signed-out user is redirected from /onboarding" classname="ui/champzz/auth.spec.ts" time="1.909">
+</testcase>
+</testsuite>
+<testsuite name="ui/champzz/smoke.spec.ts" timestamp="2026-12-03T22:10:36.437Z" hostname="champzz-chromium" tests="10" failures="0" skipped="0" time="14.125" errors="0">
+<testcase name="public page loads: /" classname="ui/champzz/smoke.spec.ts" time="2.195">
+</testcase>
+<testcase name="public page loads: /login" classname="ui/champzz/smoke.spec.ts" time="1.812">
+</testcase>
+<testcase name="public page loads: /signup" classname="ui/champzz/smoke.spec.ts" time="1.385">
+</testcase>
+<testcase name="public page loads: /features" classname="ui/champzz/smoke.spec.ts" time="0.983">
+</testcase>
+<testcase name="public page loads: /safety" classname="ui/champzz/smoke.spec.ts" time="1.135">
+</testcase>
+<testcase name="public page loads: /pricing" classname="ui/champzz/smoke.spec.ts" time="1.265">
+</testcase>
+<testcase name="public page loads: /privacy" classname="ui/champzz/smoke.spec.ts" time="0.999">
+</testcase>
+<testcase name="public page loads: /terms" classname="ui/champzz/smoke.spec.ts" time="0.802">
+</testcase>
+<testcase name="login page shows the sign-in form" classname="ui/champzz/smoke.spec.ts" time="1.62">
+</testcase>
+<testcase name="login rejects invalid credentials" classname="ui/champzz/smoke.spec.ts" time="1.929">
+</testcase>
+</testsuite>
+<testsuite name="ui/saucedemo/cart.spec.ts" timestamp="2026-12-03T22:10:36.437Z" hostname="saucedemo-chromium" tests="5" failures="0" skipped="0" time="10.476" errors="0">
+<testcase name="SauceDemo cart › SD-TC-030 adding and removing on the inventory updates the badge" classname="ui/saucedemo/cart.spec.ts" time="1.947">
+</testcase>
+<testcase name="SauceDemo cart › SD-TC-031 cart lists exactly the products that were added" classname="ui/saucedemo/cart.spec.ts" time="2.098">
+</testcase>
+<testcase name="SauceDemo cart › SD-TC-032 removing from the cart page updates list and badge" classname="ui/saucedemo/cart.spec.ts" time="2.557">
+</testcase>
+<testcase name="SauceDemo cart › SD-TC-033 cart survives navigation and a page reload" classname="ui/saucedemo/cart.spec.ts" time="2.075">
+</testcase>
+<testcase name="SauceDemo cart › SD-TC-034 all six products can be added" classname="ui/saucedemo/cart.spec.ts" time="1.799">
+</testcase>
+</testsuite>
+<testsuite name="ui/saucedemo/checkout.spec.ts" timestamp="2026-12-03T22:10:36.437Z" hostname="saucedemo-chromium" tests="8" failures="0" skipped="0" time="31.148" errors="0">
+<testcase name="SauceDemo checkout › SD-TC-040 happy path: two products, correct totals, order confirmed" classname="ui/saucedemo/checkout.spec.ts" time="2.09">
+</testcase>
+<testcase name="SauceDemo checkout › SD-TC-041 validation: first name missing" classname="ui/saucedemo/checkout.spec.ts" time="1.796">
+</testcase>
+<testcase name="SauceDemo checkout › SD-TC-041 validation: last name missing" classname="ui/saucedemo/checkout.spec.ts" time="2.124">
+</testcase>
+<testcase name="SauceDemo checkout › SD-TC-041 validation: postal code missing" classname="ui/saucedemo/checkout.spec.ts" time="2.107">
+</testcase>
+<testcase name="SauceDemo checkout › SD-TC-041 validation: all fields empty" classname="ui/saucedemo/checkout.spec.ts" time="2.221">
+</testcase>
+<testcase name="SauceDemo checkout › SD-TC-042 cancel on the overview returns to the inventory and keeps the cart" classname="ui/saucedemo/checkout.spec.ts" time="2.885">
+</testcase>
+<testcase name="SauceDemo checkout › SD-TC-043 checkout overview shows the item total as currency (two decimals)" classname="ui/saucedemo/checkout.spec.ts" time="9.541">
+<properties>
+<property name="fail" value="Known defect SD-014">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/checkout-SauceDemo-checkou-b185e-l-as-currency-two-decimals--saucedemo-chromium/error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="SauceDemo checkout › SD-TC-044 checkout with an empty cart is not possible" classname="ui/saucedemo/checkout.spec.ts" time="8.384">
+<properties>
+<property name="fail" value="Known defect SD-015">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/checkout-SauceDemo-checkou-ec30b--empty-cart-is-not-possible-saucedemo-chromium/error-context.md]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="ui/saucedemo/inventory.spec.ts" timestamp="2026-12-03T22:10:36.437Z" hostname="saucedemo-chromium" tests="7" failures="0" skipped="0" time="8.383" errors="0">
+<testcase name="SauceDemo inventory › SD-TC-020 shows the six catalogue products with their prices" classname="ui/saucedemo/inventory.spec.ts" time="1.244">
+</testcase>
+<testcase name="SauceDemo inventory › SD-TC-021 sort Name (A to Z)" classname="ui/saucedemo/inventory.spec.ts" time="1.667">
+</testcase>
+<testcase name="SauceDemo inventory › SD-TC-021 sort Name (Z to A)" classname="ui/saucedemo/inventory.spec.ts" time="0.995">
+</testcase>
+<testcase name="SauceDemo inventory › SD-TC-021 sort Price (low to high)" classname="ui/saucedemo/inventory.spec.ts" time="1.065">
+</testcase>
+<testcase name="SauceDemo inventory › SD-TC-021 sort Price (high to low)" classname="ui/saucedemo/inventory.spec.ts" time="0.947">
+</testcase>
+<testcase name="SauceDemo inventory › SD-TC-022 product page shows the product that was clicked" classname="ui/saucedemo/inventory.spec.ts" time="1.509">
+</testcase>
+<testcase name="SauceDemo inventory › SD-TC-023 every product has its own image" classname="ui/saucedemo/inventory.spec.ts" time="0.956">
+</testcase>
+</testsuite>
+<testsuite name="ui/saucedemo/login.spec.ts" timestamp="2026-12-03T22:10:36.437Z" hostname="saucedemo-chromium" tests="15" failures="0" skipped="0" time="29.845" errors="0">
+<testcase name="SauceDemo login › SD-TC-001 standard_user signs in and lands on Products" classname="ui/saucedemo/login.spec.ts" time="0.964">
+</testcase>
+<testcase name="SauceDemo login › SD-TC-002 problem_user can sign in" classname="ui/saucedemo/login.spec.ts" time="1.085">
+<properties>
+<property name="login-ms" value="316">
+</property>
+</properties>
+</testcase>
+<testcase name="SauceDemo login › SD-TC-002 performance_glitch_user can sign in" classname="ui/saucedemo/login.spec.ts" time="5.969">
+<properties>
+<property name="login-ms" value="5336">
+</property>
+</properties>
+</testcase>
+<testcase name="SauceDemo login › SD-TC-002 error_user can sign in" classname="ui/saucedemo/login.spec.ts" time="1">
+<properties>
+<property name="login-ms" value="274">
+</property>
+</properties>
+</testcase>
+<testcase name="SauceDemo login › SD-TC-002 visual_user can sign in" classname="ui/saucedemo/login.spec.ts" time="0.765">
+<properties>
+<property name="login-ms" value="294">
+</property>
+</properties>
+</testcase>
+<testcase name="SauceDemo login › SD-TC-003 locked_out_user is refused with a clear message" classname="ui/saucedemo/login.spec.ts" time="0.663">
+</testcase>
+<testcase name="SauceDemo login › SD-TC-004 wrong password is refused" classname="ui/saucedemo/login.spec.ts" time="0.992">
+</testcase>
+<testcase name="SauceDemo login › SD-TC-005 unknown user is refused with the same message as a wrong password" classname="ui/saucedemo/login.spec.ts" time="1.058">
+</testcase>
+<testcase name="SauceDemo login › SD-TC-006 empty username is rejected" classname="ui/saucedemo/login.spec.ts" time="0.839">
+</testcase>
+<testcase name="SauceDemo login › SD-TC-007 empty password is rejected" classname="ui/saucedemo/login.spec.ts" time="0.665">
+</testcase>
+<testcase name="SauceDemo login › SD-TC-008 inventory cannot be opened without signing in" classname="ui/saucedemo/login.spec.ts" time="1.17">
+</testcase>
+<testcase name="SauceDemo login › SD-TC-009 the login page lists every demo user it accepts" classname="ui/saucedemo/login.spec.ts" time="0.512">
+</testcase>
+<testcase name="SauceDemo logout and session › SD-TC-010 logout returns to login and protects the inventory" classname="ui/saucedemo/login.spec.ts" time="2.511">
+</testcase>
+<testcase name="SauceDemo logout and session › SD-TC-011 Reset App State empties the cart" classname="ui/saucedemo/login.spec.ts" time="2.546">
+</testcase>
+<testcase name="SauceDemo logout and session › SD-TC-012 Reset App State also resets the product buttons without a reload" classname="ui/saucedemo/login.spec.ts" time="9.106">
+<properties>
+<property name="fail" value="Known defect SD-016">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/login-SauceDemo-logout-and-526e9-ct-buttons-without-a-reload-saucedemo-chromium/error-context.md]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="ui/saucedemo/user-behaviour.spec.ts" timestamp="2026-12-03T22:10:36.437Z" hostname="saucedemo-chromium" tests="50" failures="0" skipped="0" time="191.006" errors="0">
+<testcase name="standard_user › SD-TC-050 [images] product images are the real product images" classname="ui/saucedemo/user-behaviour.spec.ts" time="0.942">
+</testcase>
+<testcase name="standard_user › SD-TC-050 [prices] inventory prices match the catalogue" classname="ui/saucedemo/user-behaviour.spec.ts" time="1.292">
+</testcase>
+<testcase name="standard_user › SD-TC-050 [sort-name] sort Name (Z to A) reorders the list" classname="ui/saucedemo/user-behaviour.spec.ts" time="1.237">
+</testcase>
+<testcase name="standard_user › SD-TC-050 [sort-price] sort Price (low to high) reorders the list" classname="ui/saucedemo/user-behaviour.spec.ts" time="1.612">
+</testcase>
+<testcase name="standard_user › SD-TC-050 [add-all] every Add to cart button adds its product" classname="ui/saucedemo/user-behaviour.spec.ts" time="1.513">
+</testcase>
+<testcase name="standard_user › SD-TC-050 [remove] Remove on the inventory removes the product" classname="ui/saucedemo/user-behaviour.spec.ts" time="1.14">
+</testcase>
+<testcase name="standard_user › SD-TC-050 [product-link] clicking a product opens that product" classname="ui/saucedemo/user-behaviour.spec.ts" time="1.731">
+</testcase>
+<testcase name="standard_user › SD-TC-050 [checkout-fields] checkout form keeps what the customer typed" classname="ui/saucedemo/user-behaviour.spec.ts" time="1.966">
+</testcase>
+<testcase name="standard_user › SD-TC-050 [checkout-required] checkout refuses to continue without a last name" classname="ui/saucedemo/user-behaviour.spec.ts" time="1.986">
+</testcase>
+<testcase name="standard_user › SD-TC-050 [finish] an order can be completed end to end" classname="ui/saucedemo/user-behaviour.spec.ts" time="1.552">
+</testcase>
+<testcase name="problem_user › SD-TC-050 [images] product images are the real product images" classname="ui/saucedemo/user-behaviour.spec.ts" time="1.207">
+<properties>
+<property name="fail" value="Known defect SD-001">
+</property>
+<property name="defect" value="SD-001">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/user-behaviour-problem-use-3298d-are-the-real-product-images-saucedemo-chromium/error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="problem_user › SD-TC-050 [prices] inventory prices match the catalogue" classname="ui/saucedemo/user-behaviour.spec.ts" time="1.11">
+</testcase>
+<testcase name="problem_user › SD-TC-050 [sort-name] sort Name (Z to A) reorders the list" classname="ui/saucedemo/user-behaviour.spec.ts" time="0.868">
+<properties>
+<property name="fail" value="Known defect SD-002">
+</property>
+<property name="defect" value="SD-002">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/user-behaviour-problem-use-41e3f-me-Z-to-A-reorders-the-list-saucedemo-chromium/error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="problem_user › SD-TC-050 [sort-price] sort Price (low to high) reorders the list" classname="ui/saucedemo/user-behaviour.spec.ts" time="1.093">
+<properties>
+<property name="fail" value="Known defect SD-002">
+</property>
+<property name="defect" value="SD-002">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/user-behaviour-problem-use-2ed4d-w-to-high-reorders-the-list-saucedemo-chromium/error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="problem_user › SD-TC-050 [add-all] every Add to cart button adds its product" classname="ui/saucedemo/user-behaviour.spec.ts" time="8.298">
+<properties>
+<property name="fail" value="Known defect SD-003">
+</property>
+<property name="defect" value="SD-003">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/user-behaviour-problem-use-618a0-art-button-adds-its-product-saucedemo-chromium/error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="problem_user › SD-TC-050 [remove] Remove on the inventory removes the product" classname="ui/saucedemo/user-behaviour.spec.ts" time="8.017">
+<properties>
+<property name="fail" value="Known defect SD-004">
+</property>
+<property name="defect" value="SD-004">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/user-behaviour-problem-use-d6c8b-ventory-removes-the-product-saucedemo-chromium/error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="problem_user › SD-TC-050 [product-link] clicking a product opens that product" classname="ui/saucedemo/user-behaviour.spec.ts" time="8.396">
+<properties>
+<property name="fail" value="Known defect SD-005">
+</property>
+<property name="defect" value="SD-005">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/user-behaviour-problem-use-e30d7--product-opens-that-product-saucedemo-chromium/error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="problem_user › SD-TC-050 [checkout-fields] checkout form keeps what the customer typed" classname="ui/saucedemo/user-behaviour.spec.ts" time="8.569">
+<properties>
+<property name="fail" value="Known defect SD-006">
+</property>
+<property name="defect" value="SD-006">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/user-behaviour-problem-use-9360a-eps-what-the-customer-typed-saucedemo-chromium/error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="problem_user › SD-TC-050 [checkout-required] checkout refuses to continue without a last name" classname="ui/saucedemo/user-behaviour.spec.ts" time="1.571">
+</testcase>
+<testcase name="problem_user › SD-TC-050 [finish] an order can be completed end to end" classname="ui/saucedemo/user-behaviour.spec.ts" time="8.457">
+<properties>
+<property name="fail" value="Known defect SD-006">
+</property>
+<property name="defect" value="SD-006">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/user-behaviour-problem-use-7188a-can-be-completed-end-to-end-saucedemo-chromium/error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="performance_glitch_user › SD-TC-050 [images] product images are the real product images" classname="ui/saucedemo/user-behaviour.spec.ts" time="5.885">
+</testcase>
+<testcase name="performance_glitch_user › SD-TC-050 [prices] inventory prices match the catalogue" classname="ui/saucedemo/user-behaviour.spec.ts" time="6.041">
+</testcase>
+<testcase name="performance_glitch_user › SD-TC-050 [sort-name] sort Name (Z to A) reorders the list" classname="ui/saucedemo/user-behaviour.spec.ts" time="10.871">
+</testcase>
+<testcase name="performance_glitch_user › SD-TC-050 [sort-price] sort Price (low to high) reorders the list" classname="ui/saucedemo/user-behaviour.spec.ts" time="11.156">
+</testcase>
+<testcase name="performance_glitch_user › SD-TC-050 [add-all] every Add to cart button adds its product" classname="ui/saucedemo/user-behaviour.spec.ts" time="6.392">
+</testcase>
+<testcase name="performance_glitch_user › SD-TC-050 [remove] Remove on the inventory removes the product" classname="ui/saucedemo/user-behaviour.spec.ts" time="5.747">
+</testcase>
+<testcase name="performance_glitch_user › SD-TC-050 [product-link] clicking a product opens that product" classname="ui/saucedemo/user-behaviour.spec.ts" time="6.406">
+</testcase>
+<testcase name="performance_glitch_user › SD-TC-050 [checkout-fields] checkout form keeps what the customer typed" classname="ui/saucedemo/user-behaviour.spec.ts" time="6.977">
+</testcase>
+<testcase name="performance_glitch_user › SD-TC-050 [checkout-required] checkout refuses to continue without a last name" classname="ui/saucedemo/user-behaviour.spec.ts" time="6.451">
+</testcase>
+<testcase name="performance_glitch_user › SD-TC-050 [finish] an order can be completed end to end" classname="ui/saucedemo/user-behaviour.spec.ts" time="6.481">
+</testcase>
+<testcase name="error_user › SD-TC-050 [images] product images are the real product images" classname="ui/saucedemo/user-behaviour.spec.ts" time="0.653">
+</testcase>
+<testcase name="error_user › SD-TC-050 [prices] inventory prices match the catalogue" classname="ui/saucedemo/user-behaviour.spec.ts" time="0.928">
+</testcase>
+<testcase name="error_user › SD-TC-050 [sort-name] sort Name (Z to A) reorders the list" classname="ui/saucedemo/user-behaviour.spec.ts" time="1.165">
+<properties>
+<property name="fail" value="Known defect SD-007">
+</property>
+<property name="defect" value="SD-007">
+</property>
+<property name="browser-alert" value="Sorting is broken! This error has been reported to Backtrace.">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/user-behaviour-error-user--31ca1-me-Z-to-A-reorders-the-list-saucedemo-chromium/error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="error_user › SD-TC-050 [sort-price] sort Price (low to high) reorders the list" classname="ui/saucedemo/user-behaviour.spec.ts" time="1.086">
+<properties>
+<property name="fail" value="Known defect SD-007">
+</property>
+<property name="defect" value="SD-007">
+</property>
+<property name="browser-alert" value="Sorting is broken! This error has been reported to Backtrace.">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/user-behaviour-error-user--bb382-w-to-high-reorders-the-list-saucedemo-chromium/error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="error_user › SD-TC-050 [add-all] every Add to cart button adds its product" classname="ui/saucedemo/user-behaviour.spec.ts" time="8.655">
+<properties>
+<property name="fail" value="Known defect SD-008">
+</property>
+<property name="defect" value="SD-008">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/user-behaviour-error-user--e7797-art-button-adds-its-product-saucedemo-chromium/error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="error_user › SD-TC-050 [remove] Remove on the inventory removes the product" classname="ui/saucedemo/user-behaviour.spec.ts" time="8.366">
+<properties>
+<property name="fail" value="Known defect SD-009">
+</property>
+<property name="defect" value="SD-009">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/user-behaviour-error-user--ce2a0-ventory-removes-the-product-saucedemo-chromium/error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="error_user › SD-TC-050 [product-link] clicking a product opens that product" classname="ui/saucedemo/user-behaviour.spec.ts" time="1.398">
+</testcase>
+<testcase name="error_user › SD-TC-050 [checkout-fields] checkout form keeps what the customer typed" classname="ui/saucedemo/user-behaviour.spec.ts" time="8.093">
+<properties>
+<property name="fail" value="Known defect SD-010">
+</property>
+<property name="defect" value="SD-010">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/user-behaviour-error-user--763f7-eps-what-the-customer-typed-saucedemo-chromium/error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="error_user › SD-TC-050 [checkout-required] checkout refuses to continue without a last name" classname="ui/saucedemo/user-behaviour.spec.ts" time="7.806">
+<properties>
+<property name="fail" value="Known defect SD-010">
+</property>
+<property name="defect" value="SD-010">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/user-behaviour-error-user--022de-ontinue-without-a-last-name-saucedemo-chromium/error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="error_user › SD-TC-050 [finish] an order can be completed end to end" classname="ui/saucedemo/user-behaviour.spec.ts" time="7.869">
+<properties>
+<property name="fail" value="Known defect SD-011">
+</property>
+<property name="defect" value="SD-011">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/user-behaviour-error-user--fd13b-can-be-completed-end-to-end-saucedemo-chromium/error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="visual_user › SD-TC-050 [images] product images are the real product images" classname="ui/saucedemo/user-behaviour.spec.ts" time="0.983">
+<properties>
+<property name="fail" value="Known defect SD-013">
+</property>
+<property name="defect" value="SD-013">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/user-behaviour-visual-user-01129-are-the-real-product-images-saucedemo-chromium/error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="visual_user › SD-TC-050 [prices] inventory prices match the catalogue" classname="ui/saucedemo/user-behaviour.spec.ts" time="0.608">
+<properties>
+<property name="fail" value="Known defect SD-012">
+</property>
+<property name="defect" value="SD-012">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/user-behaviour-visual-user-801d0--prices-match-the-catalogue-saucedemo-chromium/error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="visual_user › SD-TC-050 [sort-name] sort Name (Z to A) reorders the list" classname="ui/saucedemo/user-behaviour.spec.ts" time="0.818">
+</testcase>
+<testcase name="visual_user › SD-TC-050 [sort-price] sort Price (low to high) reorders the list" classname="ui/saucedemo/user-behaviour.spec.ts" time="0.752">
+<properties>
+<property name="fail" value="Known defect SD-012">
+</property>
+<property name="defect" value="SD-012">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/user-behaviour-visual-user-c92f7-w-to-high-reorders-the-list-saucedemo-chromium/error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="visual_user › SD-TC-050 [add-all] every Add to cart button adds its product" classname="ui/saucedemo/user-behaviour.spec.ts" time="1.075">
+</testcase>
+<testcase name="visual_user › SD-TC-050 [remove] Remove on the inventory removes the product" classname="ui/saucedemo/user-behaviour.spec.ts" time="1.319">
+</testcase>
+<testcase name="visual_user › SD-TC-050 [product-link] clicking a product opens that product" classname="ui/saucedemo/user-behaviour.spec.ts" time="1.009">
+</testcase>
+<testcase name="visual_user › SD-TC-050 [checkout-fields] checkout form keeps what the customer typed" classname="ui/saucedemo/user-behaviour.spec.ts" time="0.846">
+</testcase>
+<testcase name="visual_user › SD-TC-050 [checkout-required] checkout refuses to continue without a last name" classname="ui/saucedemo/user-behaviour.spec.ts" time="1.22">
+</testcase>
+<testcase name="visual_user › SD-TC-050 [finish] an order can be completed end to end" classname="ui/saucedemo/user-behaviour.spec.ts" time="1.393">
+</testcase>
+</testsuite>
+<testsuite name="api/restful-booker/auth.spec.ts" timestamp="2026-12-03T22:10:36.437Z" hostname="restful-booker-api" tests="6" failures="0" skipped="0" time="1.077" errors="0">
+<testcase name="Restful-Booker health and auth › RB-TC-001 health check responds" classname="api/restful-booker/auth.spec.ts" time="0.312">
+</testcase>
+<testcase name="Restful-Booker health and auth › RB-TC-002 valid credentials return a token" classname="api/restful-booker/auth.spec.ts" time="0.168">
+</testcase>
+<testcase name="Restful-Booker health and auth › RB-TC-003 each login issues a different token" classname="api/restful-booker/auth.spec.ts" time="0.201">
+</testcase>
+<testcase name="Restful-Booker health and auth › RB-TC-004 bad login (wrong password) returns no token" classname="api/restful-booker/auth.spec.ts" time="0.149">
+</testcase>
+<testcase name="Restful-Booker health and auth › RB-TC-004 bad login (unknown user) returns no token" classname="api/restful-booker/auth.spec.ts" time="0.112">
+</testcase>
+<testcase name="Restful-Booker health and auth › RB-TC-004 bad login (empty credentials) returns no token" classname="api/restful-booker/auth.spec.ts" time="0.135">
+</testcase>
+</testsuite>
+<testsuite name="api/restful-booker/booking-crud.spec.ts" timestamp="2026-12-03T22:10:36.437Z" hostname="restful-booker-api" tests="13" failures="0" skipped="0" time="3.315" errors="0">
+<testcase name="Restful-Booker booking CRUD › RB-TC-010 create a booking" classname="api/restful-booker/booking-crud.spec.ts" time="0.207">
+</testcase>
+<testcase name="Restful-Booker booking CRUD › RB-TC-011 read a booking by id" classname="api/restful-booker/booking-crud.spec.ts" time="0.248">
+</testcase>
+<testcase name="Restful-Booker booking CRUD › RB-TC-012 read a booking as XML" classname="api/restful-booker/booking-crud.spec.ts" time="0.22">
+<properties>
+<property name="content-type" value="text/html; charset=utf-8">
+</property>
+</properties>
+</testcase>
+<testcase name="Restful-Booker booking CRUD › RB-TC-013 full update with a token cookie" classname="api/restful-booker/booking-crud.spec.ts" time="0.307">
+</testcase>
+<testcase name="Restful-Booker booking CRUD › RB-TC-014 full update with HTTP Basic auth" classname="api/restful-booker/booking-crud.spec.ts" time="0.347">
+</testcase>
+<testcase name="Restful-Booker booking CRUD › RB-TC-015 partial update changes only the sent fields" classname="api/restful-booker/booking-crud.spec.ts" time="0.249">
+</testcase>
+<testcase name="Restful-Booker booking CRUD › RB-TC-016 delete a booking, then it is gone" classname="api/restful-booker/booking-crud.spec.ts" time="0.283">
+</testcase>
+<testcase name="Restful-Booker booking CRUD › RB-TC-017 list returns booking ids including a new one" classname="api/restful-booker/booking-crud.spec.ts" time="0.252">
+</testcase>
+<testcase name="Restful-Booker filters › RB-TC-020 filter by first and last name finds exactly the booking" classname="api/restful-booker/booking-crud.spec.ts" time="0.234">
+</testcase>
+<testcase name="Restful-Booker filters › RB-TC-021 filter by a name that does not exist returns an empty list" classname="api/restful-booker/booking-crud.spec.ts" time="0.118">
+</testcase>
+<testcase name="Restful-Booker filters › RB-TC-022 filter by checkin date includes a booking that starts after it" classname="api/restful-booker/booking-crud.spec.ts" time="0.251">
+</testcase>
+<testcase name="Restful-Booker filters › RB-TC-023 filter by checkout date includes a booking that ends before it" classname="api/restful-booker/booking-crud.spec.ts" time="0.38">
+</testcase>
+<testcase name="Restful-Booker filters › RB-TC-024 filters can be combined (name and checkin)" classname="api/restful-booker/booking-crud.spec.ts" time="0.219">
+</testcase>
+</testsuite>
+<testsuite name="api/restful-booker/booking-negative.spec.ts" timestamp="2026-12-03T22:10:36.437Z" hostname="restful-booker-api" tests="16" failures="0" skipped="0" time="3.809" errors="0">
+<testcase name="Restful-Booker access control › RB-TC-030 update without a token is refused" classname="api/restful-booker/booking-negative.spec.ts" time="0.263">
+</testcase>
+<testcase name="Restful-Booker access control › RB-TC-031 update with an invalid token is refused" classname="api/restful-booker/booking-negative.spec.ts" time="0.232">
+</testcase>
+<testcase name="Restful-Booker access control › RB-TC-032 partial update without a token is refused" classname="api/restful-booker/booking-negative.spec.ts" time="0.249">
+</testcase>
+<testcase name="Restful-Booker access control › RB-TC-033 delete without a token is refused and the booking stays" classname="api/restful-booker/booking-negative.spec.ts" time="0.382">
+</testcase>
+<testcase name="Restful-Booker missing resources › RB-TC-040 read a booking that does not exist" classname="api/restful-booker/booking-negative.spec.ts" time="0.215">
+</testcase>
+<testcase name="Restful-Booker missing resources › RB-TC-041 read with a non-numeric id" classname="api/restful-booker/booking-negative.spec.ts" time="0.105">
+</testcase>
+<testcase name="Restful-Booker missing resources › RB-TC-042 update a booking that does not exist" classname="api/restful-booker/booking-negative.spec.ts" time="0.162">
+</testcase>
+<testcase name="Restful-Booker missing resources › RB-TC-043 partial update a booking that does not exist" classname="api/restful-booker/booking-negative.spec.ts" time="0.147">
+</testcase>
+<testcase name="Restful-Booker missing resources › RB-TC-044 delete twice: second delete is refused" classname="api/restful-booker/booking-negative.spec.ts" time="0.249">
+</testcase>
+<testcase name="Restful-Booker input validation › RB-TC-050 malformed JSON is rejected with 400" classname="api/restful-booker/booking-negative.spec.ts" time="0.129">
+</testcase>
+<testcase name="Restful-Booker input validation › RB-TC-051 full update with a partial body is rejected with 400" classname="api/restful-booker/booking-negative.spec.ts" time="0.572">
+</testcase>
+<testcase name="Restful-Booker input validation › RB-TC-052 invalid booking is rejected with 400: required fields missing" classname="api/restful-booker/booking-negative.spec.ts" time="0.228">
+<properties>
+<property name="fail" value="Known defect RB-001">
+</property>
+<property name="defect" value="RB-001">
+</property>
+<property name="observed-status" value="500">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/booking-negative-Restful-B-f6f72-400-required-fields-missing-restful-booker-api/error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Restful-Booker input validation › RB-TC-052 invalid booking is rejected with 400: totalprice is not a number" classname="api/restful-booker/booking-negative.spec.ts" time="0.277">
+<properties>
+<property name="fail" value="Known defect RB-002">
+</property>
+<property name="defect" value="RB-002">
+</property>
+<property name="observed-status" value="200">
+</property>
+<property name="stored-as" value="{&quot;firstname&quot;:&quot;QaPw&quot;,&quot;lastname&quot;:&quot;Runmx840p2s8869&quot;,&quot;totalprice&quot;:null,&quot;depositpaid&quot;:true,&quot;bookingdates&quot;:{&quot;checkin&quot;:&quot;2027-03-01&quot;,&quot;checkout&quot;:&quot;2027-03-05&quot;},&quot;additionalneeds&quot;:&quot;Breakfast&quot;}">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/booking-negative-Restful-B-6e54e--totalprice-is-not-a-number-restful-booker-api/error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Restful-Booker input validation › RB-TC-052 invalid booking is rejected with 400: checkout is before checkin" classname="api/restful-booker/booking-negative.spec.ts" time="0.2">
+<properties>
+<property name="fail" value="Known defect RB-003">
+</property>
+<property name="defect" value="RB-003">
+</property>
+<property name="observed-status" value="200">
+</property>
+<property name="stored-as" value="{&quot;firstname&quot;:&quot;QaPw&quot;,&quot;lastname&quot;:&quot;Runmx840p3b4328&quot;,&quot;totalprice&quot;:245,&quot;depositpaid&quot;:true,&quot;bookingdates&quot;:{&quot;checkin&quot;:&quot;2027-02-10&quot;,&quot;checkout&quot;:&quot;2027-02-01&quot;},&quot;additionalneeds&quot;:&quot;Breakfast&quot;}">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/booking-negative-Restful-B-93dbe--checkout-is-before-checkin-restful-booker-api/error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Restful-Booker input validation › RB-TC-052 invalid booking is rejected with 400: checkin is not a date" classname="api/restful-booker/booking-negative.spec.ts" time="0.224">
+<properties>
+<property name="fail" value="Known defect RB-004">
+</property>
+<property name="defect" value="RB-004">
+</property>
+<property name="observed-status" value="200">
+</property>
+<property name="stored-as" value="{&quot;firstname&quot;:&quot;QaPw&quot;,&quot;lastname&quot;:&quot;Runmx840p2s7323&quot;,&quot;totalprice&quot;:245,&quot;depositpaid&quot;:true,&quot;bookingdates&quot;:{&quot;checkin&quot;:&quot;0NaN-aN-aN&quot;,&quot;checkout&quot;:&quot;2027-02-01&quot;},&quot;additionalneeds&quot;:&quot;Breakfast&quot;}">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/booking-negative-Restful-B-02a3a-h-400-checkin-is-not-a-date-restful-booker-api/error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Restful-Booker input validation › RB-TC-052 invalid booking is rejected with 400: totalprice is negative" classname="api/restful-booker/booking-negative.spec.ts" time="0.175">
+<properties>
+<property name="fail" value="Known defect RB-005">
+</property>
+<property name="defect" value="RB-005">
+</property>
+<property name="observed-status" value="200">
+</property>
+<property name="stored-as" value="{&quot;firstname&quot;:&quot;QaPw&quot;,&quot;lastname&quot;:&quot;Runmx840p3b1414&quot;,&quot;totalprice&quot;:-50,&quot;depositpaid&quot;:true,&quot;bookingdates&quot;:{&quot;checkin&quot;:&quot;2027-03-01&quot;,&quot;checkout&quot;:&quot;2027-03-05&quot;},&quot;additionalneeds&quot;:&quot;Breakfast&quot;}">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/booking-negative-Restful-B-9302c--400-totalprice-is-negative-restful-booker-api/error-context.md]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

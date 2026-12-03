@@ -1,0 +1,27 @@
+Report: reports/results.json
+Started: 2026-12-03T22:10:36.316Z  Duration: 91.5 s
+Totals (Playwright stats): expected=139 unexpected=3 flaky=0 skipped=4
+
+Per project:
+┌──────────────────┬───────┬────────┬─────────────────────────────────┬────────┬───────┬─────────┐
+│ (index)          │ total │ passed │ expected-failure (known defect) │ failed │ flaky │ skipped │
+├──────────────────┼───────┼────────┼─────────────────────────────────┼────────┼───────┼─────────┤
+│ champzz-setup    │ 3     │ 0      │ 0                               │ 0      │ 0     │ 3       │
+│ champzz-chromium │ 23    │ 19     │ 0                               │ 3      │ 0     │ 1       │
+└──────────────────┴───────┴────────┴─────────────────────────────────┴────────┴───────┴─────────┘
+
+Unexpected failures:
+  [champzz-chromium] A11Y: / has no serious or critical WCAG 2.1 AA violations
+      Error: [
+  [champzz-chromium] A11Y: /clubs has no serious or critical WCAG 2.1 AA violations
+      Error: [
+  [champzz-chromium] A11Y: /safety has no serious or critical WCAG 2.1 AA violations
+      Error: [
+
+Recorded observations:
+  [champzz-chromium] A11Y: / has no serious or critical WCAG 2.1 AA violations: axe-critical = aria-required-children (1 nodes): Certain ARIA roles must contain particular children
+  [champzz-chromium] A11Y: / has no serious or critical WCAG 2.1 AA violations: axe-serious = color-contrast (4 nodes): Elements must meet minimum color contrast ratio thresholds
+  [champzz-chromium] A11Y: / has no serious or critical WCAG 2.1 AA violations: axe-serious = label-content-name-mismatch (2 nodes): Elements must have their visible text as part of their accessible name
+  [champzz-chromium] A11Y: / has no serious or critical WCAG 2.1 AA violations: axe-serious = scrollable-region-focusable (1 nodes): Scrollable region must have keyboard access
+  [champzz-chromium] A11Y: /clubs has no serious or critical WCAG 2.1 AA violations: axe-serious = color-contrast (10 nodes): Elements must meet minimum color contrast ratio thresholds
+  [champzz-chromium] A11Y: /safety has no serious or critical WCAG 2.1 AA violations: axe-serious = color-contrast (1 nodes): Elements must meet minimum color contrast ratio thresholds

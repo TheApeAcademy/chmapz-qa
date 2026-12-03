@@ -58,5 +58,9 @@ export class InventoryPage extends BasePage {
 
   async openProduct(productName: string): Promise<void> {
     await this.itemNames.filter({ hasText: productName }).click();
+    // The product page reuses the same data-test ids and the SPA changes the URL before it renders,
+    // so wait for an element that exists only on the product page.
+    await this.page.waitForURL(/inventory-item\.html/);
+    await this.byTest('back-to-products').waitFor();
   }
 }

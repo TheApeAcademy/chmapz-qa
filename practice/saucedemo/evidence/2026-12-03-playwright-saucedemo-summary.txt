@@ -1,0 +1,41 @@
+Report: reports/results.json
+Started: 2026-12-03T22:10:36.316Z  Duration: 91.5 s
+Totals (Playwright stats): expected=139 unexpected=3 flaky=0 skipped=4
+
+Per project:
+┌────────────────────┬───────┬────────┬─────────────────────────────────┬────────┬───────┬─────────┐
+│ (index)            │ total │ passed │ expected-failure (known defect) │ failed │ flaky │ skipped │
+├────────────────────┼───────┼────────┼─────────────────────────────────┼────────┼───────┼─────────┤
+│ saucedemo-chromium │ 85    │ 64     │ 21                              │ 0      │ 0     │ 0       │
+└────────────────────┴───────┴────────┴─────────────────────────────────┴────────┴───────┴─────────┘
+
+Known-defect tests (marked test.fail; failing as expected):
+  [saucedemo-chromium] SD-014  SauceDemo checkout > SD-TC-043 checkout overview shows the item total as currency (two decimals)  -> still failing (defect present)
+  [saucedemo-chromium] SD-015  SauceDemo checkout > SD-TC-044 checkout with an empty cart is not possible  -> still failing (defect present)
+  [saucedemo-chromium] SD-016  SauceDemo logout and session > SD-TC-012 Reset App State also resets the product buttons without a reload  -> still failing (defect present)
+  [saucedemo-chromium] SD-001  problem_user > SD-TC-050 [images] product images are the real product images  -> still failing (defect present)
+  [saucedemo-chromium] SD-002  problem_user > SD-TC-050 [sort-name] sort Name (Z to A) reorders the list  -> still failing (defect present)
+  [saucedemo-chromium] SD-002  problem_user > SD-TC-050 [sort-price] sort Price (low to high) reorders the list  -> still failing (defect present)
+  [saucedemo-chromium] SD-003  problem_user > SD-TC-050 [add-all] every Add to cart button adds its product  -> still failing (defect present)
+  [saucedemo-chromium] SD-004  problem_user > SD-TC-050 [remove] Remove on the inventory removes the product  -> still failing (defect present)
+  [saucedemo-chromium] SD-005  problem_user > SD-TC-050 [product-link] clicking a product opens that product  -> still failing (defect present)
+  [saucedemo-chromium] SD-006  problem_user > SD-TC-050 [checkout-fields] checkout form keeps what the customer typed  -> still failing (defect present)
+  [saucedemo-chromium] SD-006  problem_user > SD-TC-050 [finish] an order can be completed end to end  -> still failing (defect present)
+  [saucedemo-chromium] SD-007  error_user > SD-TC-050 [sort-name] sort Name (Z to A) reorders the list  -> still failing (defect present)
+  [saucedemo-chromium] SD-007  error_user > SD-TC-050 [sort-price] sort Price (low to high) reorders the list  -> still failing (defect present)
+  [saucedemo-chromium] SD-008  error_user > SD-TC-050 [add-all] every Add to cart button adds its product  -> still failing (defect present)
+  [saucedemo-chromium] SD-009  error_user > SD-TC-050 [remove] Remove on the inventory removes the product  -> still failing (defect present)
+  [saucedemo-chromium] SD-010  error_user > SD-TC-050 [checkout-fields] checkout form keeps what the customer typed  -> still failing (defect present)
+  [saucedemo-chromium] SD-010  error_user > SD-TC-050 [checkout-required] checkout refuses to continue without a last name  -> still failing (defect present)
+  [saucedemo-chromium] SD-011  error_user > SD-TC-050 [finish] an order can be completed end to end  -> still failing (defect present)
+  [saucedemo-chromium] SD-013  visual_user > SD-TC-050 [images] product images are the real product images  -> still failing (defect present)
+  [saucedemo-chromium] SD-012  visual_user > SD-TC-050 [prices] inventory prices match the catalogue  -> still failing (defect present)
+  [saucedemo-chromium] SD-012  visual_user > SD-TC-050 [sort-price] sort Price (low to high) reorders the list  -> still failing (defect present)
+
+Recorded observations:
+  [saucedemo-chromium] SauceDemo login > SD-TC-002 problem_user can sign in: login-ms = 316
+  [saucedemo-chromium] SauceDemo login > SD-TC-002 performance_glitch_user can sign in: login-ms = 5336
+  [saucedemo-chromium] SauceDemo login > SD-TC-002 error_user can sign in: login-ms = 274
+  [saucedemo-chromium] SauceDemo login > SD-TC-002 visual_user can sign in: login-ms = 294
+  [saucedemo-chromium] error_user > SD-TC-050 [sort-name] sort Name (Z to A) reorders the list: browser-alert = Sorting is broken! This error has been reported to Backtrace.
+  [saucedemo-chromium] error_user > SD-TC-050 [sort-price] sort Price (low to high) reorders the list: browser-alert = Sorting is broken! This error has been reported to Backtrace.
