@@ -194,3 +194,20 @@ Probe: [`automation/probes/privilege-escalation.cjs`](../../automation/probes/pr
 **Conclusion:** on production, no data from another club is readable or writable through the API, and an Org Admin cannot change billing state. Billing is protected by table-level grants, not only RLS. Risks R1 and R7 (API level): no defects found.
 
 Not covered yet: Teacher and Parent roles (need invited accounts), kid tokens, storage buckets and the 82 RPC functions (next run).
+
+## Run 011: Database functions (RPC) called across clubs, production
+
+Inventory (read-only SQL, 19:02 UTC): 75 functions in the `public` schema (the earlier count of 82 in `00-product-analysis.md` included non-public helpers), 74 run as `security definer`, 61 executable by any signed-in user, 3 by anonymous visitors (`get_clubhouse`, `get_clubhouse_posts`, `list_clubs`: the public Clubhouse pages, expected). Storage: 4 buckets (`branding` public; `kid-uploads`, `club-media`, `verse-recordings` private), all empty on production, so storage access is tested on local staging instead.
+
+Because a `security definer` function bypasses row-level security, each one must check the caller's club itself. Probe: [`automation/probes/rpc-cross-club.cjs`](../../automation/probes/rpc-cross-club.cjs). QA Org Admin A called 27 functions with IDs from other clubs: read and write functions against the demo club `grace-kids-lekki` (a real kid, attendance record, submission, class and assignment), destructive ones only against QA club B. A checksum (md5 of each target row, plus row counts) was taken before and after.
+
+| Result | Functions |
+|---|---|
+| Refused with `not_allowed` (25) | club_insights, team_members, teacher_requests_for, kid_report, hall_of_champs, training_state, give_star, check_in_kid, issue_certificate, award_collectible, set_ai_consent, confirm_kid, send_message, check_out_override, check_out_kid, grade_submission, submit_assignment, regenerate_join_code, create_team_invite, change_member_role, remove_member, suspend_organization, unsuspend_organization, mark_as_paid, save_quiz_match |
+| Empty result (1) | `staff_concerns`: the target club has no concerns, so the call alone proves nothing; the source filters every row through `app.concern_handler(org, class)`, so outsiders always get nothing. Pass (code + call) |
+| Different error (1) | `approve_kid` → `kid_not_pending`: the state is checked before the caller's role. See CHZ-SEC-004 |
+| Data changed | **None.** All 16 checksums and counts identical before (19:03) and after (19:06) |
+
+Evidence: [evidence/2026-12-03-rpc-cross-club-live.json](evidence/2026-12-03-rpc-cross-club-live.json).
+
+Not callable meaningfully on production (no target rows exist yet): concern replies/notes/status, upload moderation, team invite revoke/accept, teacher request decisions, verse recordings, quest steps, reading days. These are covered by the product's pgTAP suite on local staging (Run 003, 1,142 checks).

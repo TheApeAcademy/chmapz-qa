@@ -1,0 +1,221 @@
+{
+ "at": "2026-12-03T18:52:49.396Z",
+ "out": [
+  {
+   "fn": "club_insights",
+   "status": 400,
+   "refused": true,
+   "empty_result": false,
+   "error": "not_allowed",
+   "result_preview": null
+  },
+  {
+   "fn": "staff_concerns",
+   "status": 200,
+   "refused": false,
+   "empty_result": true,
+   "error": null,
+   "result_preview": null
+  },
+  {
+   "fn": "team_members",
+   "status": 400,
+   "refused": true,
+   "empty_result": false,
+   "error": "not_allowed",
+   "result_preview": null
+  },
+  {
+   "fn": "teacher_requests_for",
+   "status": 400,
+   "refused": true,
+   "empty_result": false,
+   "error": "not_allowed",
+   "result_preview": null
+  },
+  {
+   "fn": "kid_report",
+   "status": 400,
+   "refused": true,
+   "empty_result": false,
+   "error": "not_allowed",
+   "result_preview": null
+  },
+  {
+   "fn": "hall_of_champs",
+   "status": 400,
+   "refused": true,
+   "empty_result": false,
+   "error": "not_allowed",
+   "result_preview": null
+  },
+  {
+   "fn": "training_state",
+   "status": 400,
+   "refused": true,
+   "empty_result": false,
+   "error": "not_allowed",
+   "result_preview": null
+  },
+  {
+   "fn": "give_star",
+   "status": 400,
+   "refused": true,
+   "empty_result": false,
+   "error": "not_allowed",
+   "result_preview": null
+  },
+  {
+   "fn": "check_in_kid",
+   "status": 400,
+   "refused": true,
+   "empty_result": false,
+   "error": "not_allowed",
+   "result_preview": null
+  },
+  {
+   "fn": "issue_certificate",
+   "status": 400,
+   "refused": true,
+   "empty_result": false,
+   "error": "not_allowed",
+   "result_preview": null
+  },
+  {
+   "fn": "award_collectible",
+   "status": 400,
+   "refused": true,
+   "empty_result": false,
+   "error": "not_allowed",
+   "result_preview": null
+  },
+  {
+   "fn": "set_ai_consent",
+   "status": 400,
+   "refused": true,
+   "empty_result": false,
+   "error": "not_allowed",
+   "result_preview": null
+  },
+  {
+   "fn": "approve_kid",
+   "status": 400,
+   "refused": true,
+   "empty_result": false,
+   "error": "kid_not_pending",
+   "result_preview": null
+  },
+  {
+   "fn": "confirm_kid",
+   "status": 400,
+   "refused": true,
+   "empty_result": false,
+   "error": "not_allowed",
+   "result_preview": null
+  },
+  {
+   "fn": "send_message",
+   "status": 400,
+   "refused": true,
+   "empty_result": false,
+   "error": "not_allowed",
+   "result_preview": null
+  },
+  {
+   "fn": "check_out_override",
+   "status": 400,
+   "refused": true,
+   "empty_result": false,
+   "error": "not_allowed",
+   "result_preview": null
+  },
+  {
+   "fn": "check_out_kid",
+   "status": 400,
+   "refused": true,
+   "empty_result": false,
+   "error": "not_allowed",
+   "result_preview": null
+  },
+  {
+   "fn": "grade_submission",
+   "status": 400,
+   "refused": true,
+   "empty_result": false,
+   "error": "not_allowed",
+   "result_preview": null
+  },
+  {
+   "fn": "submit_assignment",
+   "status": 400,
+   "refused": true,
+   "empty_result": false,
+   "error": "not_allowed",
+   "result_preview": null
+  },
+  {
+   "fn": "regenerate_join_code",
+   "status": 400,
+   "refused": true,
+   "empty_result": false,
+   "error": "not_allowed",
+   "result_preview": null
+  },
+  {
+   "fn": "create_team_invite",
+   "status": 400,
+   "refused": true,
+   "empty_result": false,
+   "error": "not_allowed",
+   "result_preview": null
+  },
+  {
+   "fn": "change_member_role",
+   "status": 400,
+   "refused": true,
+   "empty_result": false,
+   "error": "not_allowed",
+   "result_preview": null
+  },
+  {
+   "fn": "remove_member",
+   "status": 400,
+   "refused": true,
+   "empty_result": false,
+   "error": "not_allowed",
+   "result_preview": null
+  },
+  {
+   "fn": "suspend_organization",
+   "status": 400,
+   "refused": true,
+   "empty_result": false,
+   "error": "not_allowed",
+   "result_preview": null
+  },
+  {
+   "fn": "unsuspend_organization",
+   "status": 400,
+   "refused": true,
+   "empty_result": false,
+   "error": "not_allowed",
+   "result_preview": null
+  },
+  {
+   "fn": "mark_as_paid",
+   "status": 400,
+   "refused": true,
+   "empty_result": false,
+   "error": "not_allowed",
+   "result_preview": null
+  },
+  {
+   "fn": "save_quiz_match",
+   "status": 400,
+   "refused": true,
+   "empty_result": false,
+   "error": "not_allowed",
+   "result_preview": null
+  }
+ ]
+}

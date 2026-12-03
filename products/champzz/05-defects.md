@@ -58,6 +58,7 @@ TD-003 and TD-007 are Medium: while they fail, a real regression in "pending clu
 | CHZ-SEC-001 | Sign-up reveals whether an email address is registered | Medium | P2 | Open |
 | CHZ-SEC-002 | No Content-Security-Policy header on any page | Medium | P2 | Open |
 | CHZ-SEC-003 | No throttle on sign-up; username sign-up bypasses Supabase's own limits | Medium | P2 | Open (confirmed on production, Run 009) |
+| CHZ-SEC-004 | `approve_kid` reveals another club's kid state before checking the caller's role | Low | P3 | Open |
 
 ### CHZ-SEC-001: Sign-up reveals whether an email address is registered
 
@@ -91,3 +92,14 @@ TD-003 and TD-007 are Medium: while they fail, a real regression in "pending clu
 - **Suggested fix:** Reuse the database throttle pattern from the kid PIN check (per IP and per time window) before `createUser`; add a bot challenge (for example Cloudflare Turnstile) to sign-up.
 - **Production (Run 009):** 35 of 35 accounts created in 260 s from one client, 18:40–18:44 UTC; accounts deleted afterwards.
 - **Evidence:** [local burst](evidence/2026-12-03-signup-burst-username-local.json), [production burst](evidence/2026-12-03-signup-burst-username-live.json).
+
+### CHZ-SEC-004: approve_kid checks the kid's state before the caller's role
+
+- **Environment:** production database API, 2026-12-03 19:04 UTC (Run 011), as QA Org Admin of club A
+- **Steps:** Call `rpc/approve_kid` with the ID of an active kid in another club.
+- **Expected:** `not_allowed`, the same answer whatever the kid's state (authorisation first).
+- **Actual:** `kid_not_pending`. With an ID of a pending kid in another club, the function would go on to the role check and say `not_allowed`, so the two answers tell an outsider whether a kid is pending.
+- **Root cause:** `supabase/migrations/20261125000100_foundation.sql:956-958`: the `status = 'pending'` lookup and its exception come before `app.has_org_role(...)`.
+- **Impact:** Low. Kid IDs are random UUIDs and are never shown to other clubs, so an attacker needs a leaked ID first; nothing is changed. Fixing it removes an information oracle in a child-data system.
+- **Suggested fix:** Look up the kid's `organization_id` without the status filter, check the role, then check `status = 'pending'`.
+- **Evidence:** [evidence/2026-12-03-rpc-cross-club-live.json](evidence/2026-12-03-rpc-cross-club-live.json).
