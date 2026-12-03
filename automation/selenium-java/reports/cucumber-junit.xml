@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="25.1" tests="18" skipped="0" failures="0" errors="0" timestamp="2026-12-03T22:28:58.611253347Z">
+<testcase classname="Champzz sign-in" name="Unknown account is refused with a generic message" time="2.031">
+<system-out><![CDATA[
+Given I am on the Champzz sign-in page......................................passed
+When I sign in with username "qa_nobody_does_not_exist" and password "WrongPassword123!"..passed
+Then I see the message "That username/email and password do not match.".....passed
+And I am still on the sign-in page..........................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Champzz sign-in" name="Wrong password for a real account shows the same generic message" time="1.643">
+<system-out><![CDATA[
+Given I am on the Champzz sign-in page......................................passed
+When I sign in as the QA account with password "WrongPassword123!"..........passed
+Then I see the message "That username/email and password do not match.".....passed
+And I am still on the sign-in page..........................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Champzz sign-in" name="Empty fields are blocked by the browser before anything is sent - #1.1" time="1.219">
+<system-out><![CDATA[
+Given I am on the Champzz sign-in page......................................passed
+When I sign in with username "" and password "".............................passed
+Then the "username" field reports a required-field error....................passed
+And I am still on the sign-in page..........................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Champzz sign-in" name="Empty fields are blocked by the browser before anything is sent - #1.2" time="1.258">
+<system-out><![CDATA[
+Given I am on the Champzz sign-in page......................................passed
+When I sign in with username "" and password "WrongPassword123!"............passed
+Then the "username" field reports a required-field error....................passed
+And I am still on the sign-in page..........................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Champzz sign-in" name="Empty fields are blocked by the browser before anything is sent - #1.3" time="1.101">
+<system-out><![CDATA[
+Given I am on the Champzz sign-in page......................................passed
+When I sign in with username "qa_nobody_does_not_exist" and password "".....passed
+Then the "password" field reports a required-field error....................passed
+And I am still on the sign-in page..........................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Champzz sign-in" name="The QA account signs in" time="2.06">
+<system-out><![CDATA[
+Given I am on the Champzz sign-in page......................................passed
+When I sign in with the QA account..........................................passed
+Then I leave the sign-in page...............................................passed
+]]></system-out>
+</testcase>
+<testcase classname="SauceDemo checkout end to end" name="Buy two products and see the correct totals" time="2.029">
+<system-out><![CDATA[
+Given I am signed in to SauceDemo as "standard_user"........................passed
+When I add these products to the cart:......................................passed
+And I open the cart.........................................................passed
+Then the cart contains exactly:.............................................passed
+When I check out as "Ana" "Lopez" with postal code "28001"..................passed
+Then the item total is "79.98", the tax is "6.40" and the total is "86.38"..passed
+When I finish the order.....................................................passed
+Then I see the confirmation "Thank you for your order!".....................passed
+And the cart is empty.......................................................passed
+]]></system-out>
+</testcase>
+<testcase classname="SauceDemo checkout end to end" name="Customer information is validated - #1.1" time="1.79">
+<system-out><![CDATA[
+Given I am signed in to SauceDemo as "standard_user"........................passed
+When I add these products to the cart:......................................passed
+And I open the cart.........................................................passed
+And I check out as "" "Lopez" with postal code "28001"......................passed
+Then I see the checkout error "Error: First Name is required"...............passed
+]]></system-out>
+</testcase>
+<testcase classname="SauceDemo checkout end to end" name="Customer information is validated - #1.2" time="1.79">
+<system-out><![CDATA[
+Given I am signed in to SauceDemo as "standard_user"........................passed
+When I add these products to the cart:......................................passed
+And I open the cart.........................................................passed
+And I check out as "Ana" "" with postal code "28001"........................passed
+Then I see the checkout error "Error: Last Name is required"................passed
+]]></system-out>
+</testcase>
+<testcase classname="SauceDemo checkout end to end" name="Customer information is validated - #1.3" time="1.667">
+<system-out><![CDATA[
+Given I am signed in to SauceDemo as "standard_user"........................passed
+When I add these products to the cart:......................................passed
+And I open the cart.........................................................passed
+And I check out as "Ana" "Lopez" with postal code ""........................passed
+Then I see the checkout error "Error: Postal Code is required"..............passed
+]]></system-out>
+</testcase>
+<testcase classname="Zebraish collaborator form, client-side validation" name="Mandatory fields are marked as required" time="1.0">
+<system-out><![CDATA[
+Given I am on the Zebraish collaborate form.................................passed
+Then these fields are required:.............................................passed
+And these fields are optional:..............................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Zebraish collaborator form, client-side validation" name="An empty form is not valid" time="0.779">
+<system-out><![CDATA[
+Given I am on the Zebraish collaborate form.................................passed
+Then the form is not valid..................................................passed
+And the invalid fields are:.................................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Zebraish collaborator form, client-side validation" name="Format checks on typed fields - #1.1" time="0.983">
+<system-out><![CDATA[
+Given I am on the Zebraish collaborate form.................................passed
+When I type "not-an-email" into the "email" field...........................passed
+Then the "email" field is "type mismatch"...................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Zebraish collaborator form, client-side validation" name="Format checks on typed fields - #1.2" time="1.019">
+<system-out><![CDATA[
+Given I am on the Zebraish collaborate form.................................passed
+When I type "qa@example.com" into the "email" field.........................passed
+Then the "email" field is "valid"...........................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Zebraish collaborator form, client-side validation" name="Format checks on typed fields - #1.3" time="1.117">
+<system-out><![CDATA[
+Given I am on the Zebraish collaborate form.................................passed
+When I type "portfolio.example" into the "portfolio_url" field..............passed
+Then the "portfolio_url" field is "type mismatch"...........................passed
+]]></system-out>
+</testcase>
+<testcase classname="Zebraish collaborator form, client-side validation" name="Format checks on typed fields - #1.4" time="1.038">
+<system-out><![CDATA[
+Given I am on the Zebraish collaborate form.................................passed
+When I type "https://example.com/qa" into the "portfolio_url" field.........passed
+Then the "portfolio_url" field is "valid"...................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Zebraish collaborator form, client-side validation" name="Terms must be accepted even when every text field is filled" time="1.178">
+<system-out><![CDATA[
+Given I am on the Zebraish collaborate form.................................passed
+When I fill every required text field.......................................passed
+Then the form is not valid..................................................passed
+And the invalid fields are:.................................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Zebraish collaborator form, client-side validation" name="A complete form passes client-side validation (not submitted)" time="1.166">
+<system-out><![CDATA[
+Given I am on the Zebraish collaborate form.................................passed
+When I fill every required text field.......................................passed
+And I accept the terms......................................................passed
+Then the form is valid......................................................passed
+]]></system-out>
+</testcase>
+</testsuite>

@@ -1,0 +1,5 @@
+target/
+.env
+# Bulky run output; the committed summary lives in reports/SUMMARY.md and reports/*-summary.txt
+reports/cucumber.html
+reports/cucumber.json
