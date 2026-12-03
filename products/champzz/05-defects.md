@@ -16,7 +16,35 @@ All found in Run 001 (pgTAP, local staging, 2026-12-03). Evidence: [evidence/202
 | TD-006 | Faith Quest test hard-codes 4 default quests | 09_delight #1 | `cct_content` added Genesis lessons as quests | Low | P3 | Open |
 | TD-007 | Clubhouse test never makes the club public | 10_parity #3 | `simple_doors` made clubs private by default and hid posts of unlisted clubs | Medium | P2 | Open |
 
+| TD-008 | E2E logo test expects "CHAMPZZ" | 00-public-site | Wordmark changed 2026-11-27 | Low | P3 | Open |
+| TD-009 | Sign-up locator `getByLabel('Email')` is ambiguous | 01-org-lifecycle (4 tests) | Second, optional email field added | **High** | P1 | Open |
+| TD-010 | Kid sign-out expected to return to the club page | 03-auth, 04-isolation | Single sign-in page | **High** | P1 | Open |
+| TD-011 | Wrong-password message wording | 03-auth | Username sign-in added | Low | P2 | Open |
+| TD-012 | Little Champs attribute read from `main` | 05-kids-core | Attribute moved to wrapper | Low | P3 | Open |
+| TD-013 | Sign-out helper assumes a button on every page | 07-team-tools | Invite page has no sign-out | Medium | P2 | Open |
+| TD-014 | Motto locator not exact | 07-team-tools | Motto shown twice | Low | P3 | Open |
+
+TD-009 and TD-010 are High: they stop the payment, webhook and cross-club isolation tests before their security assertions run.
+
 TD-003 and TD-007 are Medium: while they fail, a real regression in "pending clubs cannot issue join codes" or "drafts stay hidden on the public page" would go unnoticed.
+
+## Environment defects
+
+| ID | Title | Status |
+|---|---|---|
+| ENV-001 | Local AI stand-in address not set in the QA environment (my configuration) | Fixed 2026-12-03, Champ Buddy test passed on rerun |
+
+## Queries to the product owner
+
+| ID | Question | Raised |
+|---|---|---|
+| Q-001 | After one visit a new kid holds 2 trophies (test expects 1). Is a second trophy on day one intended after the collectibles change of 2026-12-03? | 2026-12-03 |
+
+## Observations (not defects)
+
+| ID | Observation | Suggested priority |
+|---|---|---|
+| OBS-001 | A signed-in adult on the team invite page (`/join/<token>`) has no way to sign out or switch account | P3 |
 
 ## Product defects
 

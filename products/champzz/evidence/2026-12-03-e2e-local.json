@@ -1,0 +1,2640 @@
+{
+ "config": {
+  "argv": [
+   "/opt/node22/bin/node",
+   "/home/user/CHAMPZZ/node_modules/.bin/playwright",
+   "test",
+   "--trace",
+   "off",
+   "--reporter=list,json"
+  ],
+  "configFile": "/home/user/CHAMPZZ/playwright.config.ts",
+  "rootDir": "/home/user/CHAMPZZ/tests/e2e",
+  "failOnFlakyTests": false,
+  "forbidOnly": false,
+  "fullyParallel": false,
+  "globalSetup": "/home/user/CHAMPZZ/tests/e2e/global-setup.ts",
+  "globalTeardown": null,
+  "globalTimeout": 0,
+  "grep": {},
+  "grepInvert": null,
+  "maxFailures": 0,
+  "metadata": {
+   "actualWorkers": 1
+  },
+  "preserveOutput": "always",
+  "projects": [
+   {
+    "outputDir": "/home/user/CHAMPZZ/test-results",
+    "repeatEach": 1,
+    "retries": 0,
+    "metadata": {
+     "actualWorkers": 1
+    },
+    "id": "",
+    "name": "",
+    "testDir": "/home/user/CHAMPZZ/tests/e2e",
+    "testIgnore": [],
+    "testMatch": [
+     "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+    ],
+    "timeout": 60000
+   }
+  ],
+  "quiet": false,
+  "reporter": [
+   [
+    "list"
+   ],
+   [
+    "json"
+   ]
+  ],
+  "reportSlowTests": {
+   "max": 5,
+   "threshold": 300000
+  },
+  "shard": null,
+  "tags": [],
+  "updateSnapshots": "missing",
+  "updateSourceMethod": "patch",
+  "version": "1.63.0",
+  "workers": 1,
+  "webServer": null
+ },
+ "suites": [
+  {
+   "title": "00-public-site.spec.ts",
+   "file": "00-public-site.spec.ts",
+   "column": 0,
+   "line": 0,
+   "specs": [
+    {
+     "title": "public page /: loads, no MFM, no dashes, fits a phone, images load, credit last",
+     "ok": true,
+     "tags": [],
+     "tests": [
+      {
+       "timeout": 60000,
+       "annotations": [],
+       "expectedStatus": "passed",
+       "projectId": "",
+       "projectName": "",
+       "results": [
+        {
+         "workerIndex": 0,
+         "parallelIndex": 0,
+         "status": "passed",
+         "duration": 5243,
+         "errors": [],
+         "stdout": [],
+         "stderr": [],
+         "retry": 0,
+         "startTime": "2026-12-03T16:28:19.677Z",
+         "annotations": [],
+         "attachments": []
+        }
+       ],
+       "status": "expected"
+      }
+     ],
+     "id": "79f9705192c5b057b38c-b52f45eb0aa6ec95ad61",
+     "file": "00-public-site.spec.ts",
+     "line": 7,
+     "column": 7
+    },
+    {
+     "title": "public page /features: loads, no MFM, no dashes, fits a phone, images load, credit last",
+     "ok": true,
+     "tags": [],
+     "tests": [
+      {
+       "timeout": 60000,
+       "annotations": [],
+       "expectedStatus": "passed",
+       "projectId": "",
+       "projectName": "",
+       "results": [
+        {
+         "workerIndex": 0,
+         "parallelIndex": 0,
+         "status": "passed",
+         "duration": 1733,
+         "errors": [],
+         "stdout": [],
+         "stderr": [],
+         "retry": 0,
+         "startTime": "2026-12-03T16:28:25.229Z",
+         "annotations": [],
+         "attachments": []
+        }
+       ],
+       "status": "expected"
+      }
+     ],
+     "id": "79f9705192c5b057b38c-d6af2517f6a5dc6b8c0b",
+     "file": "00-public-site.spec.ts",
+     "line": 7,
+     "column": 7
+    },
+    {
+     "title": "public page /safety: loads, no MFM, no dashes, fits a phone, images load, credit last",
+     "ok": true,
+     "tags": [],
+     "tests": [
+      {
+       "timeout": 60000,
+       "annotations": [],
+       "expectedStatus": "passed",
+       "projectId": "",
+       "projectName": "",
+       "results": [
+        {
+         "workerIndex": 0,
+         "parallelIndex": 0,
+         "status": "passed",
+         "duration": 1135,
+         "errors": [],
+         "stdout": [],
+         "stderr": [],
+         "retry": 0,
+         "startTime": "2026-12-03T16:28:26.977Z",
+         "annotations": [],
+         "attachments": []
+        }
+       ],
+       "status": "expected"
+      }
+     ],
+     "id": "79f9705192c5b057b38c-ad2c01c898275be9dd01",
+     "file": "00-public-site.spec.ts",
+     "line": 7,
+     "column": 7
+    },
+    {
+     "title": "public page /pricing: loads, no MFM, no dashes, fits a phone, images load, credit last",
+     "ok": true,
+     "tags": [],
+     "tests": [
+      {
+       "timeout": 60000,
+       "annotations": [],
+       "expectedStatus": "passed",
+       "projectId": "",
+       "projectName": "",
+       "results": [
+        {
+         "workerIndex": 0,
+         "parallelIndex": 0,
+         "status": "passed",
+         "duration": 1011,
+         "errors": [],
+         "stdout": [],
+         "stderr": [],
+         "retry": 0,
+         "startTime": "2026-12-03T16:28:28.120Z",
+         "annotations": [],
+         "attachments": []
+        }
+       ],
+       "status": "expected"
+      }
+     ],
+     "id": "79f9705192c5b057b38c-143f340e6fd6f96d4a2a",
+     "file": "00-public-site.spec.ts",
+     "line": 7,
+     "column": 7
+    },
+    {
+     "title": "public page /privacy: loads, no MFM, no dashes, fits a phone, images load, credit last",
+     "ok": true,
+     "tags": [],
+     "tests": [
+      {
+       "timeout": 60000,
+       "annotations": [],
+       "expectedStatus": "passed",
+       "projectId": "",
+       "projectName": "",
+       "results": [
+        {
+         "workerIndex": 0,
+         "parallelIndex": 0,
+         "status": "passed",
+         "duration": 898,
+         "errors": [],
+         "stdout": [],
+         "stderr": [],
+         "retry": 0,
+         "startTime": "2026-12-03T16:28:29.138Z",
+         "annotations": [],
+         "attachments": []
+        }
+       ],
+       "status": "expected"
+      }
+     ],
+     "id": "79f9705192c5b057b38c-84295e18232f2dade3ee",
+     "file": "00-public-site.spec.ts",
+     "line": 7,
+     "column": 7
+    },
+    {
+     "title": "public page /terms: loads, no MFM, no dashes, fits a phone, images load, credit last",
+     "ok": true,
+     "tags": [],
+     "tests": [
+      {
+       "timeout": 60000,
+       "annotations": [],
+       "expectedStatus": "passed",
+       "projectId": "",
+       "projectName": "",
+       "results": [
+        {
+         "workerIndex": 0,
+         "parallelIndex": 0,
+         "status": "passed",
+         "duration": 781,
+         "errors": [],
+         "stdout": [],
+         "stderr": [],
+         "retry": 0,
+         "startTime": "2026-12-03T16:28:30.044Z",
+         "annotations": [],
+         "attachments": []
+        }
+       ],
+       "status": "expected"
+      }
+     ],
+     "id": "79f9705192c5b057b38c-3cbf7dae19999e61f7ca",
+     "file": "00-public-site.spec.ts",
+     "line": 7,
+     "column": 7
+    },
+    {
+     "title": "pricing comes from the database: Starter, Basic, Pro and Network",
+     "ok": true,
+     "tags": [],
+     "tests": [
+      {
+       "timeout": 60000,
+       "annotations": [],
+       "expectedStatus": "passed",
+       "projectId": "",
+       "projectName": "",
+       "results": [
+        {
+         "workerIndex": 0,
+         "parallelIndex": 0,
+         "status": "passed",
+         "duration": 181,
+         "errors": [],
+         "stdout": [],
+         "stderr": [],
+         "retry": 0,
+         "startTime": "2026-12-03T16:28:30.832Z",
+         "annotations": [],
+         "attachments": []
+        }
+       ],
+       "status": "expected"
+      }
+     ],
+     "id": "79f9705192c5b057b38c-33f49c652a53db22c43e",
+     "file": "00-public-site.spec.ts",
+     "line": 38,
+     "column": 5
+    },
+    {
+     "title": "features page tags exactly the unfinished features as Coming soon",
+     "ok": true,
+     "tags": [],
+     "tests": [
+      {
+       "timeout": 60000,
+       "annotations": [],
+       "expectedStatus": "passed",
+       "projectId": "",
+       "projectName": "",
+       "results": [
+        {
+         "workerIndex": 0,
+         "parallelIndex": 0,
+         "status": "passed",
+         "duration": 177,
+         "errors": [],
+         "stdout": [],
+         "stderr": [],
+         "retry": 0,
+         "startTime": "2026-12-03T16:28:31.020Z",
+         "annotations": [],
+         "attachments": []
+        }
+       ],
+       "status": "expected"
+      }
+     ],
+     "id": "79f9705192c5b057b38c-3a4aa3113e25c62c5fd1",
+     "file": "00-public-site.spec.ts",
+     "line": 50,
+     "column": 5
+    },
+    {
+     "title": "landing footer reaches every public page, and the landing reaches sign up and sign in",
+     "ok": true,
+     "tags": [],
+     "tests": [
+      {
+       "timeout": 60000,
+       "annotations": [],
+       "expectedStatus": "passed",
+       "projectId": "",
+       "projectName": "",
+       "results": [
+        {
+         "workerIndex": 0,
+         "parallelIndex": 0,
+         "status": "passed",
+         "duration": 2895,
+         "errors": [],
+         "stdout": [],
+         "stderr": [],
+         "retry": 0,
+         "startTime": "2026-12-03T16:28:31.205Z",
+         "annotations": [],
+         "attachments": []
+        }
+       ],
+       "status": "expected"
+      }
+     ],
+     "id": "79f9705192c5b057b38c-37b5dd4aadd7bc92f6aa",
+     "file": "00-public-site.spec.ts",
+     "line": 60,
+     "column": 5
+    },
+    {
+     "title": "phone header keeps sign in and start on screen",
+     "ok": true,
+     "tags": [],
+     "tests": [
+      {
+       "timeout": 60000,
+       "annotations": [],
+       "expectedStatus": "passed",
+       "projectId": "",
+       "projectName": "",
+       "results": [
+        {
+         "workerIndex": 0,
+         "parallelIndex": 0,
+         "status": "passed",
+         "duration": 350,
+         "errors": [],
+         "stdout": [],
+         "stderr": [],
+         "retry": 0,
+         "startTime": "2026-12-03T16:28:34.107Z",
+         "annotations": [],
+         "attachments": []
+        }
+       ],
+       "status": "expected"
+      }
+     ],
+     "id": "79f9705192c5b057b38c-6fe65ea6bbc8ae100916",
+     "file": "00-public-site.spec.ts",
+     "line": 77,
+     "column": 5
+    },
+    {
+     "title": "landing shows the live NGN prices from the plans table",
+     "ok": true,
+     "tags": [],
+     "tests": [
+      {
+       "timeout": 60000,
+       "annotations": [],
+       "expectedStatus": "passed",
+       "projectId": "",
+       "projectName": "",
+       "results": [
+        {
+         "workerIndex": 0,
+         "parallelIndex": 0,
+         "status": "passed",
+         "duration": 318,
+         "errors": [],
+         "stdout": [],
+         "stderr": [],
+         "retry": 0,
+         "startTime": "2026-12-03T16:28:34.462Z",
+         "annotations": [],
+         "attachments": []
+        }
+       ],
+       "status": "expected"
+      }
+     ],
+     "id": "79f9705192c5b057b38c-5d83769fb8b3836306a3",
+     "file": "00-public-site.spec.ts",
+     "line": 88,
+     "column": 5
+    },
+    {
+     "title": "the logo reads CHAMPZZ, never just CHAMP",
+     "ok": false,
+     "tags": [],
+     "tests": [
+      {
+       "timeout": 60000,
+       "annotations": [],
+       "expectedStatus": "passed",
+       "projectId": "",
+       "projectName": "",
+       "results": [
+        {
+         "workerIndex": 0,
+         "parallelIndex": 0,
+         "status": "failed",
+         "duration": 209,
+         "error": {
+          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"C\u001b[7mHAMPZZ\u001b[27m\"\u001b[39m\nReceived: \u001b[31m\"C\u001b[7mhampzz\u001b[27m\"\u001b[39m",
+          "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"C\u001b[7mHAMPZZ\u001b[27m\"\u001b[39m\nReceived: \u001b[31m\"C\u001b[7mhampzz\u001b[27m\"\u001b[39m\n    at /home/user/CHAMPZZ/tests/e2e/00-public-site.spec.ts:98:83",
+          "location": {
+           "file": "/home/user/CHAMPZZ/tests/e2e/00-public-site.spec.ts",
+           "column": 83,
+           "line": 98
+          },
+          "snippet": "   96 |   const logos = page.getByRole(\"img\", { name: \"Champzz\" });\n   97 |   await expect(logos.first()).toBeVisible();\n>  98 |   for (const text of await logos.allInnerTexts()) expect(text.replace(/\\s/g, \"\")).toBe(\"CHAMPZZ\");\n      |                                                                                   ^\n   99 | });\n  100 |"
+         },
+         "errors": [
+          {
+           "location": {
+            "file": "/home/user/CHAMPZZ/tests/e2e/00-public-site.spec.ts",
+            "column": 83,
+            "line": 98
+           },
+           "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"C\u001b[7mHAMPZZ\u001b[27m\"\u001b[39m\nReceived: \u001b[31m\"C\u001b[7mhampzz\u001b[27m\"\u001b[39m\n\n   96 |   const logos = page.getByRole(\"img\", { name: \"Champzz\" });\n   97 |   await expect(logos.first()).toBeVisible();\n>  98 |   for (const text of await logos.allInnerTexts()) expect(text.replace(/\\s/g, \"\")).toBe(\"CHAMPZZ\");\n      |                                                                                   ^\n   99 | });\n  100 |\n    at /home/user/CHAMPZZ/tests/e2e/00-public-site.spec.ts:98:83"
+          }
+         ],
+         "stdout": [],
+         "stderr": [],
+         "retry": 0,
+         "startTime": "2026-12-03T16:28:34.786Z",
+         "annotations": [],
+         "attachments": [
+          {
+           "name": "error-context",
+           "contentType": "text/markdown",
+           "path": "/home/user/CHAMPZZ/test-results/00-public-site-the-logo-reads-CHAMPZZ-never-just-CHAMP/error-context.md"
+          }
+         ],
+         "errorLocation": {
+          "file": "/home/user/CHAMPZZ/tests/e2e/00-public-site.spec.ts",
+          "column": 83,
+          "line": 98
+         }
+        }
+       ],
+       "status": "unexpected"
+      }
+     ],
+     "id": "79f9705192c5b057b38c-5625ec4aa1d3d718f1d5",
+     "file": "00-public-site.spec.ts",
+     "line": 93,
+     "column": 5
+    }
+   ]
+  },
+  {
+   "title": "01-org-lifecycle.spec.ts",
+   "file": "01-org-lifecycle.spec.ts",
+   "column": 0,
+   "line": 0,
+   "specs": [
+    {
+     "title": "sign up -> pending -> active by online payment (hosted checkout and redirect)",
+     "ok": false,
+     "tags": [],
+     "tests": [
+      {
+       "timeout": 60000,
+       "annotations": [],
+       "expectedStatus": "passed",
+       "projectId": "",
+       "projectName": "",
+       "results": [
+        {
+         "workerIndex": 1,
+         "parallelIndex": 0,
+         "status": "failed",
+         "duration": 215,
+         "error": {
+          "message": "Error: locator.fill: Error: strict mode violation: getByLabel('Email') resolved to 2 elements:\n    1) <input type=\"email\" name=\"email\" inputmode=\"email\" spellcheck=\"false\" autocomplete=\"email\" autocapitalize=\"none\" placeholder=\"you@yourclub.org\" class=\"cz-input min-h-12 w-full min-w-0 rounded-[16px] border-2 border-ink px-4 text-base font-normal text-ink placeholder:text-[#8A8DA6] min-h-[58px] rounded-[18px] border-[2.5px] text-[18px] \"/> aka getByRole('textbox', { name: 'Email (optional)' })\n    2) <input required=\"\" type=\"email\" name=\"email\" inputmode=\"email\" spellcheck=\"false\" autocomplete=\"email\" autocapitalize=\"none\" class=\"cz-input min-h-12 w-full min-w-0 rounded-[16px] border-2 border-ink px-4 text-base font-normal text-ink placeholder:text-[#8A8DA6] min-h-[58px] rounded-[18px] border-[2.5px] text-[18px] \"/> aka getByLabel('Email', { exact: true })\n\nCall log:\n\u001b[2m  - waiting for getByLabel('Email')\u001b[22m\n",
+          "stack": "Error: locator.fill: Error: strict mode violation: getByLabel('Email') resolved to 2 elements:\n    1) <input type=\"email\" name=\"email\" inputmode=\"email\" spellcheck=\"false\" autocomplete=\"email\" autocapitalize=\"none\" placeholder=\"you@yourclub.org\" class=\"cz-input min-h-12 w-full min-w-0 rounded-[16px] border-2 border-ink px-4 text-base font-normal text-ink placeholder:text-[#8A8DA6] min-h-[58px] rounded-[18px] border-[2.5px] text-[18px] \"/> aka getByRole('textbox', { name: 'Email (optional)' })\n    2) <input required=\"\" type=\"email\" name=\"email\" inputmode=\"email\" spellcheck=\"false\" autocomplete=\"email\" autocapitalize=\"none\" class=\"cz-input min-h-12 w-full min-w-0 rounded-[16px] border-2 border-ink px-4 text-base font-normal text-ink placeholder:text-[#8A8DA6] min-h-[58px] rounded-[18px] border-[2.5px] text-[18px] \"/> aka getByLabel('Email', { exact: true })\n\nCall log:\n\u001b[2m  - waiting for getByLabel('Email')\u001b[22m\n\n    at signUpAndCreateOrg (/home/user/CHAMPZZ/tests/e2e/01-org-lifecycle.spec.ts:9:34)\n    at /home/user/CHAMPZZ/tests/e2e/01-org-lifecycle.spec.ts:24:20",
+          "location": {
+           "file": "/home/user/CHAMPZZ/tests/e2e/01-org-lifecycle.spec.ts",
+           "column": 34,
+           "line": 9
+          },
+          "snippet": "   7 |   await page.goto(\"/signup\");\n   8 |   await page.getByLabel(\"Your name\").fill(\"Funmi Founder\");\n>  9 |   await page.getByLabel(\"Email\").fill(email);\n     |                                  ^\n  10 |   await page.getByLabel(\"Password\").fill(PASSWORD);\n  11 |   await page.getByRole(\"button\", { name: \"Create account\" }).click();\n  12 |   await expect(page).toHaveURL(/\\/onboarding$/);"
+         },
+         "errors": [
+          {
+           "location": {
+            "file": "/home/user/CHAMPZZ/tests/e2e/01-org-lifecycle.spec.ts",
+            "column": 34,
+            "line": 9
+           },
+           "message": "Error: locator.fill: Error: strict mode violation: getByLabel('Email') resolved to 2 elements:\n    1) <input type=\"email\" name=\"email\" inputmode=\"email\" spellcheck=\"false\" autocomplete=\"email\" autocapitalize=\"none\" placeholder=\"you@yourclub.org\" class=\"cz-input min-h-12 w-full min-w-0 rounded-[16px] border-2 border-ink px-4 text-base font-normal text-ink placeholder:text-[#8A8DA6] min-h-[58px] rounded-[18px] border-[2.5px] text-[18px] \"/> aka getByRole('textbox', { name: 'Email (optional)' })\n    2) <input required=\"\" type=\"email\" name=\"email\" inputmode=\"email\" spellcheck=\"false\" autocomplete=\"email\" autocapitalize=\"none\" class=\"cz-input min-h-12 w-full min-w-0 rounded-[16px] border-2 border-ink px-4 text-base font-normal text-ink placeholder:text-[#8A8DA6] min-h-[58px] rounded-[18px] border-[2.5px] text-[18px] \"/> aka getByLabel('Email', { exact: true })\n\nCall log:\n\u001b[2m  - waiting for getByLabel('Email')\u001b[22m\n\n\n   7 |   await page.goto(\"/signup\");\n   8 |   await page.getByLabel(\"Your name\").fill(\"Funmi Founder\");\n>  9 |   await page.getByLabel(\"Email\").fill(email);\n     |                                  ^\n  10 |   await page.getByLabel(\"Password\").fill(PASSWORD);\n  11 |   await page.getByRole(\"button\", { name: \"Create account\" }).click();\n  12 |   await expect(page).toHaveURL(/\\/onboarding$/);\n    at signUpAndCreateOrg (/home/user/CHAMPZZ/tests/e2e/01-org-lifecycle.spec.ts:9:34)\n    at /home/user/CHAMPZZ/tests/e2e/01-org-lifecycle.spec.ts:24:20"
+          }
+         ],
+         "stdout": [],
+         "stderr": [],
+         "retry": 0,
+         "startTime": "2026-12-03T16:28:35.325Z",
+         "annotations": [],
+         "attachments": [
+          {
+           "name": "error-context",
+           "contentType": "text/markdown",
+           "path": "/home/user/CHAMPZZ/test-results/01-org-lifecycle-sign-up---10775-sted-checkout-and-redirect-/error-context.md"
+          }
+         ],
+         "errorLocation": {
+          "file": "/home/user/CHAMPZZ/tests/e2e/01-org-lifecycle.spec.ts",
+          "column": 34,
+          "line": 9
+         }
+        }
+       ],
+       "status": "unexpected"
+      }
+     ],
+     "id": "465e74775ffa07fca16b-348fa4110ab8a7392c69",
+     "file": "01-org-lifecycle.spec.ts",
+     "line": 23,
+     "column": 5
+    },
+    {
+     "title": "online payment by webhook alone: verified, idempotent, forged hash refused",
+     "ok": false,
+     "tags": [],
+     "tests": [
+      {
+       "timeout": 60000,
+       "annotations": [],
+       "expectedStatus": "passed",
+       "projectId": "",
+       "projectName": "",
+       "results": [
+        {
+         "workerIndex": 2,
+         "parallelIndex": 0,
+         "status": "failed",
+         "duration": 243,
+         "error": {
+          "message": "Error: locator.fill: Error: strict mode violation: getByLabel('Email') resolved to 2 elements:\n    1) <input type=\"email\" name=\"email\" inputmode=\"email\" spellcheck=\"false\" autocomplete=\"email\" autocapitalize=\"none\" placeholder=\"you@yourclub.org\" class=\"cz-input min-h-12 w-full min-w-0 rounded-[16px] border-2 border-ink px-4 text-base font-normal text-ink placeholder:text-[#8A8DA6] min-h-[58px] rounded-[18px] border-[2.5px] text-[18px] \"/> aka getByRole('textbox', { name: 'Email (optional)' })\n    2) <input required=\"\" type=\"email\" name=\"email\" inputmode=\"email\" spellcheck=\"false\" autocomplete=\"email\" autocapitalize=\"none\" class=\"cz-input min-h-12 w-full min-w-0 rounded-[16px] border-2 border-ink px-4 text-base font-normal text-ink placeholder:text-[#8A8DA6] min-h-[58px] rounded-[18px] border-[2.5px] text-[18px] \"/> aka getByLabel('Email', { exact: true })\n\nCall log:\n\u001b[2m  - waiting for getByLabel('Email')\u001b[22m\n",
+          "stack": "Error: locator.fill: Error: strict mode violation: getByLabel('Email') resolved to 2 elements:\n    1) <input type=\"email\" name=\"email\" inputmode=\"email\" spellcheck=\"false\" autocomplete=\"email\" autocapitalize=\"none\" placeholder=\"you@yourclub.org\" class=\"cz-input min-h-12 w-full min-w-0 rounded-[16px] border-2 border-ink px-4 text-base font-normal text-ink placeholder:text-[#8A8DA6] min-h-[58px] rounded-[18px] border-[2.5px] text-[18px] \"/> aka getByRole('textbox', { name: 'Email (optional)' })\n    2) <input required=\"\" type=\"email\" name=\"email\" inputmode=\"email\" spellcheck=\"false\" autocomplete=\"email\" autocapitalize=\"none\" class=\"cz-input min-h-12 w-full min-w-0 rounded-[16px] border-2 border-ink px-4 text-base font-normal text-ink placeholder:text-[#8A8DA6] min-h-[58px] rounded-[18px] border-[2.5px] text-[18px] \"/> aka getByLabel('Email', { exact: true })\n\nCall log:\n\u001b[2m  - waiting for getByLabel('Email')\u001b[22m\n\n    at signUpAndCreateOrg (/home/user/CHAMPZZ/tests/e2e/01-org-lifecycle.spec.ts:9:34)\n    at /home/user/CHAMPZZ/tests/e2e/01-org-lifecycle.spec.ts:35:20",
+          "location": {
+           "file": "/home/user/CHAMPZZ/tests/e2e/01-org-lifecycle.spec.ts",
+           "column": 34,
+           "line": 9
+          },
+          "snippet": "   7 |   await page.goto(\"/signup\");\n   8 |   await page.getByLabel(\"Your name\").fill(\"Funmi Founder\");\n>  9 |   await page.getByLabel(\"Email\").fill(email);\n     |                                  ^\n  10 |   await page.getByLabel(\"Password\").fill(PASSWORD);\n  11 |   await page.getByRole(\"button\", { name: \"Create account\" }).click();\n  12 |   await expect(page).toHaveURL(/\\/onboarding$/);"
+         },
+         "errors": [
+          {
+           "location": {
+            "file": "/home/user/CHAMPZZ/tests/e2e/01-org-lifecycle.spec.ts",
+            "column": 34,
+            "line": 9
+           },
+           "message": "Error: locator.fill: Error: strict mode violation: getByLabel('Email') resolved to 2 elements:\n    1) <input type=\"email\" name=\"email\" inputmode=\"email\" spellcheck=\"false\" autocomplete=\"email\" autocapitalize=\"none\" placeholder=\"you@yourclub.org\" class=\"cz-input min-h-12 w-full min-w-0 rounded-[16px] border-2 border-ink px-4 text-base font-normal text-ink placeholder:text-[#8A8DA6] min-h-[58px] rounded-[18px] border-[2.5px] text-[18px] \"/> aka getByRole('textbox', { name: 'Email (optional)' })\n    2) <input required=\"\" type=\"email\" name=\"email\" inputmode=\"email\" spellcheck=\"false\" autocomplete=\"email\" autocapitalize=\"none\" class=\"cz-input min-h-12 w-full min-w-0 rounded-[16px] border-2 border-ink px-4 text-base font-normal text-ink placeholder:text-[#8A8DA6] min-h-[58px] rounded-[18px] border-[2.5px] text-[18px] \"/> aka getByLabel('Email', { exact: true })\n\nCall log:\n\u001b[2m  - waiting for getByLabel('Email')\u001b[22m\n\n\n   7 |   await page.goto(\"/signup\");\n   8 |   await page.getByLabel(\"Your name\").fill(\"Funmi Founder\");\n>  9 |   await page.getByLabel(\"Email\").fill(email);\n     |                                  ^\n  10 |   await page.getByLabel(\"Password\").fill(PASSWORD);\n  11 |   await page.getByRole(\"button\", { name: \"Create account\" }).click();\n  12 |   await expect(page).toHaveURL(/\\/onboarding$/);\n    at signUpAndCreateOrg (/home/user/CHAMPZZ/tests/e2e/01-org-lifecycle.spec.ts:9:34)\n    at /home/user/CHAMPZZ/tests/e2e/01-org-lifecycle.spec.ts:35:20"
+          }
+         ],
+         "stdout": [],
+         "stderr": [],
+         "retry": 0,
+         "startTime": "2026-12-03T16:28:35.962Z",
+         "annotations": [],
+         "attachments": [
+          {
+           "name": "error-context",
+           "contentType": "text/markdown",
+           "path": "/home/user/CHAMPZZ/test-results/01-org-lifecycle-online-pa-ce594-mpotent-forged-hash-refused/error-context.md"
+          }
+         ],
+         "errorLocation": {
+          "file": "/home/user/CHAMPZZ/tests/e2e/01-org-lifecycle.spec.ts",
+          "column": 34,
+          "line": 9
+         }
+        }
+       ],
+       "status": "unexpected"
+      }
+     ],
+     "id": "465e74775ffa07fca16b-cef78b12ea981afbf64a",
+     "file": "01-org-lifecycle.spec.ts",
+     "line": 34,
+     "column": 5
+    },
+    {
+     "title": "webhook with a mismatched amount does not activate",
+     "ok": false,
+     "tags": [],
+     "tests": [
+      {
+       "timeout": 60000,
+       "annotations": [],
+       "expectedStatus": "passed",
+       "projectId": "",
+       "projectName": "",
+       "results": [
+        {
+         "workerIndex": 3,
+         "parallelIndex": 0,
+         "status": "failed",
+         "duration": 267,
+         "error": {
+          "message": "Error: locator.fill: Error: strict mode violation: getByLabel('Email') resolved to 2 elements:\n    1) <input type=\"email\" name=\"email\" inputmode=\"email\" spellcheck=\"false\" autocomplete=\"email\" autocapitalize=\"none\" placeholder=\"you@yourclub.org\" class=\"cz-input min-h-12 w-full min-w-0 rounded-[16px] border-2 border-ink px-4 text-base font-normal text-ink placeholder:text-[#8A8DA6] min-h-[58px] rounded-[18px] border-[2.5px] text-[18px] \"/> aka getByRole('textbox', { name: 'Email (optional)' })\n    2) <input required=\"\" type=\"email\" name=\"email\" inputmode=\"email\" spellcheck=\"false\" autocomplete=\"email\" autocapitalize=\"none\" class=\"cz-input min-h-12 w-full min-w-0 rounded-[16px] border-2 border-ink px-4 text-base font-normal text-ink placeholder:text-[#8A8DA6] min-h-[58px] rounded-[18px] border-[2.5px] text-[18px] \"/> aka getByLabel('Email', { exact: true })\n\nCall log:\n\u001b[2m  - waiting for getByLabel('Email')\u001b[22m\n",
+          "stack": "Error: locator.fill: Error: strict mode violation: getByLabel('Email') resolved to 2 elements:\n    1) <input type=\"email\" name=\"email\" inputmode=\"email\" spellcheck=\"false\" autocomplete=\"email\" autocapitalize=\"none\" placeholder=\"you@yourclub.org\" class=\"cz-input min-h-12 w-full min-w-0 rounded-[16px] border-2 border-ink px-4 text-base font-normal text-ink placeholder:text-[#8A8DA6] min-h-[58px] rounded-[18px] border-[2.5px] text-[18px] \"/> aka getByRole('textbox', { name: 'Email (optional)' })\n    2) <input required=\"\" type=\"email\" name=\"email\" inputmode=\"email\" spellcheck=\"false\" autocomplete=\"email\" autocapitalize=\"none\" class=\"cz-input min-h-12 w-full min-w-0 rounded-[16px] border-2 border-ink px-4 text-base font-normal text-ink placeholder:text-[#8A8DA6] min-h-[58px] rounded-[18px] border-[2.5px] text-[18px] \"/> aka getByLabel('Email', { exact: true })\n\nCall log:\n\u001b[2m  - waiting for getByLabel('Email')\u001b[22m\n\n    at signUpAndCreateOrg (/home/user/CHAMPZZ/tests/e2e/01-org-lifecycle.spec.ts:9:34)\n    at /home/user/CHAMPZZ/tests/e2e/01-org-lifecycle.spec.ts:64:20",
+          "location": {
+           "file": "/home/user/CHAMPZZ/tests/e2e/01-org-lifecycle.spec.ts",
+           "column": 34,
+           "line": 9
+          },
+          "snippet": "   7 |   await page.goto(\"/signup\");\n   8 |   await page.getByLabel(\"Your name\").fill(\"Funmi Founder\");\n>  9 |   await page.getByLabel(\"Email\").fill(email);\n     |                                  ^\n  10 |   await page.getByLabel(\"Password\").fill(PASSWORD);\n  11 |   await page.getByRole(\"button\", { name: \"Create account\" }).click();\n  12 |   await expect(page).toHaveURL(/\\/onboarding$/);"
+         },
+         "errors": [
+          {
+           "location": {
+            "file": "/home/user/CHAMPZZ/tests/e2e/01-org-lifecycle.spec.ts",
+            "column": 34,
+            "line": 9
+           },
+           "message": "Error: locator.fill: Error: strict mode violation: getByLabel('Email') resolved to 2 elements:\n    1) <input type=\"email\" name=\"email\" inputmode=\"email\" spellcheck=\"false\" autocomplete=\"email\" autocapitalize=\"none\" placeholder=\"you@yourclub.org\" class=\"cz-input min-h-12 w-full min-w-0 rounded-[16px] border-2 border-ink px-4 text-base font-normal text-ink placeholder:text-[#8A8DA6] min-h-[58px] rounded-[18px] border-[2.5px] text-[18px] \"/> aka getByRole('textbox', { name: 'Email (optional)' })\n    2) <input required=\"\" type=\"email\" name=\"email\" inputmode=\"email\" spellcheck=\"false\" autocomplete=\"email\" autocapitalize=\"none\" class=\"cz-input min-h-12 w-full min-w-0 rounded-[16px] border-2 border-ink px-4 text-base font-normal text-ink placeholder:text-[#8A8DA6] min-h-[58px] rounded-[18px] border-[2.5px] text-[18px] \"/> aka getByLabel('Email', { exact: true })\n\nCall log:\n\u001b[2m  - waiting for getByLabel('Email')\u001b[22m\n\n\n   7 |   await page.goto(\"/signup\");\n   8 |   await page.getByLabel(\"Your name\").fill(\"Funmi Founder\");\n>  9 |   await page.getByLabel(\"Email\").fill(email);\n     |                                  ^\n  10 |   await page.getByLabel(\"Password\").fill(PASSWORD);\n  11 |   await page.getByRole(\"button\", { name: \"Create account\" }).click();\n  12 |   await expect(page).toHaveURL(/\\/onboarding$/);\n    at signUpAndCreateOrg (/home/user/CHAMPZZ/tests/e2e/01-org-lifecycle.spec.ts:9:34)\n    at /home/user/CHAMPZZ/tests/e2e/01-org-lifecycle.spec.ts:64:20"
+          }
+         ],
+         "stdout": [],
+         "stderr": [],
+         "retry": 0,
+         "startTime": "2026-12-03T16:28:36.631Z",
+         "annotations": [],
+         "attachments": [
+          {
+           "name": "error-context",
+           "contentType": "text/markdown",
+           "path": "/home/user/CHAMPZZ/test-results/01-org-lifecycle-webhook-w-0e675-ed-amount-does-not-activate/error-context.md"
+          }
+         ],
+         "errorLocation": {
+          "file": "/home/user/CHAMPZZ/tests/e2e/01-org-lifecycle.spec.ts",
+          "column": 34,
+          "line": 9
+         }
+        }
+       ],
+       "status": "unexpected"
+      }
+     ],
+     "id": "465e74775ffa07fca16b-d65a73b081e8ce78fe9b",
+     "file": "01-org-lifecycle.spec.ts",
+     "line": 63,
+     "column": 5
+    },
+    {
+     "title": "sign up -> pending -> active by Super Admin Mark as paid (offline payment)",
+     "ok": false,
+     "tags": [],
+     "tests": [
+      {
+       "timeout": 60000,
+       "annotations": [],
+       "expectedStatus": "passed",
+       "projectId": "",
+       "projectName": "",
+       "results": [
+        {
+         "workerIndex": 4,
+         "parallelIndex": 0,
+         "status": "failed",
+         "duration": 259,
+         "error": {
+          "message": "Error: locator.fill: Error: strict mode violation: getByLabel('Email') resolved to 2 elements:\n    1) <input type=\"email\" name=\"email\" inputmode=\"email\" spellcheck=\"false\" autocomplete=\"email\" autocapitalize=\"none\" placeholder=\"you@yourclub.org\" class=\"cz-input min-h-12 w-full min-w-0 rounded-[16px] border-2 border-ink px-4 text-base font-normal text-ink placeholder:text-[#8A8DA6] min-h-[58px] rounded-[18px] border-[2.5px] text-[18px] \"/> aka getByRole('textbox', { name: 'Email (optional)' })\n    2) <input required=\"\" type=\"email\" name=\"email\" inputmode=\"email\" spellcheck=\"false\" autocomplete=\"email\" autocapitalize=\"none\" class=\"cz-input min-h-12 w-full min-w-0 rounded-[16px] border-2 border-ink px-4 text-base font-normal text-ink placeholder:text-[#8A8DA6] min-h-[58px] rounded-[18px] border-[2.5px] text-[18px] \"/> aka getByLabel('Email', { exact: true })\n\nCall log:\n\u001b[2m  - waiting for getByLabel('Email')\u001b[22m\n",
+          "stack": "Error: locator.fill: Error: strict mode violation: getByLabel('Email') resolved to 2 elements:\n    1) <input type=\"email\" name=\"email\" inputmode=\"email\" spellcheck=\"false\" autocomplete=\"email\" autocapitalize=\"none\" placeholder=\"you@yourclub.org\" class=\"cz-input min-h-12 w-full min-w-0 rounded-[16px] border-2 border-ink px-4 text-base font-normal text-ink placeholder:text-[#8A8DA6] min-h-[58px] rounded-[18px] border-[2.5px] text-[18px] \"/> aka getByRole('textbox', { name: 'Email (optional)' })\n    2) <input required=\"\" type=\"email\" name=\"email\" inputmode=\"email\" spellcheck=\"false\" autocomplete=\"email\" autocapitalize=\"none\" class=\"cz-input min-h-12 w-full min-w-0 rounded-[16px] border-2 border-ink px-4 text-base font-normal text-ink placeholder:text-[#8A8DA6] min-h-[58px] rounded-[18px] border-[2.5px] text-[18px] \"/> aka getByLabel('Email', { exact: true })\n\nCall log:\n\u001b[2m  - waiting for getByLabel('Email')\u001b[22m\n\n    at signUpAndCreateOrg (/home/user/CHAMPZZ/tests/e2e/01-org-lifecycle.spec.ts:9:34)\n    at /home/user/CHAMPZZ/tests/e2e/01-org-lifecycle.spec.ts:83:27",
+          "location": {
+           "file": "/home/user/CHAMPZZ/tests/e2e/01-org-lifecycle.spec.ts",
+           "column": 34,
+           "line": 9
+          },
+          "snippet": "   7 |   await page.goto(\"/signup\");\n   8 |   await page.getByLabel(\"Your name\").fill(\"Funmi Founder\");\n>  9 |   await page.getByLabel(\"Email\").fill(email);\n     |                                  ^\n  10 |   await page.getByLabel(\"Password\").fill(PASSWORD);\n  11 |   await page.getByRole(\"button\", { name: \"Create account\" }).click();\n  12 |   await expect(page).toHaveURL(/\\/onboarding$/);"
+         },
+         "errors": [
+          {
+           "location": {
+            "file": "/home/user/CHAMPZZ/tests/e2e/01-org-lifecycle.spec.ts",
+            "column": 34,
+            "line": 9
+           },
+           "message": "Error: locator.fill: Error: strict mode violation: getByLabel('Email') resolved to 2 elements:\n    1) <input type=\"email\" name=\"email\" inputmode=\"email\" spellcheck=\"false\" autocomplete=\"email\" autocapitalize=\"none\" placeholder=\"you@yourclub.org\" class=\"cz-input min-h-12 w-full min-w-0 rounded-[16px] border-2 border-ink px-4 text-base font-normal text-ink placeholder:text-[#8A8DA6] min-h-[58px] rounded-[18px] border-[2.5px] text-[18px] \"/> aka getByRole('textbox', { name: 'Email (optional)' })\n    2) <input required=\"\" type=\"email\" name=\"email\" inputmode=\"email\" spellcheck=\"false\" autocomplete=\"email\" autocapitalize=\"none\" class=\"cz-input min-h-12 w-full min-w-0 rounded-[16px] border-2 border-ink px-4 text-base font-normal text-ink placeholder:text-[#8A8DA6] min-h-[58px] rounded-[18px] border-[2.5px] text-[18px] \"/> aka getByLabel('Email', { exact: true })\n\nCall log:\n\u001b[2m  - waiting for getByLabel('Email')\u001b[22m\n\n\n   7 |   await page.goto(\"/signup\");\n   8 |   await page.getByLabel(\"Your name\").fill(\"Funmi Founder\");\n>  9 |   await page.getByLabel(\"Email\").fill(email);\n     |                                  ^\n  10 |   await page.getByLabel(\"Password\").fill(PASSWORD);\n  11 |   await page.getByRole(\"button\", { name: \"Create account\" }).click();\n  12 |   await expect(page).toHaveURL(/\\/onboarding$/);\n    at signUpAndCreateOrg (/home/user/CHAMPZZ/tests/e2e/01-org-lifecycle.spec.ts:9:34)\n    at /home/user/CHAMPZZ/tests/e2e/01-org-lifecycle.spec.ts:83:27"
+          }
+         ],
+         "stdout": [],
+         "stderr": [],
+         "retry": 0,
+         "startTime": "2026-12-03T16:28:37.339Z",
+         "annotations": [],
+         "attachments": [
+          {
+           "name": "error-context",
+           "contentType": "text/markdown",
+           "path": "/home/user/CHAMPZZ/test-results/01-org-lifecycle-sign-up---e468b-rk-as-paid-offline-payment-/error-context.md"
+          }
+         ],
+         "errorLocation": {
+          "file": "/home/user/CHAMPZZ/tests/e2e/01-org-lifecycle.spec.ts",
+          "column": 34,
+          "line": 9
+         }
+        }
+       ],
+       "status": "unexpected"
+      }
+     ],
+     "id": "465e74775ffa07fca16b-159a40397f0643a47f64",
+     "file": "01-org-lifecycle.spec.ts",
+     "line": 82,
+     "column": 5
+    },
+    {
+     "title": "only a Super Admin can open the console",
+     "ok": true,
+     "tags": [],
+     "tests": [
+      {
+       "timeout": 60000,
+       "annotations": [],
+       "expectedStatus": "passed",
+       "projectId": "",
+       "projectName": "",
+       "results": [
+        {
+         "workerIndex": 5,
+         "parallelIndex": 0,
+         "status": "passed",
+         "duration": 706,
+         "errors": [],
+         "stdout": [],
+         "stderr": [],
+         "retry": 0,
+         "startTime": "2026-12-03T16:28:38.057Z",
+         "annotations": [],
+         "attachments": []
+        }
+       ],
+       "status": "expected"
+      }
+     ],
+     "id": "465e74775ffa07fca16b-412a2ff6394cc289c7db",
+     "file": "01-org-lifecycle.spec.ts",
+     "line": 109,
+     "column": 5
+    }
+   ]
+  },
+  {
+   "title": "02-registration.spec.ts",
+   "file": "02-registration.spec.ts",
+   "column": 0,
+   "line": 0,
+   "specs": [
+    {
+     "title": "kid registration with join code: active at once, 'new' until a teacher confirms",
+     "ok": true,
+     "tags": [],
+     "tests": [
+      {
+       "timeout": 60000,
+       "annotations": [],
+       "expectedStatus": "passed",
+       "projectId": "",
+       "projectName": "",
+       "results": [
+        {
+         "workerIndex": 5,
+         "parallelIndex": 0,
+         "status": "passed",
+         "duration": 1785,
+         "errors": [],
+         "stdout": [],
+         "stderr": [],
+         "retry": 0,
+         "startTime": "2026-12-03T16:28:38.841Z",
+         "annotations": [],
+         "attachments": []
+        }
+       ],
+       "status": "expected"
+      }
+     ],
+     "id": "9a3d1f759aeb3ac6433d-8a2d896ce99a7c5dde0e",
+     "file": "02-registration.spec.ts",
+     "line": 4,
+     "column": 5
+    },
+    {
+     "title": "a forwarded code alone gets a stranger nothing: sign-in required, kid names never shown",
+     "ok": true,
+     "tags": [],
+     "tests": [
+      {
+       "timeout": 60000,
+       "annotations": [],
+       "expectedStatus": "passed",
+       "projectId": "",
+       "projectName": "",
+       "results": [
+        {
+         "workerIndex": 5,
+         "parallelIndex": 0,
+         "status": "passed",
+         "duration": 1109,
+         "errors": [],
+         "stdout": [],
+         "stderr": [],
+         "retry": 0,
+         "startTime": "2026-12-03T16:28:40.632Z",
+         "annotations": [],
+         "attachments": []
+        }
+       ],
+       "status": "expected"
+      }
+     ],
+     "id": "9a3d1f759aeb3ac6433d-f2e6e1fdb8af97774aca",
+     "file": "02-registration.spec.ts",
+     "line": 24,
+     "column": 5
+    },
+    {
+     "title": "registration is blocked at the kid limit and the Org Admin sees Upgrade",
+     "ok": true,
+     "tags": [],
+     "tests": [
+      {
+       "timeout": 60000,
+       "annotations": [],
+       "expectedStatus": "passed",
+       "projectId": "",
+       "projectName": "",
+       "results": [
+        {
+         "workerIndex": 5,
+         "parallelIndex": 0,
+         "status": "passed",
+         "duration": 2120,
+         "errors": [],
+         "stdout": [],
+         "stderr": [],
+         "retry": 0,
+         "startTime": "2026-12-03T16:28:41.746Z",
+         "annotations": [],
+         "attachments": []
+        }
+       ],
+       "status": "expected"
+      }
+     ],
+     "id": "9a3d1f759aeb3ac6433d-75fcdae4562cf7fcdb84",
+     "file": "02-registration.spec.ts",
+     "line": 34,
+     "column": 5
+    },
+    {
+     "title": "the database cap holds under simultaneous registrations",
+     "ok": true,
+     "tags": [],
+     "tests": [
+      {
+       "timeout": 60000,
+       "annotations": [],
+       "expectedStatus": "passed",
+       "projectId": "",
+       "projectName": "",
+       "results": [
+        {
+         "workerIndex": 5,
+         "parallelIndex": 0,
+         "status": "passed",
+         "duration": 397,
+         "errors": [],
+         "stdout": [],
+         "stderr": [],
+         "retry": 0,
+         "startTime": "2026-12-03T16:28:43.873Z",
+         "annotations": [],
+         "attachments": []
+        }
+       ],
+       "status": "expected"
+      }
+     ],
+     "id": "9a3d1f759aeb3ac6433d-14efe9647f2dfb5c9e8a",
+     "file": "02-registration.spec.ts",
+     "line": 47,
+     "column": 5
+    },
+    {
+     "title": "regenerating the join code kills the old one",
+     "ok": true,
+     "tags": [],
+     "tests": [
+      {
+       "timeout": 60000,
+       "annotations": [],
+       "expectedStatus": "passed",
+       "projectId": "",
+       "projectName": "",
+       "results": [
+        {
+         "workerIndex": 5,
+         "parallelIndex": 0,
+         "status": "passed",
+         "duration": 1368,
+         "errors": [],
+         "stdout": [],
+         "stderr": [],
+         "retry": 0,
+         "startTime": "2026-12-03T16:28:44.276Z",
+         "annotations": [],
+         "attachments": []
+        }
+       ],
+       "status": "expected"
+      }
+     ],
+     "id": "9a3d1f759aeb3ac6433d-691e3452c27d921dd315",
+     "file": "02-registration.spec.ts",
+     "line": 66,
+     "column": 5
+    },
+    {
+     "title": "approval mode: the kid waits until the Org Admin approves",
+     "ok": true,
+     "tags": [],
+     "tests": [
+      {
+       "timeout": 60000,
+       "annotations": [],
+       "expectedStatus": "passed",
+       "projectId": "",
+       "projectName": "",
+       "results": [
+        {
+         "workerIndex": 5,
+         "parallelIndex": 0,
+         "status": "passed",
+         "duration": 1987,
+         "errors": [],
+         "stdout": [],
+         "stderr": [],
+         "retry": 0,
+         "startTime": "2026-12-03T16:28:45.652Z",
+         "annotations": [],
+         "attachments": []
+        }
+       ],
+       "status": "expected"
+      }
+     ],
+     "id": "9a3d1f759aeb3ac6433d-f60fcc8177f0430d0f1f",
+     "file": "02-registration.spec.ts",
+     "line": 77,
+     "column": 5
+    }
+   ]
+  },
+  {
+   "title": "03-auth.spec.ts",
+   "file": "03-auth.spec.ts",
+   "column": 0,
+   "line": 0,
+   "specs": [
+    {
+     "title": "Super Admin signs in and out",
+     "ok": true,
+     "tags": [],
+     "tests": [
+      {
+       "timeout": 60000,
+       "annotations": [],
+       "expectedStatus": "passed",
+       "projectId": "",
+       "projectName": "",
+       "results": [
+        {
+         "workerIndex": 5,
+         "parallelIndex": 0,
+         "status": "passed",
+         "duration": 676,
+         "errors": [],
+         "stdout": [],
+         "stderr": [],
+         "retry": 0,
+         "startTime": "2026-12-03T16:28:47.648Z",
+         "annotations": [],
+         "attachments": []
+        }
+       ],
+       "status": "expected"
+      }
+     ],
+     "id": "180603d1a1a9a58e4eae-a0b10a4f8666ee849be7",
+     "file": "03-auth.spec.ts",
+     "line": 11,
+     "column": 5
+    },
+    {
+     "title": "Org Admin signs in and out",
+     "ok": true,
+     "tags": [],
+     "tests": [
+      {
+       "timeout": 60000,
+       "annotations": [],
+       "expectedStatus": "passed",
+       "projectId": "",
+       "projectName": "",
+       "results": [
+        {
+         "workerIndex": 5,
+         "parallelIndex": 0,
+         "status": "passed",
+         "duration": 700,
+         "errors": [],
+         "stdout": [],
+         "stderr": [],
+         "retry": 0,
+         "startTime": "2026-12-03T16:28:48.331Z",
+         "annotations": [],
+         "attachments": []
+        }
+       ],
+       "status": "expected"
+      }
+     ],
+     "id": "180603d1a1a9a58e4eae-eb72a08ed2fe1bc2f26d",
+     "file": "03-auth.spec.ts",
+     "line": 19,
+     "column": 5
+    },
+    {
+     "title": "Teacher signs in and out, and sees no billing",
+     "ok": true,
+     "tags": [],
+     "tests": [
+      {
+       "timeout": 60000,
+       "annotations": [],
+       "expectedStatus": "passed",
+       "projectId": "",
+       "projectName": "",
+       "results": [
+        {
+         "workerIndex": 5,
+         "parallelIndex": 0,
+         "status": "passed",
+         "duration": 681,
+         "errors": [],
+         "stdout": [],
+         "stderr": [],
+         "retry": 0,
+         "startTime": "2026-12-03T16:28:49.037Z",
+         "annotations": [],
+         "attachments": []
+        }
+       ],
+       "status": "expected"
+      }
+     ],
+     "id": "180603d1a1a9a58e4eae-19ddb16fdf01913447a5",
+     "file": "03-auth.spec.ts",
+     "line": 28,
+     "column": 5
+    },
+    {
+     "title": "Parent signs in and out",
+     "ok": true,
+     "tags": [],
+     "tests": [
+      {
+       "timeout": 60000,
+       "annotations": [],
+       "expectedStatus": "passed",
+       "projectId": "",
+       "projectName": "",
+       "results": [
+        {
+         "workerIndex": 5,
+         "parallelIndex": 0,
+         "status": "passed",
+         "duration": 1460,
+         "errors": [],
+         "stdout": [],
+         "stderr": [],
+         "retry": 0,
+         "startTime": "2026-12-03T16:28:49.723Z",
+         "annotations": [],
+         "attachments": []
+        }
+       ],
+       "status": "expected"
+      }
+     ],
+     "id": "180603d1a1a9a58e4eae-3fb58fe66bc0549816f5",
+     "file": "03-auth.spec.ts",
+     "line": 40,
+     "column": 5
+    },
+    {
+     "title": "Kid signs in with username + picture PIN and out",
+     "ok": false,
+     "tags": [],
+     "tests": [
+      {
+       "timeout": 60000,
+       "annotations": [],
+       "expectedStatus": "passed",
+       "projectId": "",
+       "projectName": "",
+       "results": [
+        {
+         "workerIndex": 5,
+         "parallelIndex": 0,
+         "status": "failed",
+         "duration": 6988,
+         "error": {
+          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected pattern: \u001b[32m/\\/k\\/club-a28e0e97$/\u001b[39m\nReceived string:  \u001b[31m\"http://localhost:3000/login?kid=1\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveURL\" with timeout 5000ms\u001b[22m\n\u001b[2m    14 \u00d7 locator resolved to <html lang=\"en\" class=\"_0pPSUq_variable UJ9AMW_variable _49kTKG_variable h-full antialiased\">\u2026</html>\u001b[22m\n\u001b[2m       - unexpected value \"http://localhost:3000/login?kid=1\"\u001b[22m\n",
+          "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected pattern: \u001b[32m/\\/k\\/club-a28e0e97$/\u001b[39m\nReceived string:  \u001b[31m\"http://localhost:3000/login?kid=1\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveURL\" with timeout 5000ms\u001b[22m\n\u001b[2m    14 \u00d7 locator resolved to <html lang=\"en\" class=\"_0pPSUq_variable UJ9AMW_variable _49kTKG_variable h-full antialiased\">\u2026</html>\u001b[22m\n\u001b[2m       - unexpected value \"http://localhost:3000/login?kid=1\"\u001b[22m\n\n    at /home/user/CHAMPZZ/tests/e2e/03-auth.spec.ts:62:22",
+          "location": {
+           "file": "/home/user/CHAMPZZ/tests/e2e/03-auth.spec.ts",
+           "column": 22,
+           "line": 62
+          },
+          "snippet": "  60 |   await expect(page).toHaveURL(new RegExp(`/k/${org.slug}$`));\n  61 |   await page.goto(`/k/${org.slug}/home`);\n> 62 |   await expect(page).toHaveURL(new RegExp(`/k/${org.slug}$`));\n     |                      ^\n  63 | });\n  64 |\n  65 | test(\"Kid is locked out after 5 wrong PINs, and a teacher reset lets them back in\", async ({ page }) => {"
+         },
+         "errors": [
+          {
+           "location": {
+            "file": "/home/user/CHAMPZZ/tests/e2e/03-auth.spec.ts",
+            "column": 22,
+            "line": 62
+           },
+           "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected pattern: \u001b[32m/\\/k\\/club-a28e0e97$/\u001b[39m\nReceived string:  \u001b[31m\"http://localhost:3000/login?kid=1\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveURL\" with timeout 5000ms\u001b[22m\n\u001b[2m    14 \u00d7 locator resolved to <html lang=\"en\" class=\"_0pPSUq_variable UJ9AMW_variable _49kTKG_variable h-full antialiased\">\u2026</html>\u001b[22m\n\u001b[2m       - unexpected value \"http://localhost:3000/login?kid=1\"\u001b[22m\n\n\n  60 |   await expect(page).toHaveURL(new RegExp(`/k/${org.slug}$`));\n  61 |   await page.goto(`/k/${org.slug}/home`);\n> 62 |   await expect(page).toHaveURL(new RegExp(`/k/${org.slug}$`));\n     |                      ^\n  63 | });\n  64 |\n  65 | test(\"Kid is locked out after 5 wrong PINs, and a teacher reset lets them back in\", async ({ page }) => {\n    at /home/user/CHAMPZZ/tests/e2e/03-auth.spec.ts:62:22"
+          }
+         ],
+         "stdout": [],
+         "stderr": [],
+         "retry": 0,
+         "startTime": "2026-12-03T16:28:51.189Z",
+         "annotations": [],
+         "attachments": [
+          {
+           "name": "error-context",
+           "contentType": "text/markdown",
+           "path": "/home/user/CHAMPZZ/test-results/03-auth-Kid-signs-in-with-username-picture-PIN-and-out/error-context.md"
+          }
+         ],
+         "errorLocation": {
+          "file": "/home/user/CHAMPZZ/tests/e2e/03-auth.spec.ts",
+          "column": 22,
+          "line": 62
+         }
+        }
+       ],
+       "status": "unexpected"
+      }
+     ],
+     "id": "180603d1a1a9a58e4eae-0e97d7d68f942f7337a1",
+     "file": "03-auth.spec.ts",
+     "line": 51,
+     "column": 5
+    },
+    {
+     "title": "Kid is locked out after 5 wrong PINs, and a teacher reset lets them back in",
+     "ok": true,
+     "tags": [],
+     "tests": [
+      {
+       "timeout": 60000,
+       "annotations": [],
+       "expectedStatus": "passed",
+       "projectId": "",
+       "projectName": "",
+       "results": [
+        {
+         "workerIndex": 6,
+         "parallelIndex": 0,
+         "status": "passed",
+         "duration": 4421,
+         "errors": [],
+         "stdout": [],
+         "stderr": [],
+         "retry": 0,
+         "startTime": "2026-12-03T16:28:58.569Z",
+         "annotations": [],
+         "attachments": []
+        }
+       ],
+       "status": "expected"
+      }
+     ],
+     "id": "180603d1a1a9a58e4eae-7a6d76307034f211bafc",
+     "file": "03-auth.spec.ts",
+     "line": 65,
+     "column": 5
+    },
+    {
+     "title": "Wrong adult password is refused",
+     "ok": false,
+     "tags": [],
+     "tests": [
+      {
+       "timeout": 60000,
+       "annotations": [],
+       "expectedStatus": "passed",
+       "projectId": "",
+       "projectName": "",
+       "results": [
+        {
+         "workerIndex": 6,
+         "parallelIndex": 0,
+         "status": "failed",
+         "duration": 5378,
+         "error": {
+          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('[role=\"alert\"]:not(#__next-route-announcer__)')\nExpected: \u001b[32m\"That email and password do not match.\"\u001b[39m\nReceived: \u001b[31m\"That \u001b[7musername/\u001b[27memail and password do not match.\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('[role=\"alert\"]:not(#__next-route-announcer__)') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('[role=\"alert\"]:not(#__next-route-announcer__)')\u001b[22m\n\u001b[2m    12 \u00d7 locator resolved to <div role=\"alert\" class=\"flex items-start gap-3 rounded-[18px] border-2 border-ink px-4 py-3 text-[15px] font-extrabold bg-[#FDE2DE] text-[#8A1B12]\">\u2026</div>\u001b[22m\n\u001b[2m       - unexpected value \"That username/email and password do not match.\"\u001b[22m\n",
+          "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('[role=\"alert\"]:not(#__next-route-announcer__)')\nExpected: \u001b[32m\"That email and password do not match.\"\u001b[39m\nReceived: \u001b[31m\"That \u001b[7musername/\u001b[27memail and password do not match.\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('[role=\"alert\"]:not(#__next-route-announcer__)') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('[role=\"alert\"]:not(#__next-route-announcer__)')\u001b[22m\n\u001b[2m    12 \u00d7 locator resolved to <div role=\"alert\" class=\"flex items-start gap-3 rounded-[18px] border-2 border-ink px-4 py-3 text-[15px] font-extrabold bg-[#FDE2DE] text-[#8A1B12]\">\u2026</div>\u001b[22m\n\u001b[2m       - unexpected value \"That username/email and password do not match.\"\u001b[22m\n\n    at /home/user/CHAMPZZ/tests/e2e/03-auth.spec.ts:97:29",
+          "location": {
+           "file": "/home/user/CHAMPZZ/tests/e2e/03-auth.spec.ts",
+           "column": 29,
+           "line": 97
+          },
+          "snippet": "  95 |   await page.getByLabel(\"Password\").fill(\"not-the-password\");\n  96 |   await page.getByRole(\"button\", { name: \"Sign in\" }).click();\n> 97 |   await expect(alert(page)).toHaveText(\"That email and password do not match.\");\n     |                             ^\n  98 | });\n  99 |"
+         },
+         "errors": [
+          {
+           "location": {
+            "file": "/home/user/CHAMPZZ/tests/e2e/03-auth.spec.ts",
+            "column": 29,
+            "line": 97
+           },
+           "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('[role=\"alert\"]:not(#__next-route-announcer__)')\nExpected: \u001b[32m\"That email and password do not match.\"\u001b[39m\nReceived: \u001b[31m\"That \u001b[7musername/\u001b[27memail and password do not match.\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('[role=\"alert\"]:not(#__next-route-announcer__)') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('[role=\"alert\"]:not(#__next-route-announcer__)')\u001b[22m\n\u001b[2m    12 \u00d7 locator resolved to <div role=\"alert\" class=\"flex items-start gap-3 rounded-[18px] border-2 border-ink px-4 py-3 text-[15px] font-extrabold bg-[#FDE2DE] text-[#8A1B12]\">\u2026</div>\u001b[22m\n\u001b[2m       - unexpected value \"That username/email and password do not match.\"\u001b[22m\n\n\n  95 |   await page.getByLabel(\"Password\").fill(\"not-the-password\");\n  96 |   await page.getByRole(\"button\", { name: \"Sign in\" }).click();\n> 97 |   await expect(alert(page)).toHaveText(\"That email and password do not match.\");\n     |                             ^\n  98 | });\n  99 |\n    at /home/user/CHAMPZZ/tests/e2e/03-auth.spec.ts:97:29"
+          }
+         ],
+         "stdout": [],
+         "stderr": [],
+         "retry": 0,
+         "startTime": "2026-12-03T16:29:03.078Z",
+         "annotations": [],
+         "attachments": [
+          {
+           "name": "error-context",
+           "contentType": "text/markdown",
+           "path": "/home/user/CHAMPZZ/test-results/03-auth-Wrong-adult-password-is-refused/error-context.md"
+          }
+         ],
+         "errorLocation": {
+          "file": "/home/user/CHAMPZZ/tests/e2e/03-auth.spec.ts",
+          "column": 29,
+          "line": 97
+         }
+        }
+       ],
+       "status": "unexpected"
+      }
+     ],
+     "id": "180603d1a1a9a58e4eae-30a6891feec38b6d9173",
+     "file": "03-auth.spec.ts",
+     "line": 91,
+     "column": 5
+    }
+   ]
+  },
+  {
+   "title": "04-isolation.spec.ts",
+   "file": "04-isolation.spec.ts",
+   "column": 0,
+   "line": 0,
+   "specs": [
+    {
+     "title": "org A users of every role cannot reach org B",
+     "ok": false,
+     "tags": [],
+     "tests": [
+      {
+       "timeout": 60000,
+       "annotations": [],
+       "expectedStatus": "passed",
+       "projectId": "",
+       "projectName": "",
+       "results": [
+        {
+         "workerIndex": 7,
+         "parallelIndex": 0,
+         "status": "failed",
+         "duration": 9837,
+         "error": {
+          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected pattern: \u001b[32m/\\/k\\/club-c83337c2$/\u001b[39m\nReceived string:  \u001b[31m\"http://localhost:3000/login?kid=1\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveURL\" with timeout 5000ms\u001b[22m\n\u001b[2m    14 \u00d7 locator resolved to <html lang=\"en\" class=\"_0pPSUq_variable UJ9AMW_variable _49kTKG_variable h-full antialiased\">\u2026</html>\u001b[22m\n\u001b[2m       - unexpected value \"http://localhost:3000/login?kid=1\"\u001b[22m\n",
+          "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected pattern: \u001b[32m/\\/k\\/club-c83337c2$/\u001b[39m\nReceived string:  \u001b[31m\"http://localhost:3000/login?kid=1\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveURL\" with timeout 5000ms\u001b[22m\n\u001b[2m    14 \u00d7 locator resolved to <html lang=\"en\" class=\"_0pPSUq_variable UJ9AMW_variable _49kTKG_variable h-full antialiased\">\u2026</html>\u001b[22m\n\u001b[2m       - unexpected value \"http://localhost:3000/login?kid=1\"\u001b[22m\n\n    at /home/user/CHAMPZZ/tests/e2e/04-isolation.spec.ts:44:22",
+          "location": {
+           "file": "/home/user/CHAMPZZ/tests/e2e/04-isolation.spec.ts",
+           "column": 22,
+           "line": 44
+          },
+          "snippet": "  42 |   await expect(page.getByTestId(\"kid-greeting\")).toBeVisible();\n  43 |   await page.goto(`/k/${b.slug}/home`);\n> 44 |   await expect(page).toHaveURL(new RegExp(`/k/${b.slug}$`));\n     |                      ^\n  45 |   await page.goto(`/k/${a.slug}/home`);\n  46 |   await signOut(page);\n  47 |   await kidSignIn(page, b.slug, kidA, [0, 1, 2, 3]);"
+         },
+         "errors": [
+          {
+           "location": {
+            "file": "/home/user/CHAMPZZ/tests/e2e/04-isolation.spec.ts",
+            "column": 22,
+            "line": 44
+           },
+           "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected pattern: \u001b[32m/\\/k\\/club-c83337c2$/\u001b[39m\nReceived string:  \u001b[31m\"http://localhost:3000/login?kid=1\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveURL\" with timeout 5000ms\u001b[22m\n\u001b[2m    14 \u00d7 locator resolved to <html lang=\"en\" class=\"_0pPSUq_variable UJ9AMW_variable _49kTKG_variable h-full antialiased\">\u2026</html>\u001b[22m\n\u001b[2m       - unexpected value \"http://localhost:3000/login?kid=1\"\u001b[22m\n\n\n  42 |   await expect(page.getByTestId(\"kid-greeting\")).toBeVisible();\n  43 |   await page.goto(`/k/${b.slug}/home`);\n> 44 |   await expect(page).toHaveURL(new RegExp(`/k/${b.slug}$`));\n     |                      ^\n  45 |   await page.goto(`/k/${a.slug}/home`);\n  46 |   await signOut(page);\n  47 |   await kidSignIn(page, b.slug, kidA, [0, 1, 2, 3]);\n    at /home/user/CHAMPZZ/tests/e2e/04-isolation.spec.ts:44:22"
+          }
+         ],
+         "stdout": [],
+         "stderr": [],
+         "retry": 0,
+         "startTime": "2026-12-03T16:29:08.898Z",
+         "annotations": [],
+         "attachments": [
+          {
+           "name": "error-context",
+           "contentType": "text/markdown",
+           "path": "/home/user/CHAMPZZ/test-results/04-isolation-org-A-users-of-every-role-cannot-reach-org-B/error-context.md"
+          }
+         ],
+         "errorLocation": {
+          "file": "/home/user/CHAMPZZ/tests/e2e/04-isolation.spec.ts",
+          "column": 22,
+          "line": 44
+         }
+        }
+       ],
+       "status": "unexpected"
+      }
+     ],
+     "id": "9d55fe3dd4d02ce1b2d0-5354d1a1e705cba68730",
+     "file": "04-isolation.spec.ts",
+     "line": 4,
+     "column": 5
+    }
+   ]
+  },
+  {
+   "title": "05-kids-core.spec.ts",
+   "file": "05-kids-core.spec.ts",
+   "column": 0,
+   "line": 0,
+   "specs": [
+    {
+     "title": "daily visit, points, streak, Welcome trophy, teacher star, Shining Star",
+     "ok": false,
+     "tags": [],
+     "tests": [
+      {
+       "timeout": 60000,
+       "annotations": [],
+       "expectedStatus": "passed",
+       "projectId": "",
+       "projectName": "",
+       "results": [
+        {
+         "workerIndex": 8,
+         "parallelIndex": 0,
+         "status": "failed",
+         "duration": 6991,
+         "error": {
+          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('kid-trophies')\nExpected: \u001b[32m\"1\"\u001b[39m\nReceived: \u001b[31m\"2\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" getByTestId('kid-trophies') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('kid-trophies')\u001b[22m\n\u001b[2m    14 \u00d7 locator resolved to <span data-testid=\"kid-trophies\" class=\"block text-2xl leading-none\">2</span>\u001b[22m\n\u001b[2m       - unexpected value \"2\"\u001b[22m\n",
+          "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('kid-trophies')\nExpected: \u001b[32m\"1\"\u001b[39m\nReceived: \u001b[31m\"2\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" getByTestId('kid-trophies') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('kid-trophies')\u001b[22m\n\u001b[2m    14 \u00d7 locator resolved to <span data-testid=\"kid-trophies\" class=\"block text-2xl leading-none\">2</span>\u001b[22m\n\u001b[2m       - unexpected value \"2\"\u001b[22m\n\n    at /home/user/CHAMPZZ/tests/e2e/05-kids-core.spec.ts:19:50",
+          "location": {
+           "file": "/home/user/CHAMPZZ/tests/e2e/05-kids-core.spec.ts",
+           "column": 50,
+           "line": 19
+          },
+          "snippet": "  17 |   await expect(page.getByTestId(\"kid-points\")).toHaveText(\"5 Champ Points\");\n  18 |   await expect(page.getByTestId(\"kid-streak\")).toHaveText(\"1\");\n> 19 |   await expect(page.getByTestId(\"kid-trophies\")).toHaveText(\"1\");\n     |                                                  ^\n  20 |   await expect(page.getByTestId(\"kid-level\")).toHaveText(\"Rookie\");\n  21 |   await page.reload();\n  22 |   await expect(page.getByTestId(\"kid-points\")).toHaveText(\"5 Champ Points\");"
+         },
+         "errors": [
+          {
+           "location": {
+            "file": "/home/user/CHAMPZZ/tests/e2e/05-kids-core.spec.ts",
+            "column": 50,
+            "line": 19
+           },
+           "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('kid-trophies')\nExpected: \u001b[32m\"1\"\u001b[39m\nReceived: \u001b[31m\"2\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" getByTestId('kid-trophies') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('kid-trophies')\u001b[22m\n\u001b[2m    14 \u00d7 locator resolved to <span data-testid=\"kid-trophies\" class=\"block text-2xl leading-none\">2</span>\u001b[22m\n\u001b[2m       - unexpected value \"2\"\u001b[22m\n\n\n  17 |   await expect(page.getByTestId(\"kid-points\")).toHaveText(\"5 Champ Points\");\n  18 |   await expect(page.getByTestId(\"kid-streak\")).toHaveText(\"1\");\n> 19 |   await expect(page.getByTestId(\"kid-trophies\")).toHaveText(\"1\");\n     |                                                  ^\n  20 |   await expect(page.getByTestId(\"kid-level\")).toHaveText(\"Rookie\");\n  21 |   await page.reload();\n  22 |   await expect(page.getByTestId(\"kid-points\")).toHaveText(\"5 Champ Points\");\n    at /home/user/CHAMPZZ/tests/e2e/05-kids-core.spec.ts:19:50"
+          }
+         ],
+         "stdout": [],
+         "stderr": [],
+         "retry": 0,
+         "startTime": "2026-12-03T16:29:19.317Z",
+         "annotations": [],
+         "attachments": [
+          {
+           "name": "error-context",
+           "contentType": "text/markdown",
+           "path": "/home/user/CHAMPZZ/test-results/05-kids-core-daily-visit-p-31cbd-y-teacher-star-Shining-Star/error-context.md"
+          }
+         ],
+         "errorLocation": {
+          "file": "/home/user/CHAMPZZ/tests/e2e/05-kids-core.spec.ts",
+          "column": 50,
+          "line": 19
+         }
+        }
+       ],
+       "status": "unexpected"
+      }
+     ],
+     "id": "c219f7559ea054457396-97e3fe9e1590efdbb8f5",
+     "file": "05-kids-core.spec.ts",
+     "line": 11,
+     "column": 5
+    },
+    {
+     "title": "Hall of Champs: own club only, new kids hidden until confirmed",
+     "ok": true,
+     "tags": [],
+     "tests": [
+      {
+       "timeout": 60000,
+       "annotations": [],
+       "expectedStatus": "passed",
+       "projectId": "",
+       "projectName": "",
+       "results": [
+        {
+         "workerIndex": 9,
+         "parallelIndex": 0,
+         "status": "passed",
+         "duration": 5153,
+         "errors": [],
+         "stdout": [],
+         "stderr": [],
+         "retry": 0,
+         "startTime": "2026-12-03T16:29:26.760Z",
+         "annotations": [],
+         "attachments": []
+        }
+       ],
+       "status": "expected"
+      }
+     ],
+     "id": "c219f7559ea054457396-8b259f6302c7991341f9",
+     "file": "05-kids-core.spec.ts",
+     "line": 44,
+     "column": 5
+    },
+    {
+     "title": "My Champ saves, locked extras stay locked, Champ Card shows the kid",
+     "ok": true,
+     "tags": [],
+     "tests": [
+      {
+       "timeout": 60000,
+       "annotations": [],
+       "expectedStatus": "passed",
+       "projectId": "",
+       "projectName": "",
+       "results": [
+        {
+         "workerIndex": 9,
+         "parallelIndex": 0,
+         "status": "passed",
+         "duration": 2387,
+         "errors": [],
+         "stdout": [],
+         "stderr": [],
+         "retry": 0,
+         "startTime": "2026-12-03T16:29:31.991Z",
+         "annotations": [],
+         "attachments": []
+        }
+       ],
+       "status": "expected"
+      }
+     ],
+     "id": "c219f7559ea054457396-512e687cb09b90f25886",
+     "file": "05-kids-core.spec.ts",
+     "line": 71,
+     "column": 5
+    },
+    {
+     "title": "Little Champs mode follows the class age band",
+     "ok": false,
+     "tags": [],
+     "tests": [
+      {
+       "timeout": 60000,
+       "annotations": [],
+       "expectedStatus": "passed",
+       "projectId": "",
+       "projectName": "",
+       "results": [
+        {
+         "workerIndex": 9,
+         "parallelIndex": 0,
+         "status": "failed",
+         "duration": 6549,
+         "error": {
+          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('main')\nExpected: \u001b[32m\"little\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveAttribute\" locator('main') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('main')\u001b[22m\n\u001b[2m    14 \u00d7 locator resolved to <main class=\"relative z-10 pb-[calc(110px+env(safe-area-inset-bottom))]\">\u2026</main>\u001b[22m\n\u001b[2m       - unexpected value \"null\"\u001b[22m\n",
+          "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('main')\nExpected: \u001b[32m\"little\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveAttribute\" locator('main') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('main')\u001b[22m\n\u001b[2m    14 \u00d7 locator resolved to <main class=\"relative z-10 pb-[calc(110px+env(safe-area-inset-bottom))]\">\u2026</main>\u001b[22m\n\u001b[2m       - unexpected value \"null\"\u001b[22m\n\n    at /home/user/CHAMPZZ/tests/e2e/05-kids-core.spec.ts:95:38",
+          "location": {
+           "file": "/home/user/CHAMPZZ/tests/e2e/05-kids-core.spec.ts",
+           "column": 38,
+           "line": 95
+          },
+          "snippet": "  93 |   await admin.from(\"kids\").update({ class_id: cls!.id }).eq(\"username\", username);\n  94 |   await kidSignIn(page, org.slug, username, [1, 1, 2, 2]);\n> 95 |   await expect(page.locator(\"main\")).toHaveAttribute(\"data-mode\", \"little\");\n     |                                      ^\n  96 | });\n  97 |\n  98 | test(\"teachers: name tags and Hall per class; a kid cannot open the staff pages\", async ({ page }) => {"
+         },
+         "errors": [
+          {
+           "location": {
+            "file": "/home/user/CHAMPZZ/tests/e2e/05-kids-core.spec.ts",
+            "column": 38,
+            "line": 95
+           },
+           "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('main')\nExpected: \u001b[32m\"little\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveAttribute\" locator('main') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('main')\u001b[22m\n\u001b[2m    14 \u00d7 locator resolved to <main class=\"relative z-10 pb-[calc(110px+env(safe-area-inset-bottom))]\">\u2026</main>\u001b[22m\n\u001b[2m       - unexpected value \"null\"\u001b[22m\n\n\n  93 |   await admin.from(\"kids\").update({ class_id: cls!.id }).eq(\"username\", username);\n  94 |   await kidSignIn(page, org.slug, username, [1, 1, 2, 2]);\n> 95 |   await expect(page.locator(\"main\")).toHaveAttribute(\"data-mode\", \"little\");\n     |                                      ^\n  96 | });\n  97 |\n  98 | test(\"teachers: name tags and Hall per class; a kid cannot open the staff pages\", async ({ page }) => {\n    at /home/user/CHAMPZZ/tests/e2e/05-kids-core.spec.ts:95:38"
+          }
+         ],
+         "stdout": [],
+         "stderr": [],
+         "retry": 0,
+         "startTime": "2026-12-03T16:29:34.386Z",
+         "annotations": [],
+         "attachments": [
+          {
+           "name": "error-context",
+           "contentType": "text/markdown",
+           "path": "/home/user/CHAMPZZ/test-results/05-kids-core-Little-Champs-mode-follows-the-class-age-band/error-context.md"
+          }
+         ],
+         "errorLocation": {
+          "file": "/home/user/CHAMPZZ/tests/e2e/05-kids-core.spec.ts",
+          "column": 38,
+          "line": 95
+         }
+        }
+       ],
+       "status": "unexpected"
+      }
+     ],
+     "id": "c219f7559ea054457396-f96e8865cc4aed251834",
+     "file": "05-kids-core.spec.ts",
+     "line": 89,
+     "column": 5
+    },
+    {
+     "title": "teachers: name tags and Hall per class; a kid cannot open the staff pages",
+     "ok": true,
+     "tags": [],
+     "tests": [
+      {
+       "timeout": 60000,
+       "annotations": [],
+       "expectedStatus": "passed",
+       "projectId": "",
+       "projectName": "",
+       "results": [
+        {
+         "workerIndex": 10,
+         "parallelIndex": 0,
+         "status": "passed",
+         "duration": 2738,
+         "errors": [],
+         "stdout": [],
+         "stderr": [],
+         "retry": 0,
+         "startTime": "2026-12-03T16:29:41.329Z",
+         "annotations": [],
+         "attachments": []
+        }
+       ],
+       "status": "expected"
+      }
+     ],
+     "id": "c219f7559ea054457396-4d2768d89f8ebf2478d4",
+     "file": "05-kids-core.spec.ts",
+     "line": 98,
+     "column": 5
+    }
+   ]
+  },
+  {
+   "title": "06-class-life.spec.ts",
+   "file": "06-class-life.spec.ts",
+   "column": 0,
+   "line": 0,
+   "specs": [
+    {
+     "title": "Talk to Someone: anonymous concern, urgent alert, reply, escalation",
+     "ok": true,
+     "tags": [],
+     "tests": [
+      {
+       "timeout": 60000,
+       "annotations": [],
+       "expectedStatus": "passed",
+       "projectId": "",
+       "projectName": "",
+       "results": [
+        {
+         "workerIndex": 10,
+         "parallelIndex": 0,
+         "status": "passed",
+         "duration": 3773,
+         "errors": [],
+         "stdout": [],
+         "stderr": [],
+         "retry": 0,
+         "startTime": "2026-12-03T16:29:44.155Z",
+         "annotations": [],
+         "attachments": []
+        }
+       ],
+       "status": "expected"
+      }
+     ],
+     "id": "d2e684bc5a5bf299ff0a-6b20f4852f65f5b9aba7",
+     "file": "06-class-life.spec.ts",
+     "line": 11,
+     "column": 5
+    },
+    {
+     "title": "Messages: locked for new kids, open once confirmed, teacher replies",
+     "ok": true,
+     "tags": [],
+     "tests": [
+      {
+       "timeout": 60000,
+       "annotations": [],
+       "expectedStatus": "passed",
+       "projectId": "",
+       "projectName": "",
+       "results": [
+        {
+         "workerIndex": 10,
+         "parallelIndex": 0,
+         "status": "passed",
+         "duration": 4677,
+         "errors": [],
+         "stdout": [],
+         "stderr": [],
+         "retry": 0,
+         "startTime": "2026-12-03T16:29:47.937Z",
+         "annotations": [],
+         "attachments": []
+        }
+       ],
+       "status": "expected"
+      }
+     ],
+     "id": "d2e684bc5a5bf299ff0a-460e2856f34391fc4c74",
+     "file": "06-class-life.spec.ts",
+     "line": 52,
+     "column": 5
+    },
+    {
+     "title": "Class: lesson and assignment, kid hands in, teacher marks, points; events reach the parent",
+     "ok": true,
+     "tags": [],
+     "tests": [
+      {
+       "timeout": 60000,
+       "annotations": [],
+       "expectedStatus": "passed",
+       "projectId": "",
+       "projectName": "",
+       "results": [
+        {
+         "workerIndex": 10,
+         "parallelIndex": 0,
+         "status": "passed",
+         "duration": 6362,
+         "errors": [],
+         "stdout": [],
+         "stderr": [],
+         "retry": 0,
+         "startTime": "2026-12-03T16:29:52.625Z",
+         "annotations": [],
+         "attachments": []
+        }
+       ],
+       "status": "expected"
+      }
+     ],
+     "id": "d2e684bc5a5bf299ff0a-126bffc0ea2a7fe51669",
+     "file": "06-class-life.spec.ts",
+     "line": 88,
+     "column": 5
+    }
+   ]
+  },
+  {
+   "title": "07-team-tools.spec.ts",
+   "file": "07-team-tools.spec.ts",
+   "column": 0,
+   "line": 0,
+   "specs": [
+    {
+     "title": "team: invite link, join, change role, remove; links work once",
+     "ok": false,
+     "tags": [],
+     "tests": [
+      {
+       "timeout": 60000,
+       "annotations": [],
+       "expectedStatus": "passed",
+       "projectId": "",
+       "projectName": "",
+       "results": [
+        {
+         "workerIndex": 10,
+         "parallelIndex": 0,
+         "status": "timedOut",
+         "duration": 60022,
+         "error": {
+          "message": "\u001b[31mTest timeout of 60000ms exceeded.\u001b[39m",
+          "stack": "\u001b[31mTest timeout of 60000ms exceeded.\u001b[39m"
+         },
+         "errors": [
+          {
+           "message": "\u001b[31mTest timeout of 60000ms exceeded.\u001b[39m"
+          },
+          {
+           "location": {
+            "file": "/home/user/CHAMPZZ/tests/e2e/helpers.ts",
+            "column": 56,
+            "line": 68
+           },
+           "message": "Error: locator.click: Test timeout of 60000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: 'Sign out' })\u001b[22m\n\n\n   at helpers.ts:68\n\n  66 |\n  67 | export async function signOut(page: Page) {\n> 68 |   await page.getByRole(\"button\", { name: \"Sign out\" }).click();\n     |                                                        ^\n  69 |   await page.waitForURL((u) => u.pathname === \"/login\" || /^\\/k\\/[^/]+$/.test(u.pathname));\n  70 | }\n  71 |\n    at signOut (/home/user/CHAMPZZ/tests/e2e/helpers.ts:68:56)\n    at /home/user/CHAMPZZ/tests/e2e/07-team-tools.spec.ts:43:16"
+          }
+         ],
+         "stdout": [],
+         "stderr": [],
+         "retry": 0,
+         "startTime": "2026-12-03T16:29:58.998Z",
+         "annotations": [],
+         "attachments": [
+          {
+           "name": "error-context",
+           "contentType": "text/markdown",
+           "path": "/home/user/CHAMPZZ/test-results/07-team-tools-team-invite--2a6bb-role-remove-links-work-once/error-context.md"
+          }
+         ]
+        }
+       ],
+       "status": "unexpected"
+      }
+     ],
+     "id": "248df6dda0c48fae77e3-15dbfa8b77634862be9b",
+     "file": "07-team-tools.spec.ts",
+     "line": 13,
+     "column": 5
+    },
+    {
+     "title": "check-in and pickup codes: parent sees the code, wrong code refused, right code releases",
+     "ok": true,
+     "tags": [],
+     "tests": [
+      {
+       "timeout": 60000,
+       "annotations": [],
+       "expectedStatus": "passed",
+       "projectId": "",
+       "projectName": "",
+       "results": [
+        {
+         "workerIndex": 11,
+         "parallelIndex": 0,
+         "status": "passed",
+         "duration": 5994,
+         "errors": [],
+         "stdout": [],
+         "stderr": [],
+         "retry": 0,
+         "startTime": "2026-12-03T16:30:59.420Z",
+         "annotations": [],
+         "attachments": []
+        }
+       ],
+       "status": "expected"
+      }
+     ],
+     "id": "248df6dda0c48fae77e3-a1347a3d84c17d942379",
+     "file": "07-team-tools.spec.ts",
+     "line": 69,
+     "column": 5
+    },
+    {
+     "title": "certificates, seasons, insights, search and CSV export",
+     "ok": true,
+     "tags": [],
+     "tests": [
+      {
+       "timeout": 60000,
+       "annotations": [],
+       "expectedStatus": "passed",
+       "projectId": "",
+       "projectName": "",
+       "results": [
+        {
+         "workerIndex": 11,
+         "parallelIndex": 0,
+         "status": "passed",
+         "duration": 4891,
+         "errors": [],
+         "stdout": [],
+         "stderr": [],
+         "retry": 0,
+         "startTime": "2026-12-03T16:31:05.500Z",
+         "annotations": [],
+         "attachments": []
+        }
+       ],
+       "status": "expected"
+      }
+     ],
+     "id": "248df6dda0c48fae77e3-3ceb826d7bbe6bc1c065",
+     "file": "07-team-tools.spec.ts",
+     "line": 123,
+     "column": 5
+    },
+    {
+     "title": "club settings: motto, colour, faith mode and a checked logo upload",
+     "ok": false,
+     "tags": [],
+     "tests": [
+      {
+       "timeout": 60000,
+       "annotations": [],
+       "expectedStatus": "passed",
+       "projectId": "",
+       "projectName": "",
+       "results": [
+        {
+         "workerIndex": 11,
+         "parallelIndex": 0,
+         "status": "failed",
+         "duration": 1629,
+         "error": {
+          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('Where every kid is a champ')\nExpected: visible\nError: strict mode violation: getByText('Where every kid is a champ') resolved to 2 elements:\n    1) <p class=\"font-bold text-muted\">\u2026</p> aka getByText('c/club-3035dab1 \u00b7 Where every')\n    2) <p class=\"mt-2 text-muted\">Where every kid is a champ</p> aka getByText('Where every kid is a champ', { exact: true })\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByText('Where every kid is a champ') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('Where every kid is a champ')\u001b[22m\n",
+          "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('Where every kid is a champ')\nExpected: visible\nError: strict mode violation: getByText('Where every kid is a champ') resolved to 2 elements:\n    1) <p class=\"font-bold text-muted\">\u2026</p> aka getByText('c/club-3035dab1 \u00b7 Where every')\n    2) <p class=\"mt-2 text-muted\">Where every kid is a champ</p> aka getByText('Where every kid is a champ', { exact: true })\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByText('Where every kid is a champ') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('Where every kid is a champ')\u001b[22m\n\n    at /home/user/CHAMPZZ/tests/e2e/07-team-tools.spec.ts:207:62",
+          "location": {
+           "file": "/home/user/CHAMPZZ/tests/e2e/07-team-tools.spec.ts",
+           "column": 62,
+           "line": 207
+          },
+          "snippet": "  205 |   await page.goto(`/c/${org.slug}`);\n  206 |   await expect(page.getByTestId(\"clubhouse-motto\")).toContainText(\"Brave hearts, kind hands\");\n> 207 |   await expect(page.getByText(\"Where every kid is a champ\")).toBeVisible();\n      |                                                              ^\n  208 |   await expect(page.getByRole(\"img\", { name: /logo/ })).toBeVisible();\n  209 | });\n  210 |"
+         },
+         "errors": [
+          {
+           "location": {
+            "file": "/home/user/CHAMPZZ/tests/e2e/07-team-tools.spec.ts",
+            "column": 62,
+            "line": 207
+           },
+           "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('Where every kid is a champ')\nExpected: visible\nError: strict mode violation: getByText('Where every kid is a champ') resolved to 2 elements:\n    1) <p class=\"font-bold text-muted\">\u2026</p> aka getByText('c/club-3035dab1 \u00b7 Where every')\n    2) <p class=\"mt-2 text-muted\">Where every kid is a champ</p> aka getByText('Where every kid is a champ', { exact: true })\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByText('Where every kid is a champ') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('Where every kid is a champ')\u001b[22m\n\n\n  205 |   await page.goto(`/c/${org.slug}`);\n  206 |   await expect(page.getByTestId(\"clubhouse-motto\")).toContainText(\"Brave hearts, kind hands\");\n> 207 |   await expect(page.getByText(\"Where every kid is a champ\")).toBeVisible();\n      |                                                              ^\n  208 |   await expect(page.getByRole(\"img\", { name: /logo/ })).toBeVisible();\n  209 | });\n  210 |\n    at /home/user/CHAMPZZ/tests/e2e/07-team-tools.spec.ts:207:62"
+          }
+         ],
+         "stdout": [],
+         "stderr": [],
+         "retry": 0,
+         "startTime": "2026-12-03T16:31:10.397Z",
+         "annotations": [],
+         "attachments": [
+          {
+           "name": "error-context",
+           "contentType": "text/markdown",
+           "path": "/home/user/CHAMPZZ/test-results/07-team-tools-club-setting-04f2a-e-and-a-checked-logo-upload/error-context.md"
+          }
+         ],
+         "errorLocation": {
+          "file": "/home/user/CHAMPZZ/tests/e2e/07-team-tools.spec.ts",
+          "column": 62,
+          "line": 207
+         }
+        }
+       ],
+       "status": "unexpected"
+      }
+     ],
+     "id": "248df6dda0c48fae77e3-dfccf1b1dc0dce55a12a",
+     "file": "07-team-tools.spec.ts",
+     "line": 182,
+     "column": 5
+    }
+   ]
+  },
+  {
+   "title": "08-parents.spec.ts",
+   "file": "08-parents.spec.ts",
+   "column": 0,
+   "line": 0,
+   "specs": [
+    {
+     "title": "parents: Take-Home card, progress page, weekly report, other parents shut out",
+     "ok": true,
+     "tags": [],
+     "tests": [
+      {
+       "timeout": 60000,
+       "annotations": [],
+       "expectedStatus": "passed",
+       "projectId": "",
+       "projectName": "",
+       "results": [
+        {
+         "workerIndex": 12,
+         "parallelIndex": 0,
+         "status": "passed",
+         "duration": 4408,
+         "errors": [],
+         "stdout": [],
+         "stderr": [],
+         "retry": 0,
+         "startTime": "2026-12-03T16:31:12.470Z",
+         "annotations": [],
+         "attachments": []
+        }
+       ],
+       "status": "expected"
+      }
+     ],
+     "id": "965404bb8b7ce5197202-b0a3c7b673f57a35d7ae",
+     "file": "08-parents.spec.ts",
+     "line": 4,
+     "column": 5
+    }
+   ]
+  },
+  {
+   "title": "09-games.spec.ts",
+   "file": "09-games.spec.ts",
+   "column": 0,
+   "line": 0,
+   "specs": [
+    {
+     "title": "Road to Champ host: rules, five tiers, Half Time, scoring, saved to history",
+     "ok": true,
+     "tags": [],
+     "tests": [
+      {
+       "timeout": 60000,
+       "annotations": [],
+       "expectedStatus": "passed",
+       "projectId": "",
+       "projectName": "",
+       "results": [
+        {
+         "workerIndex": 12,
+         "parallelIndex": 0,
+         "status": "passed",
+         "duration": 2102,
+         "errors": [],
+         "stdout": [],
+         "stderr": [],
+         "retry": 0,
+         "startTime": "2026-12-03T16:31:16.982Z",
+         "annotations": [],
+         "attachments": []
+        }
+       ],
+       "status": "expected"
+      }
+     ],
+     "id": "c7467919db549c1b8241-a286cf785866f05c2867",
+     "file": "09-games.spec.ts",
+     "line": 21,
+     "column": 5
+    },
+    {
+     "title": "Road to Champ offline: the result waits on the device, then uploads",
+     "ok": true,
+     "tags": [],
+     "tests": [
+      {
+       "timeout": 60000,
+       "annotations": [],
+       "expectedStatus": "passed",
+       "projectId": "",
+       "projectName": "",
+       "results": [
+        {
+         "workerIndex": 12,
+         "parallelIndex": 0,
+         "status": "passed",
+         "duration": 1902,
+         "errors": [],
+         "stdout": [],
+         "stderr": [],
+         "retry": 0,
+         "startTime": "2026-12-03T16:31:19.094Z",
+         "annotations": [],
+         "attachments": []
+        }
+       ],
+       "status": "expected"
+      }
+     ],
+     "id": "c7467919db549c1b8241-b8b781d2fb21eb5bc3aa",
+     "file": "09-games.spec.ts",
+     "line": 51,
+     "column": 5
+    },
+    {
+     "title": "Training Ground: a full round checked by the server, points once a day; Arena points capped",
+     "ok": true,
+     "tags": [],
+     "tests": [
+      {
+       "timeout": 60000,
+       "annotations": [],
+       "expectedStatus": "passed",
+       "projectId": "",
+       "projectName": "",
+       "results": [
+        {
+         "workerIndex": 12,
+         "parallelIndex": 0,
+         "status": "passed",
+         "duration": 5380,
+         "errors": [],
+         "stdout": [],
+         "stderr": [],
+         "retry": 0,
+         "startTime": "2026-12-03T16:31:21.006Z",
+         "annotations": [],
+         "attachments": []
+        }
+       ],
+       "status": "expected"
+      }
+     ],
+     "id": "c7467919db549c1b8241-0806c8d8d2ff8944050b",
+     "file": "09-games.spec.ts",
+     "line": 69,
+     "column": 5
+    },
+    {
+     "title": "question bank and Arena content; faith mode decides what kids are offered",
+     "ok": true,
+     "tags": [],
+     "tests": [
+      {
+       "timeout": 60000,
+       "annotations": [],
+       "expectedStatus": "passed",
+       "projectId": "",
+       "projectName": "",
+       "results": [
+        {
+         "workerIndex": 12,
+         "parallelIndex": 0,
+         "status": "passed",
+         "duration": 3706,
+         "errors": [],
+         "stdout": [],
+         "stderr": [],
+         "retry": 0,
+         "startTime": "2026-12-03T16:31:26.395Z",
+         "annotations": [],
+         "attachments": []
+        }
+       ],
+       "status": "expected"
+      }
+     ],
+     "id": "c7467919db549c1b8241-d09cc787aa6990859e34",
+     "file": "09-games.spec.ts",
+     "line": 126,
+     "column": 5
+    },
+    {
+     "title": "every Arena game loads and plays",
+     "ok": true,
+     "tags": [],
+     "tests": [
+      {
+       "timeout": 60000,
+       "annotations": [],
+       "expectedStatus": "passed",
+       "projectId": "",
+       "projectName": "",
+       "results": [
+        {
+         "workerIndex": 12,
+         "parallelIndex": 0,
+         "status": "passed",
+         "duration": 3607,
+         "errors": [],
+         "stdout": [],
+         "stderr": [],
+         "retry": 0,
+         "startTime": "2026-12-03T16:31:30.108Z",
+         "annotations": [],
+         "attachments": []
+        }
+       ],
+       "status": "expected"
+      }
+     ],
+     "id": "c7467919db549c1b8241-8d49828b27adca03ab9d",
+     "file": "09-games.spec.ts",
+     "line": 168,
+     "column": 5
+    }
+   ]
+  },
+  {
+   "title": "10-delight.spec.ts",
+   "file": "10-delight.spec.ts",
+   "column": 0,
+   "line": 0,
+   "specs": [
+    {
+     "title": "Faith Quest, private journal, Champ collection",
+     "ok": true,
+     "tags": [],
+     "tests": [
+      {
+       "timeout": 60000,
+       "annotations": [],
+       "expectedStatus": "passed",
+       "projectId": "",
+       "projectName": "",
+       "results": [
+        {
+         "workerIndex": 12,
+         "parallelIndex": 0,
+         "status": "passed",
+         "duration": 2930,
+         "errors": [],
+         "stdout": [],
+         "stderr": [],
+         "retry": 0,
+         "startTime": "2026-12-03T16:31:33.727Z",
+         "annotations": [],
+         "attachments": []
+        }
+       ],
+       "status": "expected"
+      }
+     ],
+     "id": "3f660b7efadc93bc11cf-0ab16354738d9cf81673",
+     "file": "10-delight.spec.ts",
+     "line": 14,
+     "column": 5
+    },
+    {
+     "title": "My Stuff: a picture is checked by a grown-up before parents see it",
+     "ok": true,
+     "tags": [],
+     "tests": [
+      {
+       "timeout": 60000,
+       "annotations": [],
+       "expectedStatus": "passed",
+       "projectId": "",
+       "projectName": "",
+       "results": [
+        {
+         "workerIndex": 12,
+         "parallelIndex": 0,
+         "status": "passed",
+         "duration": 3900,
+         "errors": [],
+         "stdout": [],
+         "stderr": [],
+         "retry": 0,
+         "startTime": "2026-12-03T16:31:36.667Z",
+         "annotations": [],
+         "attachments": []
+        }
+       ],
+       "status": "expected"
+      }
+     ],
+     "id": "3f660b7efadc93bc11cf-25cea88a2cea8295ebdf",
+     "file": "10-delight.spec.ts",
+     "line": 48,
+     "column": 5
+    },
+    {
+     "title": "Champ Buddy: Pro plan, club switch and parent consent; names never sent; distress never reaches the AI",
+     "ok": false,
+     "tags": [],
+     "tests": [
+      {
+       "timeout": 60000,
+       "annotations": [],
+       "expectedStatus": "passed",
+       "projectId": "",
+       "projectName": "",
+       "results": [
+        {
+         "workerIndex": 12,
+         "parallelIndex": 0,
+         "status": "failed",
+         "duration": 9979,
+         "error": {
+          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('buddy-thread')\nExpected substring: \u001b[32m\"Rainbows happen when sunlight shines\"\u001b[39m\nReceived string:    \u001b[31m\"\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" getByTestId('buddy-thread') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('buddy-thread')\u001b[22m\n\u001b[2m    14 \u00d7 locator resolved to <ul data-testid=\"buddy-thread\" class=\"flex flex-col gap-2\"></ul>\u001b[22m\n\u001b[2m       - unexpected value \"\"\u001b[22m\n",
+          "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('buddy-thread')\nExpected substring: \u001b[32m\"Rainbows happen when sunlight shines\"\u001b[39m\nReceived string:    \u001b[31m\"\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" getByTestId('buddy-thread') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('buddy-thread')\u001b[22m\n\u001b[2m    14 \u00d7 locator resolved to <ul data-testid=\"buddy-thread\" class=\"flex flex-col gap-2\"></ul>\u001b[22m\n\u001b[2m       - unexpected value \"\"\u001b[22m\n\n    at /home/user/CHAMPZZ/tests/e2e/10-delight.spec.ts:126:50",
+          "location": {
+           "file": "/home/user/CHAMPZZ/tests/e2e/10-delight.spec.ts",
+           "column": 50,
+           "line": 126
+          },
+          "snippet": "  124 |   await page.getByLabel(\"Ask Champ Buddy\").fill(\"Hi, I'm Kemi. Why are rainbows colourful?\");\n  125 |   await page.getByRole(\"button\", { name: \"Send\" }).click();\n> 126 |   await expect(page.getByTestId(\"buddy-thread\")).toContainText(\"Rainbows happen when sunlight shines\");\n      |                                                  ^\n  127 |   const sent = await (await page.request.get(FAKE)).json();\n  128 |   expect(sent.body.model).toBe(\"claude-opus-5-5\");\n  129 |   expect(sent.body.fallbacks).toBe(\"default\");"
+         },
+         "errors": [
+          {
+           "location": {
+            "file": "/home/user/CHAMPZZ/tests/e2e/10-delight.spec.ts",
+            "column": 50,
+            "line": 126
+           },
+           "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('buddy-thread')\nExpected substring: \u001b[32m\"Rainbows happen when sunlight shines\"\u001b[39m\nReceived string:    \u001b[31m\"\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" getByTestId('buddy-thread') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('buddy-thread')\u001b[22m\n\u001b[2m    14 \u00d7 locator resolved to <ul data-testid=\"buddy-thread\" class=\"flex flex-col gap-2\"></ul>\u001b[22m\n\u001b[2m       - unexpected value \"\"\u001b[22m\n\n\n  124 |   await page.getByLabel(\"Ask Champ Buddy\").fill(\"Hi, I'm Kemi. Why are rainbows colourful?\");\n  125 |   await page.getByRole(\"button\", { name: \"Send\" }).click();\n> 126 |   await expect(page.getByTestId(\"buddy-thread\")).toContainText(\"Rainbows happen when sunlight shines\");\n      |                                                  ^\n  127 |   const sent = await (await page.request.get(FAKE)).json();\n  128 |   expect(sent.body.model).toBe(\"claude-opus-5-5\");\n  129 |   expect(sent.body.fallbacks).toBe(\"default\");\n    at /home/user/CHAMPZZ/tests/e2e/10-delight.spec.ts:126:50"
+          }
+         ],
+         "stdout": [],
+         "stderr": [],
+         "retry": 0,
+         "startTime": "2026-12-03T16:31:40.574Z",
+         "annotations": [],
+         "attachments": [
+          {
+           "name": "error-context",
+           "contentType": "text/markdown",
+           "path": "/home/user/CHAMPZZ/test-results/10-delight-Champ-Buddy-Pro-80bb5-stress-never-reaches-the-AI/error-context.md"
+          }
+         ],
+         "errorLocation": {
+          "file": "/home/user/CHAMPZZ/tests/e2e/10-delight.spec.ts",
+          "column": 50,
+          "line": 126
+         }
+        }
+       ],
+       "status": "unexpected"
+      }
+     ],
+     "id": "3f660b7efadc93bc11cf-68610f680a76f80951eb",
+     "file": "10-delight.spec.ts",
+     "line": 89,
+     "column": 5
+    }
+   ]
+  },
+  {
+   "title": "11-parity.spec.ts",
+   "file": "11-parity.spec.ts",
+   "column": 0,
+   "line": 0,
+   "specs": [
+    {
+     "title": "Clubhouse posts: published news is public, drafts are not",
+     "ok": false,
+     "tags": [],
+     "tests": [
+      {
+       "timeout": 60000,
+       "annotations": [],
+       "expectedStatus": "passed",
+       "projectId": "",
+       "projectName": "",
+       "results": [
+        {
+         "workerIndex": 13,
+         "parallelIndex": 0,
+         "status": "failed",
+         "duration": 6246,
+         "error": {
+          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('clubhouse-posts')\nExpected substring: \u001b[32m\"Fun day this Saturday\"\u001b[39m\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" getByTestId('clubhouse-posts') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('clubhouse-posts')\u001b[22m\n",
+          "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('clubhouse-posts')\nExpected substring: \u001b[32m\"Fun day this Saturday\"\u001b[39m\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" getByTestId('clubhouse-posts') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('clubhouse-posts')\u001b[22m\n\n    at /home/user/CHAMPZZ/tests/e2e/11-parity.spec.ts:33:53",
+          "location": {
+           "file": "/home/user/CHAMPZZ/tests/e2e/11-parity.spec.ts",
+           "column": 53,
+           "line": 33
+          },
+          "snippet": "  31 |\n  32 |   await page.goto(`/c/${org.slug}`);\n> 33 |   await expect(page.getByTestId(\"clubhouse-posts\")).toContainText(\"Fun day this Saturday\");\n     |                                                     ^\n  34 |   await expect(page.getByTestId(\"clubhouse-posts\")).not.toContainText(\"Secret draft\");\n  35 | });\n  36 |"
+         },
+         "errors": [
+          {
+           "location": {
+            "file": "/home/user/CHAMPZZ/tests/e2e/11-parity.spec.ts",
+            "column": 53,
+            "line": 33
+           },
+           "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('clubhouse-posts')\nExpected substring: \u001b[32m\"Fun day this Saturday\"\u001b[39m\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" getByTestId('clubhouse-posts') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('clubhouse-posts')\u001b[22m\n\n\n  31 |\n  32 |   await page.goto(`/c/${org.slug}`);\n> 33 |   await expect(page.getByTestId(\"clubhouse-posts\")).toContainText(\"Fun day this Saturday\");\n     |                                                     ^\n  34 |   await expect(page.getByTestId(\"clubhouse-posts\")).not.toContainText(\"Secret draft\");\n  35 | });\n  36 |\n    at /home/user/CHAMPZZ/tests/e2e/11-parity.spec.ts:33:53"
+          }
+         ],
+         "stdout": [],
+         "stderr": [],
+         "retry": 0,
+         "startTime": "2026-12-03T16:31:50.963Z",
+         "annotations": [],
+         "attachments": [
+          {
+           "name": "error-context",
+           "contentType": "text/markdown",
+           "path": "/home/user/CHAMPZZ/test-results/11-parity-Clubhouse-posts--9e6e1-ws-is-public-drafts-are-not/error-context.md"
+          }
+         ],
+         "errorLocation": {
+          "file": "/home/user/CHAMPZZ/tests/e2e/11-parity.spec.ts",
+          "column": 53,
+          "line": 33
+         }
+        }
+       ],
+       "status": "unexpected"
+      }
+     ],
+     "id": "6b1127de71df070bb404-4852b1e74b05fd0076a9",
+     "file": "11-parity.spec.ts",
+     "line": 16,
+     "column": 5
+    },
+    {
+     "title": "Reading plan: tick off every day, earn a certificate",
+     "ok": true,
+     "tags": [],
+     "tests": [
+      {
+       "timeout": 60000,
+       "annotations": [],
+       "expectedStatus": "passed",
+       "projectId": "",
+       "projectName": "",
+       "results": [
+        {
+         "workerIndex": 14,
+         "parallelIndex": 0,
+         "status": "passed",
+         "duration": 3030,
+         "errors": [],
+         "stdout": [],
+         "stderr": [],
+         "retry": 0,
+         "startTime": "2026-12-03T16:31:57.739Z",
+         "annotations": [],
+         "attachments": []
+        }
+       ],
+       "status": "expected"
+      }
+     ],
+     "id": "6b1127de71df070bb404-bee75cf9a5a008ae941a",
+     "file": "11-parity.spec.ts",
+     "line": 37,
+     "column": 5
+    },
+    {
+     "title": "Digital Bank: staff files stay with staff, shared files reach families",
+     "ok": true,
+     "tags": [],
+     "tests": [
+      {
+       "timeout": 60000,
+       "annotations": [],
+       "expectedStatus": "passed",
+       "projectId": "",
+       "projectName": "",
+       "results": [
+        {
+         "workerIndex": 14,
+         "parallelIndex": 0,
+         "status": "passed",
+         "duration": 2260,
+         "errors": [],
+         "stdout": [],
+         "stderr": [],
+         "retry": 0,
+         "startTime": "2026-12-03T16:32:00.873Z",
+         "annotations": [],
+         "attachments": []
+        }
+       ],
+       "status": "expected"
+      }
+     ],
+     "id": "6b1127de71df070bb404-4d3a058d3420b021d610",
+     "file": "11-parity.spec.ts",
+     "line": 53,
+     "column": 5
+    },
+    {
+     "title": "Record-a-verse: a kid sends a recording, the teacher listens and gives a star",
+     "ok": true,
+     "tags": [],
+     "tests": [
+      {
+       "timeout": 60000,
+       "annotations": [],
+       "expectedStatus": "passed",
+       "projectId": "",
+       "projectName": "",
+       "results": [
+        {
+         "workerIndex": 14,
+         "parallelIndex": 0,
+         "status": "passed",
+         "duration": 3393,
+         "errors": [],
+         "stdout": [],
+         "stderr": [],
+         "retry": 0,
+         "startTime": "2026-12-03T16:32:03.138Z",
+         "annotations": [],
+         "attachments": []
+        }
+       ],
+       "status": "expected"
+      }
+     ],
+     "id": "6b1127de71df070bb404-7dc46c9e65dff5a2b930",
+     "file": "11-parity.spec.ts",
+     "line": 87,
+     "column": 5
+    }
+   ]
+  },
+  {
+   "title": "12-password-reset.spec.ts",
+   "file": "12-password-reset.spec.ts",
+   "column": 0,
+   "line": 0,
+   "specs": [
+    {
+     "title": "forgot password: email link, new password, old one stops working",
+     "ok": true,
+     "tags": [],
+     "tests": [
+      {
+       "timeout": 60000,
+       "annotations": [],
+       "expectedStatus": "passed",
+       "projectId": "",
+       "projectName": "",
+       "results": [
+        {
+         "workerIndex": 14,
+         "parallelIndex": 0,
+         "status": "passed",
+         "duration": 1425,
+         "errors": [],
+         "stdout": [],
+         "stderr": [],
+         "retry": 0,
+         "startTime": "2026-12-03T16:32:06.543Z",
+         "annotations": [],
+         "attachments": []
+        }
+       ],
+       "status": "expected"
+      }
+     ],
+     "id": "1f680680cdc3f6dc30fd-981f0a448dfdd25bb4e5",
+     "file": "12-password-reset.spec.ts",
+     "line": 21,
+     "column": 5
+    },
+    {
+     "title": "forgot password never reveals whether an account exists",
+     "ok": true,
+     "tags": [],
+     "tests": [
+      {
+       "timeout": 60000,
+       "annotations": [],
+       "expectedStatus": "passed",
+       "projectId": "",
+       "projectName": "",
+       "results": [
+        {
+         "workerIndex": 14,
+         "parallelIndex": 0,
+         "status": "passed",
+         "duration": 296,
+         "errors": [],
+         "stdout": [],
+         "stderr": [],
+         "retry": 0,
+         "startTime": "2026-12-03T16:32:07.976Z",
+         "annotations": [],
+         "attachments": []
+        }
+       ],
+       "status": "expected"
+      }
+     ],
+     "id": "1f680680cdc3f6dc30fd-5e6f3edf7222d6c392c5",
+     "file": "12-password-reset.spec.ts",
+     "line": 55,
+     "column": 5
+    },
+    {
+     "title": "the reset page refuses without a valid link",
+     "ok": true,
+     "tags": [],
+     "tests": [
+      {
+       "timeout": 60000,
+       "annotations": [],
+       "expectedStatus": "passed",
+       "projectId": "",
+       "projectName": "",
+       "results": [
+        {
+         "workerIndex": 14,
+         "parallelIndex": 0,
+         "status": "passed",
+         "duration": 328,
+         "errors": [],
+         "stdout": [],
+         "stderr": [],
+         "retry": 0,
+         "startTime": "2026-12-03T16:32:08.278Z",
+         "annotations": [],
+         "attachments": []
+        }
+       ],
+       "status": "expected"
+      }
+     ],
+     "id": "1f680680cdc3f6dc30fd-eaeb8c4b8a70071ee2e3",
+     "file": "12-password-reset.spec.ts",
+     "line": 62,
+     "column": 5
+    }
+   ]
+  },
+  {
+   "title": "99-expiry.spec.ts",
+   "file": "99-expiry.spec.ts",
+   "column": 0,
+   "line": 0,
+   "specs": [
+    {
+     "title": "unpaid org: active -> grace -> read_only, data kept, writes blocked",
+     "ok": true,
+     "tags": [],
+     "tests": [
+      {
+       "timeout": 60000,
+       "annotations": [],
+       "expectedStatus": "passed",
+       "projectId": "",
+       "projectName": "",
+       "results": [
+        {
+         "workerIndex": 14,
+         "parallelIndex": 0,
+         "status": "passed",
+         "duration": 1791,
+         "errors": [],
+         "stdout": [],
+         "stderr": [],
+         "retry": 0,
+         "startTime": "2026-12-03T16:32:08.615Z",
+         "annotations": [],
+         "attachments": []
+        }
+       ],
+       "status": "expected"
+      }
+     ],
+     "id": "358d0a9d467a5c1262ff-b24b6e36f1b1e3458468",
+     "file": "99-expiry.spec.ts",
+     "line": 5,
+     "column": 5
+    }
+   ]
+  }
+ ],
+ "errors": [],
+ "stats": {
+  "startTime": "2026-12-03T16:28:03.285Z",
+  "duration": 247239.68899999998,
+  "expected": 46,
+  "skipped": 0,
+  "unexpected": 14,
+  "flaky": 0
+ }
+}
