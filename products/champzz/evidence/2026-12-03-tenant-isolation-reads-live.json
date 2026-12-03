@@ -1,0 +1,649 @@
+{
+ "at": "2026-12-03T18:49:07.529Z",
+ "rows": [
+  {
+   "table": "activity_days",
+   "anon": "HTTP 401",
+   "a": "0 rows, 0 other-club",
+   "a_foreign": 0,
+   "a_foreign_orgs": 0,
+   "b": "0 rows, 0 other-club",
+   "b_foreign": 0,
+   "b_foreign_orgs": 0
+  },
+  {
+   "table": "ai_consents",
+   "anon": "HTTP 401",
+   "a": "0 rows, 0 other-club",
+   "a_foreign": 0,
+   "a_foreign_orgs": 0,
+   "b": "0 rows, 0 other-club",
+   "b_foreign": 0,
+   "b_foreign_orgs": 0
+  },
+  {
+   "table": "ai_messages",
+   "anon": "HTTP 401",
+   "a": "0 rows, 0 other-club",
+   "a_foreign": 0,
+   "a_foreign_orgs": 0,
+   "b": "0 rows, 0 other-club",
+   "b_foreign": 0,
+   "b_foreign_orgs": 0
+  },
+  {
+   "table": "arena_content",
+   "anon": "HTTP 401",
+   "a": "26 rows, 26 other-club",
+   "a_foreign": 26,
+   "a_foreign_orgs": 1,
+   "b": "26 rows, 26 other-club",
+   "b_foreign": 26,
+   "b_foreign_orgs": 1
+  },
+  {
+   "table": "arena_plays",
+   "anon": "HTTP 401",
+   "a": "0 rows, 0 other-club",
+   "a_foreign": 0,
+   "a_foreign_orgs": 0,
+   "b": "0 rows, 0 other-club",
+   "b_foreign": 0,
+   "b_foreign_orgs": 0
+  },
+  {
+   "table": "assignments",
+   "anon": "HTTP 401",
+   "a": "0 rows, 0 other-club",
+   "a_foreign": 0,
+   "a_foreign_orgs": 0,
+   "b": "0 rows, 0 other-club",
+   "b_foreign": 0,
+   "b_foreign_orgs": 0
+  },
+  {
+   "table": "attendance",
+   "anon": "HTTP 401",
+   "a": "HTTP 403",
+   "b": "HTTP 403"
+  },
+  {
+   "table": "audit_log",
+   "anon": "HTTP 401",
+   "a": "2 rows, 0 other-club",
+   "a_foreign": 0,
+   "a_foreign_orgs": 0,
+   "b": "2 rows, 0 other-club",
+   "b_foreign": 0,
+   "b_foreign_orgs": 0
+  },
+  {
+   "table": "badges",
+   "anon": "HTTP 401",
+   "a": "15 rows, 15 other-club",
+   "a_foreign": 15,
+   "a_foreign_orgs": 1,
+   "b": "15 rows, 15 other-club",
+   "b_foreign": 15,
+   "b_foreign_orgs": 1
+  },
+  {
+   "table": "billing_events",
+   "anon": "HTTP 401",
+   "a": "0 rows",
+   "a_foreign": null,
+   "a_foreign_orgs": null,
+   "b": "0 rows",
+   "b_foreign": null,
+   "b_foreign_orgs": null
+  },
+  {
+   "table": "certificates",
+   "anon": "HTTP 401",
+   "a": "0 rows, 0 other-club",
+   "a_foreign": 0,
+   "a_foreign_orgs": 0,
+   "b": "0 rows, 0 other-club",
+   "b_foreign": 0,
+   "b_foreign_orgs": 0
+  },
+  {
+   "table": "checkout_sessions",
+   "anon": "HTTP 401",
+   "a": "0 rows, 0 other-club",
+   "a_foreign": 0,
+   "a_foreign_orgs": 0,
+   "b": "0 rows, 0 other-club",
+   "b_foreign": 0,
+   "b_foreign_orgs": 0
+  },
+  {
+   "table": "class_teachers",
+   "anon": "HTTP 401",
+   "a": "0 rows, 0 other-club",
+   "a_foreign": 0,
+   "a_foreign_orgs": 0,
+   "b": "0 rows, 0 other-club",
+   "b_foreign": 0,
+   "b_foreign_orgs": 0
+  },
+  {
+   "table": "classes",
+   "anon": "HTTP 401",
+   "a": "0 rows, 0 other-club",
+   "a_foreign": 0,
+   "a_foreign_orgs": 0,
+   "b": "0 rows, 0 other-club",
+   "b_foreign": 0,
+   "b_foreign_orgs": 0
+  },
+  {
+   "table": "club_follows",
+   "anon": "HTTP 401",
+   "a": "0 rows, 0 other-club",
+   "a_foreign": 0,
+   "a_foreign_orgs": 0,
+   "b": "0 rows, 0 other-club",
+   "b_foreign": 0,
+   "b_foreign_orgs": 0
+  },
+  {
+   "table": "club_posts",
+   "anon": "HTTP 401",
+   "a": "0 rows, 0 other-club",
+   "a_foreign": 0,
+   "a_foreign_orgs": 0,
+   "b": "0 rows, 0 other-club",
+   "b_foreign": 0,
+   "b_foreign_orgs": 0
+  },
+  {
+   "table": "collectibles",
+   "anon": "HTTP 401",
+   "a": "13 rows",
+   "a_foreign": null,
+   "a_foreign_orgs": null,
+   "b": "13 rows",
+   "b_foreign": null,
+   "b_foreign_orgs": null
+  },
+  {
+   "table": "concern_access_log",
+   "anon": "HTTP 401",
+   "a": "HTTP 403",
+   "b": "HTTP 403"
+  },
+  {
+   "table": "concern_notes",
+   "anon": "HTTP 401",
+   "a": "HTTP 403",
+   "b": "HTTP 403"
+  },
+  {
+   "table": "concern_replies",
+   "anon": "HTTP 401",
+   "a": "HTTP 403",
+   "b": "HTTP 403"
+  },
+  {
+   "table": "concerns",
+   "anon": "HTTP 401",
+   "a": "HTTP 403",
+   "b": "HTTP 403"
+  },
+  {
+   "table": "consents",
+   "anon": "HTTP 401",
+   "a": "0 rows, 0 other-club",
+   "a_foreign": 0,
+   "a_foreign_orgs": 0,
+   "b": "0 rows, 0 other-club",
+   "b_foreign": 0,
+   "b_foreign_orgs": 0
+  },
+  {
+   "table": "currency_settings",
+   "anon": "5 rows",
+   "anon_foreign": null,
+   "anon_foreign_orgs": null,
+   "a": "5 rows",
+   "a_foreign": null,
+   "a_foreign_orgs": null,
+   "b": "5 rows",
+   "b_foreign": null,
+   "b_foreign_orgs": null
+  },
+  {
+   "table": "events",
+   "anon": "HTTP 401",
+   "a": "0 rows, 0 other-club",
+   "a_foreign": 0,
+   "a_foreign_orgs": 0,
+   "b": "0 rows, 0 other-club",
+   "b_foreign": 0,
+   "b_foreign_orgs": 0
+  },
+  {
+   "table": "guardians",
+   "anon": "HTTP 401",
+   "a": "0 rows, 0 other-club",
+   "a_foreign": 0,
+   "a_foreign_orgs": 0,
+   "b": "0 rows, 0 other-club",
+   "b_foreign": 0,
+   "b_foreign_orgs": 0
+  },
+  {
+   "table": "join_codes",
+   "anon": "HTTP 401",
+   "a": "1 rows, 0 other-club",
+   "a_foreign": 0,
+   "a_foreign_orgs": 0,
+   "b": "1 rows, 0 other-club",
+   "b_foreign": 0,
+   "b_foreign_orgs": 0
+  },
+  {
+   "table": "journal_entries",
+   "anon": "HTTP 401",
+   "a": "0 rows, 0 other-club",
+   "a_foreign": 0,
+   "a_foreign_orgs": 0,
+   "b": "0 rows, 0 other-club",
+   "b_foreign": 0,
+   "b_foreign_orgs": 0
+  },
+  {
+   "table": "kid_approvals",
+   "anon": "HTTP 401",
+   "a": "HTTP 403",
+   "b": "HTTP 403"
+  },
+  {
+   "table": "kid_badges",
+   "anon": "HTTP 401",
+   "a": "0 rows, 0 other-club",
+   "a_foreign": 0,
+   "a_foreign_orgs": 0,
+   "b": "0 rows, 0 other-club",
+   "b_foreign": 0,
+   "b_foreign_orgs": 0
+  },
+  {
+   "table": "kid_collectibles",
+   "anon": "HTTP 401",
+   "a": "0 rows, 0 other-club",
+   "a_foreign": 0,
+   "a_foreign_orgs": 0,
+   "b": "0 rows, 0 other-club",
+   "b_foreign": 0,
+   "b_foreign_orgs": 0
+  },
+  {
+   "table": "kid_credentials",
+   "anon": "HTTP 401",
+   "a": "HTTP 403",
+   "b": "HTTP 403"
+  },
+  {
+   "table": "kid_login_attempts",
+   "anon": "HTTP 401",
+   "a": "HTTP 403",
+   "b": "HTTP 403"
+  },
+  {
+   "table": "kid_stats",
+   "anon": "HTTP 401",
+   "a": "0 rows, 0 other-club",
+   "a_foreign": 0,
+   "a_foreign_orgs": 0,
+   "b": "0 rows, 0 other-club",
+   "b_foreign": 0,
+   "b_foreign_orgs": 0
+  },
+  {
+   "table": "kid_uploads",
+   "anon": "HTTP 401",
+   "a": "0 rows, 0 other-club",
+   "a_foreign": 0,
+   "a_foreign_orgs": 0,
+   "b": "0 rows, 0 other-club",
+   "b_foreign": 0,
+   "b_foreign_orgs": 0
+  },
+  {
+   "table": "kids",
+   "anon": "HTTP 401",
+   "a": "0 rows, 0 other-club",
+   "a_foreign": 0,
+   "a_foreign_orgs": 0,
+   "b": "0 rows, 0 other-club",
+   "b_foreign": 0,
+   "b_foreign_orgs": 0
+  },
+  {
+   "table": "lessons",
+   "anon": "HTTP 401",
+   "a": "0 rows, 0 other-club",
+   "a_foreign": 0,
+   "a_foreign_orgs": 0,
+   "b": "0 rows, 0 other-club",
+   "b_foreign": 0,
+   "b_foreign_orgs": 0
+  },
+  {
+   "table": "levels",
+   "anon": "HTTP 401",
+   "a": "5 rows",
+   "a_foreign": null,
+   "a_foreign_orgs": null,
+   "b": "5 rows",
+   "b_foreign": null,
+   "b_foreign_orgs": null
+  },
+  {
+   "table": "media_items",
+   "anon": "HTTP 401",
+   "a": "0 rows, 0 other-club",
+   "a_foreign": 0,
+   "a_foreign_orgs": 0,
+   "b": "0 rows, 0 other-club",
+   "b_foreign": 0,
+   "b_foreign_orgs": 0
+  },
+  {
+   "table": "memberships",
+   "anon": "HTTP 401",
+   "a": "1 rows, 0 other-club",
+   "a_foreign": 0,
+   "a_foreign_orgs": 0,
+   "b": "1 rows, 0 other-club",
+   "b_foreign": 0,
+   "b_foreign_orgs": 0
+  },
+  {
+   "table": "messages",
+   "anon": "HTTP 401",
+   "a": "0 rows, 0 other-club",
+   "a_foreign": 0,
+   "a_foreign_orgs": 0,
+   "b": "0 rows, 0 other-club",
+   "b_foreign": 0,
+   "b_foreign_orgs": 0
+  },
+  {
+   "table": "notifications",
+   "anon": "HTTP 401",
+   "a": "0 rows, 0 other-club",
+   "a_foreign": 0,
+   "a_foreign_orgs": 0,
+   "b": "0 rows, 0 other-club",
+   "b_foreign": 0,
+   "b_foreign_orgs": 0
+  },
+  {
+   "table": "org_branding",
+   "anon": "HTTP 401",
+   "a": "1 rows, 0 other-club",
+   "a_foreign": 0,
+   "a_foreign_orgs": 0,
+   "b": "1 rows, 0 other-club",
+   "b_foreign": 0,
+   "b_foreign_orgs": 0
+  },
+  {
+   "table": "organizations",
+   "anon": "HTTP 401",
+   "a": "1 rows",
+   "a_foreign": null,
+   "a_foreign_orgs": null,
+   "b": "1 rows",
+   "b_foreign": null,
+   "b_foreign_orgs": null
+  },
+  {
+   "table": "payments",
+   "anon": "HTTP 401",
+   "a": "0 rows, 0 other-club",
+   "a_foreign": 0,
+   "a_foreign_orgs": 0,
+   "b": "0 rows, 0 other-club",
+   "b_foreign": 0,
+   "b_foreign_orgs": 0
+  },
+  {
+   "table": "plan_features",
+   "anon": "4 rows",
+   "anon_foreign": null,
+   "anon_foreign_orgs": null,
+   "a": "4 rows",
+   "a_foreign": null,
+   "a_foreign_orgs": null,
+   "b": "4 rows",
+   "b_foreign": null,
+   "b_foreign_orgs": null
+  },
+  {
+   "table": "plan_prices",
+   "anon": "3 rows",
+   "anon_foreign": null,
+   "anon_foreign_orgs": null,
+   "a": "3 rows",
+   "a_foreign": null,
+   "a_foreign_orgs": null,
+   "b": "3 rows",
+   "b_foreign": null,
+   "b_foreign_orgs": null
+  },
+  {
+   "table": "plans",
+   "anon": "4 rows",
+   "anon_foreign": null,
+   "anon_foreign_orgs": null,
+   "a": "4 rows",
+   "a_foreign": null,
+   "a_foreign_orgs": null,
+   "b": "4 rows",
+   "b_foreign": null,
+   "b_foreign_orgs": null
+  },
+  {
+   "table": "platform_admins",
+   "anon": "HTTP 401",
+   "a": "0 rows",
+   "a_foreign": null,
+   "a_foreign_orgs": null,
+   "b": "0 rows",
+   "b_foreign": null,
+   "b_foreign_orgs": null
+  },
+  {
+   "table": "point_events",
+   "anon": "HTTP 401",
+   "a": "0 rows, 0 other-club",
+   "a_foreign": 0,
+   "a_foreign_orgs": 0,
+   "b": "0 rows, 0 other-club",
+   "b_foreign": 0,
+   "b_foreign_orgs": 0
+  },
+  {
+   "table": "point_rules",
+   "anon": "HTTP 401",
+   "a": "8 rows, 8 other-club",
+   "a_foreign": 8,
+   "a_foreign_orgs": 1,
+   "b": "8 rows, 8 other-club",
+   "b_foreign": 8,
+   "b_foreign_orgs": 1
+  },
+  {
+   "table": "profiles",
+   "anon": "HTTP 401",
+   "a": "1 rows",
+   "a_foreign": null,
+   "a_foreign_orgs": null,
+   "b": "1 rows",
+   "b_foreign": null,
+   "b_foreign_orgs": null
+  },
+  {
+   "table": "quest_progress",
+   "anon": "HTTP 401",
+   "a": "0 rows, 0 other-club",
+   "a_foreign": 0,
+   "a_foreign_orgs": 0,
+   "b": "0 rows, 0 other-club",
+   "b_foreign": 0,
+   "b_foreign_orgs": 0
+  },
+  {
+   "table": "quest_steps",
+   "anon": "HTTP 401",
+   "a": "HTTP 403",
+   "b": "HTTP 403"
+  },
+  {
+   "table": "question_packs",
+   "anon": "HTTP 401",
+   "a": "13 rows, 13 other-club",
+   "a_foreign": 13,
+   "a_foreign_orgs": 1,
+   "b": "13 rows, 13 other-club",
+   "b_foreign": 13,
+   "b_foreign_orgs": 1
+  },
+  {
+   "table": "questions",
+   "anon": "HTTP 401",
+   "a": "581 rows, 581 other-club",
+   "a_foreign": 581,
+   "a_foreign_orgs": 1,
+   "b": "581 rows, 581 other-club",
+   "b_foreign": 581,
+   "b_foreign_orgs": 1
+  },
+  {
+   "table": "quests",
+   "anon": "HTTP 401",
+   "a": "15 rows, 15 other-club",
+   "a_foreign": 15,
+   "a_foreign_orgs": 1,
+   "b": "15 rows, 15 other-club",
+   "b_foreign": 15,
+   "b_foreign_orgs": 1
+  },
+  {
+   "table": "quiz_matches",
+   "anon": "HTTP 401",
+   "a": "0 rows, 0 other-club",
+   "a_foreign": 0,
+   "a_foreign_orgs": 0,
+   "b": "0 rows, 0 other-club",
+   "b_foreign": 0,
+   "b_foreign_orgs": 0
+  },
+  {
+   "table": "reading_plan_days",
+   "anon": "HTTP 401",
+   "a": "12 rows, 12 other-club",
+   "a_foreign": 12,
+   "a_foreign_orgs": 1,
+   "b": "12 rows, 12 other-club",
+   "b_foreign": 12,
+   "b_foreign_orgs": 1
+  },
+  {
+   "table": "reading_plans",
+   "anon": "HTTP 401",
+   "a": "2 rows, 2 other-club",
+   "a_foreign": 2,
+   "a_foreign_orgs": 1,
+   "b": "2 rows, 2 other-club",
+   "b_foreign": 2,
+   "b_foreign_orgs": 1
+  },
+  {
+   "table": "reading_progress",
+   "anon": "HTTP 401",
+   "a": "0 rows, 0 other-club",
+   "a_foreign": 0,
+   "a_foreign_orgs": 0,
+   "b": "0 rows, 0 other-club",
+   "b_foreign": 0,
+   "b_foreign_orgs": 0
+  },
+  {
+   "table": "registration_events",
+   "anon": "HTTP 401",
+   "a": "HTTP 403",
+   "b": "HTTP 403"
+  },
+  {
+   "table": "seasons",
+   "anon": "HTTP 401",
+   "a": "0 rows, 0 other-club",
+   "a_foreign": 0,
+   "a_foreign_orgs": 0,
+   "b": "0 rows, 0 other-club",
+   "b_foreign": 0,
+   "b_foreign_orgs": 0
+  },
+  {
+   "table": "submissions",
+   "anon": "HTTP 401",
+   "a": "0 rows, 0 other-club",
+   "a_foreign": 0,
+   "a_foreign_orgs": 0,
+   "b": "0 rows, 0 other-club",
+   "b_foreign": 0,
+   "b_foreign_orgs": 0
+  },
+  {
+   "table": "subscriptions",
+   "anon": "HTTP 401",
+   "a": "1 rows, 0 other-club",
+   "a_foreign": 0,
+   "a_foreign_orgs": 0,
+   "b": "1 rows, 0 other-club",
+   "b_foreign": 0,
+   "b_foreign_orgs": 0
+  },
+  {
+   "table": "teacher_requests",
+   "anon": "HTTP 401",
+   "a": "0 rows, 0 other-club",
+   "a_foreign": 0,
+   "a_foreign_orgs": 0,
+   "b": "0 rows, 0 other-club",
+   "b_foreign": 0,
+   "b_foreign_orgs": 0
+  },
+  {
+   "table": "team_invites",
+   "anon": "HTTP 401",
+   "a": "HTTP 403",
+   "b": "HTTP 403"
+  },
+  {
+   "table": "training_runs",
+   "anon": "HTTP 401",
+   "a": "0 rows, 0 other-club",
+   "a_foreign": 0,
+   "a_foreign_orgs": 0,
+   "b": "0 rows, 0 other-club",
+   "b_foreign": 0,
+   "b_foreign_orgs": 0
+  },
+  {
+   "table": "verse_recordings",
+   "anon": "HTTP 401",
+   "a": "0 rows, 0 other-club",
+   "a_foreign": 0,
+   "a_foreign_orgs": 0,
+   "b": "0 rows, 0 other-club",
+   "b_foreign": 0,
+   "b_foreign_orgs": 0
+  }
+ ]
+}

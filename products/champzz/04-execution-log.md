@@ -135,3 +135,62 @@ Approved by the product owner on 2026-12-03 ("all approved"), with cleanup after
 | Evidence | [evidence/2026-12-03-signup-burst-username-live.json](evidence/2026-12-03-signup-burst-username-live.json) |
 
 CHZ-SEC-003 is now confirmed on production.
+
+## Run 010: Tenant isolation and privilege escalation on production (R1, R2, R7)
+
+QA accounts created through the live sign-up and onboarding UI ([`automation/probes/qa-club-setup.cjs`](../../automation/probes/qa-club-setup.cjs)), 18:46 UTC:
+
+| Account | Role | Club | Purpose |
+|---|---|---|---|
+| `qa_iso_admin_a` | Org Admin | QA Isolation Club A (`qa-isolation-a`) | Attacker / own-club tests |
+| `qa_iso_admin_b` | Org Admin | QA Isolation Club B (`qa-isolation-b`) | Target club |
+
+Both clubs are new (Starter trial). The other 12 clubs on production are demo clubs with kids, classes, journals, concerns, messages and payments, so a leak would show up as rows from them.
+
+**Method.** The browser never talks to Supabase directly (no Supabase URL or key in the 611 KB of JavaScript on `/login`; all data goes through Next.js server code). Row-level security is the second line of defence, so it was tested directly: the project's publishable key (public by design) plus each QA admin's real access token, calling the Supabase REST API.
+
+### Reads: 68 tables × 3 callers (anonymous, admin A, admin B), 18:54 UTC
+
+Probe: [`automation/probes/tenant-isolation-reads.cjs`](../../automation/probes/tenant-isolation-reads.cjs). Evidence: [evidence/2026-12-03-tenant-isolation-reads-live.json](evidence/2026-12-03-tenant-isolation-reads-live.json).
+
+| Result | Detail |
+|---|---|
+| **Rows from another club visible: 0** | In all 68 tables, for both admins |
+| Anonymous | 401 on every table except `plans`, `plan_prices`, `plan_features`, `currency_settings` (public pricing data, expected) |
+| Shared library rows | `questions` 581, `quests` 15, `badges` 15, `arena_content` 26, `question_packs` 13, `point_rules` 8, `reading_plans` 2, `reading_plan_days` 12, `collectibles` 13, `levels` 5. Checked by read-only SQL: every one has `organization_id` NULL, i.e. the built-in library every club shares. Expected |
+| `organizations`, `profiles` | Each admin sees exactly 1 row: their own |
+
+### Writes: cross-club and anonymous, 18:56 UTC
+
+Probe: [`automation/probes/tenant-isolation-writes.cjs`](../../automation/probes/tenant-isolation-writes.cjs). Evidence: [evidence/2026-12-03-tenant-isolation-writes-live.json](evidence/2026-12-03-tenant-isolation-writes-live.json).
+
+| Attempt (as admin A, against club B) | Result |
+|---|---|
+| Insert a post into club B | 403 `42501` refused |
+| Insert a join code for club B | 403 refused |
+| Make itself Org Admin of club B (insert membership) | 403 refused |
+| Rename club B | 200, **0 rows changed** (RLS filters the target out) |
+| Change club B's branding (list it publicly) | 200, **0 rows changed** |
+| Delete club B's memberships | 403 refused |
+| Delete club B | 403 refused |
+| Same attempts as anonymous | 401 on all |
+
+Two cases in this first run used wrong column names (400 `PGRST204`) and are not counted; they were rerun correctly below.
+
+### Privilege escalation on billing fields, 18:58 UTC
+
+Probe: [`automation/probes/privilege-escalation.cjs`](../../automation/probes/privilege-escalation.cjs). Evidence: [evidence/2026-12-03-privilege-escalation-live.json](evidence/2026-12-03-privilege-escalation-live.json). Club A's values were recorded before the run (status `active`, trial period end 2026-12-17 18:46 UTC, 0 payments).
+
+| Attempt (as admin A) | Expected | Actual | Result |
+|---|---|---|---|
+| Extend own paid period to 2030 | Refused | 403 `permission denied for table subscriptions` | Pass |
+| Record a fake successful payment | Refused | 403 `permission denied for table payments` | Pass |
+| Mark own club as demo | Refused | 403 | Pass |
+| Set own club status | Refused | 403 | Pass |
+| Extend club B's period | Refused | 403 | Pass |
+| Anonymous extends club A's period | Refused | 401 | Pass |
+| Switch on Champ Buddy (`ai_enabled`) for own Starter club | Allowed (it is the admin's own setting) and Champ Buddy stays locked without the Pro plan | 200, 1 row. Code check: `grant update (ai_enabled)` is deliberate (migration `20261125000900_delight.sql:205`); `ai_status()` separately requires `org_has_feature(org, 'ai_companion')`, so Starter clubs stay locked | Pass (by design). Reverted to `false` at 18:59 UTC |
+
+**Conclusion:** on production, no data from another club is readable or writable through the API, and an Org Admin cannot change billing state. Billing is protected by table-level grants, not only RLS. Risks R1 and R7 (API level): no defects found.
+
+Not covered yet: Teacher and Parent roles (need invited accounts), kid tokens, storage buckets and the 82 RPC functions (next run).

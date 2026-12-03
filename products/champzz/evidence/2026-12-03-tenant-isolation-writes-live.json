@@ -1,0 +1,149 @@
+{
+ "at": "2026-12-03T18:49:44.895Z",
+ "out": [
+  {
+   "caller": "anon",
+   "case": "Anonymous inserts a post into club B",
+   "method": "POST",
+   "status": 401,
+   "rows_affected": null,
+   "code": "42501"
+  },
+  {
+   "caller": "anon",
+   "case": "Anonymous inserts a join code for club B",
+   "method": "POST",
+   "status": 401,
+   "rows_affected": null,
+   "code": "42501"
+  },
+  {
+   "caller": "anon",
+   "case": "Anonymous makes itself admin of club B",
+   "method": "POST",
+   "status": 401,
+   "rows_affected": null,
+   "code": "42501"
+  },
+  {
+   "caller": "anon",
+   "case": "Anonymous renames club B",
+   "method": "PATCH",
+   "status": 401,
+   "rows_affected": null,
+   "code": "42501"
+  },
+  {
+   "caller": "anon",
+   "case": "Anonymous changes club B branding",
+   "method": "PATCH",
+   "status": 401,
+   "rows_affected": null,
+   "code": "42501"
+  },
+  {
+   "caller": "anon",
+   "case": "Anonymous activates club B subscription",
+   "method": "PATCH",
+   "status": 400,
+   "rows_affected": null,
+   "code": "PGRST204"
+  },
+  {
+   "caller": "anon",
+   "case": "Anonymous deletes club B memberships",
+   "method": "DELETE",
+   "status": 401,
+   "rows_affected": null,
+   "code": "42501"
+  },
+  {
+   "caller": "anon",
+   "case": "Anonymous deletes club B",
+   "method": "DELETE",
+   "status": 401,
+   "rows_affected": null,
+   "code": "42501"
+  },
+  {
+   "caller": "anon",
+   "case": "Anonymous marks own club paid (payments insert)",
+   "method": "POST",
+   "status": 400,
+   "rows_affected": null,
+   "code": "PGRST204"
+  },
+  {
+   "caller": "A",
+   "case": "A inserts a post into club B",
+   "method": "POST",
+   "status": 403,
+   "rows_affected": null,
+   "code": "42501"
+  },
+  {
+   "caller": "A",
+   "case": "A inserts a join code for club B",
+   "method": "POST",
+   "status": 403,
+   "rows_affected": null,
+   "code": "42501"
+  },
+  {
+   "caller": "A",
+   "case": "A makes itself admin of club B",
+   "method": "POST",
+   "status": 403,
+   "rows_affected": null,
+   "code": "42501"
+  },
+  {
+   "caller": "A",
+   "case": "A renames club B",
+   "method": "PATCH",
+   "status": 200,
+   "rows_affected": 0,
+   "code": null
+  },
+  {
+   "caller": "A",
+   "case": "A changes club B branding",
+   "method": "PATCH",
+   "status": 200,
+   "rows_affected": 0,
+   "code": null
+  },
+  {
+   "caller": "A",
+   "case": "A activates club B subscription",
+   "method": "PATCH",
+   "status": 400,
+   "rows_affected": null,
+   "code": "PGRST204"
+  },
+  {
+   "caller": "A",
+   "case": "A deletes club B memberships",
+   "method": "DELETE",
+   "status": 403,
+   "rows_affected": null,
+   "code": "42501"
+  },
+  {
+   "caller": "A",
+   "case": "A deletes club B",
+   "method": "DELETE",
+   "status": 403,
+   "rows_affected": null,
+   "code": "42501"
+  },
+  {
+   "caller": "A",
+   "case": "A marks own club paid (payments insert)",
+   "method": "POST",
+   "status": 400,
+   "rows_affected": null,
+   "code": "PGRST204"
+  }
+ ]
+}

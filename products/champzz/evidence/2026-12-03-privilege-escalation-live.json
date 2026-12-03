@@ -1,0 +1,54 @@
+{
+ "at": "2026-12-03T18:50:19.247Z",
+ "out": [
+  {
+   "case": "A extends its own paid period to 2030",
+   "status": 403,
+   "rows_affected": null,
+   "code": "42501",
+   "message": "permission denied for table subscriptions"
+  },
+  {
+   "case": "A records a fake successful payment for its club",
+   "status": 403,
+   "rows_affected": null,
+   "code": "42501",
+   "message": "permission denied for table payments"
+  },
+  {
+   "case": "A switches on AI (Pro feature) for its club",
+   "status": 200,
+   "rows_affected": 1,
+   "code": null,
+   "message": null
+  },
+  {
+   "case": "A marks its club as demo",
+   "status": 403,
+   "rows_affected": null,
+   "code": "42501",
+   "message": "permission denied for table organizations"
+  },
+  {
+   "case": "A sets its own club status",
+   "status": 403,
+   "rows_affected": null,
+   "code": "42501",
+   "message": "permission denied for table organizations"
+  },
+  {
+   "case": "A extends club B's paid period",
+   "status": 403,
+   "rows_affected": null,
+   "code": "42501",
+   "message": "permission denied for table subscriptions"
+  },
+  {
+   "case": "Anonymous extends club A's paid period",
+   "status": 401,
+   "rows_affected": null,
+   "code": "42501",
+   "message": "permission denied for table subscriptions"
+  }
+ ]
+}
