@@ -1,0 +1,218 @@
+{
+ "base": "http://localhost:3000",
+ "attempts": 30,
+ "created": 30,
+ "seconds": 915,
+ "results": [
+  {
+   "i": 1,
+   "at": "2026-12-03T18:05:07.225Z",
+   "username": "qa_rl_1_eag1",
+   "landed": "/onboarding",
+   "message": ""
+  },
+  {
+   "i": 2,
+   "at": "2026-12-03T18:05:37.744Z",
+   "username": "qa_rl_2_zg6c",
+   "landed": "/onboarding",
+   "message": ""
+  },
+  {
+   "i": 3,
+   "at": "2026-12-03T18:06:08.314Z",
+   "username": "qa_rl_3_mfm7",
+   "landed": "/onboarding",
+   "message": ""
+  },
+  {
+   "i": 4,
+   "at": "2026-12-03T18:06:38.862Z",
+   "username": "qa_rl_4_eidj",
+   "landed": "/onboarding",
+   "message": ""
+  },
+  {
+   "i": 5,
+   "at": "2026-12-03T18:07:09.339Z",
+   "username": "qa_rl_5_tbmr",
+   "landed": "/onboarding",
+   "message": ""
+  },
+  {
+   "i": 6,
+   "at": "2026-12-03T18:07:39.773Z",
+   "username": "qa_rl_6_p350",
+   "landed": "/onboarding",
+   "message": ""
+  },
+  {
+   "i": 7,
+   "at": "2026-12-03T18:08:10.301Z",
+   "username": "qa_rl_7_41sq",
+   "landed": "/onboarding",
+   "message": ""
+  },
+  {
+   "i": 8,
+   "at": "2026-12-03T18:08:40.806Z",
+   "username": "qa_rl_8_uuiu",
+   "landed": "/onboarding",
+   "message": ""
+  },
+  {
+   "i": 9,
+   "at": "2026-12-03T18:09:11.341Z",
+   "username": "qa_rl_9_mpjm",
+   "landed": "/onboarding",
+   "message": ""
+  },
+  {
+   "i": 10,
+   "at": "2026-12-03T18:09:41.864Z",
+   "username": "qa_rl_10_dfm3",
+   "landed": "/onboarding",
+   "message": ""
+  },
+  {
+   "i": 11,
+   "at": "2026-12-03T18:10:12.370Z",
+   "username": "qa_rl_11_sa04",
+   "landed": "/onboarding",
+   "message": ""
+  },
+  {
+   "i": 12,
+   "at": "2026-12-03T18:10:42.803Z",
+   "username": "qa_rl_12_bz7v",
+   "landed": "/onboarding",
+   "message": ""
+  },
+  {
+   "i": 13,
+   "at": "2026-12-03T18:11:13.269Z",
+   "username": "qa_rl_13_isqv",
+   "landed": "/onboarding",
+   "message": ""
+  },
+  {
+   "i": 14,
+   "at": "2026-12-03T18:11:43.734Z",
+   "username": "qa_rl_14_g2sf",
+   "landed": "/onboarding",
+   "message": ""
+  },
+  {
+   "i": 15,
+   "at": "2026-12-03T18:12:14.211Z",
+   "username": "qa_rl_15_r6af",
+   "landed": "/onboarding",
+   "message": ""
+  },
+  {
+   "i": 16,
+   "at": "2026-12-03T18:12:44.710Z",
+   "username": "qa_rl_16_cpwa",
+   "landed": "/onboarding",
+   "message": ""
+  },
+  {
+   "i": 17,
+   "at": "2026-12-03T18:13:15.165Z",
+   "username": "qa_rl_17_w543",
+   "landed": "/onboarding",
+   "message": ""
+  },
+  {
+   "i": 18,
+   "at": "2026-12-03T18:13:45.693Z",
+   "username": "qa_rl_18_ouwc",
+   "landed": "/onboarding",
+   "message": ""
+  },
+  {
+   "i": 19,
+   "at": "2026-12-03T18:14:16.219Z",
+   "username": "qa_rl_19_drzv",
+   "landed": "/onboarding",
+   "message": ""
+  },
+  {
+   "i": 20,
+   "at": "2026-12-03T18:14:46.692Z",
+   "username": "qa_rl_20_mikg",
+   "landed": "/onboarding",
+   "message": ""
+  },
+  {
+   "i": 21,
+   "at": "2026-12-03T18:15:17.153Z",
+   "username": "qa_rl_21_157y",
+   "landed": "/onboarding",
+   "message": ""
+  },
+  {
+   "i": 22,
+   "at": "2026-12-03T18:15:47.593Z",
+   "username": "qa_rl_22_25d2",
+   "landed": "/onboarding",
+   "message": ""
+  },
+  {
+   "i": 23,
+   "at": "2026-12-03T18:16:18.095Z",
+   "username": "qa_rl_23_s7w4",
+   "landed": "/onboarding",
+   "message": ""
+  },
+  {
+   "i": 24,
+   "at": "2026-12-03T18:16:48.559Z",
+   "username": "qa_rl_24_8fn3",
+   "landed": "/onboarding",
+   "message": ""
+  },
+  {
+   "i": 25,
+   "at": "2026-12-03T18:17:19.034Z",
+   "username": "qa_rl_25_45qq",
+   "landed": "/onboarding",
+   "message": ""
+  },
+  {
+   "i": 26,
+   "at": "2026-12-03T18:17:49.497Z",
+   "username": "qa_rl_26_ca9x",
+   "landed": "/onboarding",
+   "message": ""
+  },
+  {
+   "i": 27,
+   "at": "2026-12-03T18:18:19.998Z",
+   "username": "qa_rl_27_wkoq",
+   "landed": "/onboarding",
+   "message": ""
+  },
+  {
+   "i": 28,
+   "at": "2026-12-03T18:18:50.509Z",
+   "username": "qa_rl_28_ytyj",
+   "landed": "/onboarding",
+   "message": ""
+  },
+  {
+   "i": 29,
+   "at": "2026-12-03T18:19:20.992Z",
+   "username": "qa_rl_29_isxk",
+   "landed": "/onboarding",
+   "message": ""
+  },
+  {
+   "i": 30,
+   "at": "2026-12-03T18:19:51.477Z",
+   "username": "qa_rl_30_ahrk",
+   "landed": "/onboarding",
+   "message": ""
+  }
+ ]
+}

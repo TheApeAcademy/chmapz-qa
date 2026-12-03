@@ -105,3 +105,17 @@ Target https://champzz.vercel.app. Every request is listed; nothing else was sen
 | 17:56:17 | Sign-up with a new address (control) | Sign-up with `qa.champzz.enum.check@example.com` | Confirmation message | "We could not create your account. Please try again." Auth log: `400 email_address_invalid` (Supabase rejects example.com) | Not a valid control; see OBS-003 |
 
 Evidence: [evidence/2026-12-03-security-headers-live.txt](evidence/2026-12-03-security-headers-live.txt), [evidence/2026-12-03-live-negative-checks.txt](evidence/2026-12-03-live-negative-checks.txt), [evidence/2026-12-03-live-signup-existing-email.png](evidence/2026-12-03-live-signup-existing-email.png), [evidence/2026-12-03-live-signup-example-domain.png](evidence/2026-12-03-live-signup-example-domain.png). Supabase auth log for 17:56:15 records `user_repeated_signup` for the existing account; no account was created by either attempt (checked by read-only SQL).
+
+## Run 008: Sign-up throttling (local staging)
+
+Probe: [`automation/probes/signup-burst.cjs`](../../automation/probes/signup-burst.cjs). Each sign-up is a fresh browser context filling the real `/signup` form against the local production build.
+
+| Time (UTC) | Check | Result |
+|---|---|---|
+| 18:04–18:19 | 30 username sign-ups, one after another | 30 of 30 accounts created, all landed on `/onboarding` |
+| 18:30–18:35 | 40 username sign-ups, 4 at a time | 40 of 40 created in 311 s; all 40 fall inside one 5-minute window; no refusal or warning |
+| 18:36 | Control: 8 email sign-ups, 4 at a time | 8 of 8 created. The local stack does not apply Supabase's production auth limits, so this run cannot show what production does |
+
+Conclusion: Champzz has **no application-level sign-up throttle** (confirmed). Whether production's Supabase limits stop the username path is not yet tested: the code calls `auth.admin.createUser` with the service key, an admin endpoint that the per-IP sign-up limit does not cover, and the server action runs from Vercel's IPs, not the visitor's. A live burst is a load test under the rules of engagement and needs owner approval first.
+
+Evidence: [username burst](evidence/2026-12-03-signup-burst-username-local.json), [email control](evidence/2026-12-03-signup-burst-email-local.json), [sequential run](evidence/2026-12-03-signup-sequential-local.json).

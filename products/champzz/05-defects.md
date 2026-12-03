@@ -57,6 +57,7 @@ TD-003 and TD-007 are Medium: while they fail, a real regression in "pending clu
 |---|---|---|---|---|
 | CHZ-SEC-001 | Sign-up reveals whether an email address is registered | Medium | P2 | Open |
 | CHZ-SEC-002 | No Content-Security-Policy header on any page | Medium | P2 | Open |
+| CHZ-SEC-003 | No throttle on sign-up; username sign-up bypasses Supabase's own limits | Medium | P2 | Open (local confirmed, live pending approval) |
 
 ### CHZ-SEC-001: Sign-up reveals whether an email address is registered
 
@@ -78,3 +79,14 @@ TD-003 and TD-007 are Medium: while they fail, a real regression in "pending clu
 - **Impact:** Champzz shows text written by users (posts, journals, messages, concern notes). If an XSS bug ever slips in, there is no second line of defence.
 - **Suggested fix:** Add a CSP in `next.config.ts` headers (start with `Content-Security-Policy-Report-Only`, using nonces for Next.js scripts), then enforce.
 - **Evidence:** [headers](evidence/2026-12-03-security-headers-live.txt).
+
+### CHZ-SEC-003: No throttle on sign-up; the username path bypasses Supabase's limits
+
+- **Environment:** local staging, production build, 2026-12-03 18:30 UTC (Run 008)
+- **Steps:** Submit the `/signup` form 40 times with new usernames and no email, 4 at a time.
+- **Expected:** After a small number of sign-ups from one client in a short window, further attempts are refused or challenged (OWASP ASVS 4.0.3 V2.2.1, anti-automation; OWASP API4).
+- **Actual:** 40 of 40 accounts created in 311 s, all inside one 5-minute window, no refusal.
+- **Root cause:** `src/features/auth/server/actions.ts` creates username accounts with `supabaseAdmin().auth.admin.createUser(...)`. That is an admin call made with the service key, so Supabase's per-IP sign-up limit does not apply, and the app adds no limit of its own (the kid PIN path has one, `rate_limited` in the foundation migration; adult sign-up does not).
+- **Impact:** Scripted creation of unlimited accounts and clubs: database growth, fake clubs listed on `/clubs`, and abuse of the 14-day trial.
+- **Suggested fix:** Reuse the database throttle pattern from the kid PIN check (per IP and per time window) before `createUser`; add a bot challenge (for example Cloudflare Turnstile) to sign-up.
+- **Evidence:** [username burst](evidence/2026-12-03-signup-burst-username-local.json).
