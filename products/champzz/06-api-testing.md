@@ -27,6 +27,8 @@ Tool: Node 22 `fetch` scripts in [`automation/probes/`](../../automation/probes/
 | `tenant-isolation-writes.cjs` | 18 | Cross-club insert, update, delete refused | All refused (401/403 or 0 rows) | 010 |
 | `privilege-escalation.cjs` | 7 | Billing state cannot be changed by an Org Admin | 6 refused, 1 allowed by design (`ai_enabled`) | 010 |
 | `rpc-cross-club.cjs` | 27 | Security-definer functions check the caller's club | 26 `not_allowed`, 1 information leak (CHZ-SEC-004), 0 changes | 011 |
+| `tenant-isolation-reads-kid-parent.cjs` | 136 (68 tables × 2 callers) | Parent and Kid see only their own child; no other club | 0 cross-club rows | 013 |
+| `kid-self-reward.cjs` + rerun | 27 | Kid and Parent cannot award unearned rewards | All refused; Arena score clamped | 013 |
 
 ### Status codes observed and what they mean
 
@@ -52,5 +54,4 @@ A 200 is therefore not a failure by itself: the probes count returned rows and c
 | Item | Reason |
 |---|---|
 | Storage bucket access by URL (`kid-uploads`, `club-media`, `verse-recordings`) | No objects on production; run on staging |
-| Kid and Parent tokens against the API | Need a kid registered through a join code on production |
 | Postman collection for Champzz | The probes cover the same requests with stronger assertions (row counts, checksums); Postman/Newman is used for DOBERMAN and Restful-Booker (`automation/postman/`) |

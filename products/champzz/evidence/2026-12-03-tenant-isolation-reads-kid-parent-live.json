@@ -1,0 +1,459 @@
+{
+ "at": "2026-12-03T22:16:21.405Z",
+ "rows": [
+  {
+   "table": "activity_days",
+   "parent": 1,
+   "parent_foreign": 0,
+   "kid": 1,
+   "kid_foreign": 0
+  },
+  {
+   "table": "ai_consents",
+   "parent": 0,
+   "parent_foreign": 0,
+   "kid": 0,
+   "kid_foreign": 0
+  },
+  {
+   "table": "ai_messages",
+   "parent": 0,
+   "parent_foreign": 0,
+   "kid": 0,
+   "kid_foreign": 0
+  },
+  {
+   "table": "arena_content",
+   "parent": 26,
+   "parent_foreign": 0,
+   "kid": 26,
+   "kid_foreign": 0
+  },
+  {
+   "table": "arena_plays",
+   "parent": 0,
+   "parent_foreign": 0,
+   "kid": 0,
+   "kid_foreign": 0
+  },
+  {
+   "table": "assignments",
+   "parent": 0,
+   "parent_foreign": 0,
+   "kid": 0,
+   "kid_foreign": 0
+  },
+  {
+   "table": "attendance",
+   "parent": "HTTP 403",
+   "kid": "HTTP 403"
+  },
+  {
+   "table": "audit_log",
+   "parent": 0,
+   "parent_foreign": 0,
+   "kid": 0,
+   "kid_foreign": 0
+  },
+  {
+   "table": "badges",
+   "parent": 15,
+   "parent_foreign": 0,
+   "kid": 15,
+   "kid_foreign": 0
+  },
+  {
+   "table": "billing_events",
+   "parent": 0,
+   "parent_foreign": null,
+   "kid": 0,
+   "kid_foreign": null
+  },
+  {
+   "table": "certificates",
+   "parent": 0,
+   "parent_foreign": 0,
+   "kid": 0,
+   "kid_foreign": 0
+  },
+  {
+   "table": "checkout_sessions",
+   "parent": 0,
+   "parent_foreign": 0,
+   "kid": 0,
+   "kid_foreign": 0
+  },
+  {
+   "table": "class_teachers",
+   "parent": 0,
+   "parent_foreign": 0,
+   "kid": 0,
+   "kid_foreign": 0
+  },
+  {
+   "table": "classes",
+   "parent": 0,
+   "parent_foreign": 0,
+   "kid": 0,
+   "kid_foreign": 0
+  },
+  {
+   "table": "club_follows",
+   "parent": 0,
+   "parent_foreign": 0,
+   "kid": 0,
+   "kid_foreign": 0
+  },
+  {
+   "table": "club_posts",
+   "parent": 0,
+   "parent_foreign": 0,
+   "kid": 0,
+   "kid_foreign": 0
+  },
+  {
+   "table": "collectibles",
+   "parent": 13,
+   "parent_foreign": null,
+   "kid": 13,
+   "kid_foreign": null
+  },
+  {
+   "table": "concern_access_log",
+   "parent": "HTTP 403",
+   "kid": "HTTP 403"
+  },
+  {
+   "table": "concern_notes",
+   "parent": "HTTP 403",
+   "kid": "HTTP 403"
+  },
+  {
+   "table": "concern_replies",
+   "parent": "HTTP 403",
+   "kid": "HTTP 403"
+  },
+  {
+   "table": "concerns",
+   "parent": "HTTP 403",
+   "kid": "HTTP 403"
+  },
+  {
+   "table": "consents",
+   "parent": 1,
+   "parent_foreign": 0,
+   "kid": 0,
+   "kid_foreign": 0
+  },
+  {
+   "table": "currency_settings",
+   "parent": 5,
+   "parent_foreign": null,
+   "kid": 5,
+   "kid_foreign": null
+  },
+  {
+   "table": "events",
+   "parent": 0,
+   "parent_foreign": 0,
+   "kid": 0,
+   "kid_foreign": 0
+  },
+  {
+   "table": "guardians",
+   "parent": 1,
+   "parent_foreign": 0,
+   "kid": 0,
+   "kid_foreign": 0
+  },
+  {
+   "table": "join_codes",
+   "parent": 0,
+   "parent_foreign": 0,
+   "kid": 0,
+   "kid_foreign": 0
+  },
+  {
+   "table": "journal_entries",
+   "parent": 0,
+   "parent_foreign": 0,
+   "kid": 0,
+   "kid_foreign": 0
+  },
+  {
+   "table": "kid_approvals",
+   "parent": "HTTP 403",
+   "kid": "HTTP 403"
+  },
+  {
+   "table": "kid_badges",
+   "parent": 2,
+   "parent_foreign": 0,
+   "kid": 2,
+   "kid_foreign": 0
+  },
+  {
+   "table": "kid_collectibles",
+   "parent": 1,
+   "parent_foreign": 0,
+   "kid": 1,
+   "kid_foreign": 0
+  },
+  {
+   "table": "kid_credentials",
+   "parent": "HTTP 403",
+   "kid": "HTTP 403"
+  },
+  {
+   "table": "kid_login_attempts",
+   "parent": "HTTP 403",
+   "kid": "HTTP 403"
+  },
+  {
+   "table": "kid_stats",
+   "parent": 1,
+   "parent_foreign": 0,
+   "kid": 1,
+   "kid_foreign": 0
+  },
+  {
+   "table": "kid_uploads",
+   "parent": 0,
+   "parent_foreign": 0,
+   "kid": 0,
+   "kid_foreign": 0
+  },
+  {
+   "table": "kids",
+   "parent": 1,
+   "parent_foreign": 0,
+   "kid": 1,
+   "kid_foreign": 0
+  },
+  {
+   "table": "lessons",
+   "parent": 0,
+   "parent_foreign": 0,
+   "kid": 0,
+   "kid_foreign": 0
+  },
+  {
+   "table": "levels",
+   "parent": 5,
+   "parent_foreign": null,
+   "kid": 5,
+   "kid_foreign": null
+  },
+  {
+   "table": "media_items",
+   "parent": 0,
+   "parent_foreign": 0,
+   "kid": 0,
+   "kid_foreign": 0
+  },
+  {
+   "table": "memberships",
+   "parent": 1,
+   "parent_foreign": 0,
+   "kid": 0,
+   "kid_foreign": 0
+  },
+  {
+   "table": "messages",
+   "parent": 0,
+   "parent_foreign": 0,
+   "kid": 0,
+   "kid_foreign": 0
+  },
+  {
+   "table": "notifications",
+   "parent": 0,
+   "parent_foreign": 0,
+   "kid": 0,
+   "kid_foreign": 0
+  },
+  {
+   "table": "org_branding",
+   "parent": 1,
+   "parent_foreign": 0,
+   "kid": 1,
+   "kid_foreign": 0
+  },
+  {
+   "table": "organizations",
+   "parent": 1,
+   "parent_foreign": null,
+   "kid": 1,
+   "kid_foreign": null
+  },
+  {
+   "table": "payments",
+   "parent": 0,
+   "parent_foreign": 0,
+   "kid": 0,
+   "kid_foreign": 0
+  },
+  {
+   "table": "plan_features",
+   "parent": 4,
+   "parent_foreign": null,
+   "kid": 4,
+   "kid_foreign": null
+  },
+  {
+   "table": "plan_prices",
+   "parent": 3,
+   "parent_foreign": null,
+   "kid": 3,
+   "kid_foreign": null
+  },
+  {
+   "table": "plans",
+   "parent": 4,
+   "parent_foreign": null,
+   "kid": 4,
+   "kid_foreign": null
+  },
+  {
+   "table": "platform_admins",
+   "parent": 0,
+   "parent_foreign": null,
+   "kid": 0,
+   "kid_foreign": null
+  },
+  {
+   "table": "point_events",
+   "parent": 1,
+   "parent_foreign": 0,
+   "kid": 1,
+   "kid_foreign": 0
+  },
+  {
+   "table": "point_rules",
+   "parent": 8,
+   "parent_foreign": 0,
+   "kid": 8,
+   "kid_foreign": 0
+  },
+  {
+   "table": "profiles",
+   "parent": 1,
+   "parent_foreign": null,
+   "kid": 1,
+   "kid_foreign": null
+  },
+  {
+   "table": "quest_progress",
+   "parent": 0,
+   "parent_foreign": 0,
+   "kid": 0,
+   "kid_foreign": 0
+  },
+  {
+   "table": "quest_steps",
+   "parent": "HTTP 403",
+   "kid": "HTTP 403"
+  },
+  {
+   "table": "question_packs",
+   "parent": 13,
+   "parent_foreign": 0,
+   "kid": 13,
+   "kid_foreign": 0
+  },
+  {
+   "table": "questions",
+   "parent": 0,
+   "parent_foreign": 0,
+   "kid": 0,
+   "kid_foreign": 0
+  },
+  {
+   "table": "quests",
+   "parent": 2,
+   "parent_foreign": 0,
+   "kid": 15,
+   "kid_foreign": 0
+  },
+  {
+   "table": "quiz_matches",
+   "parent": 0,
+   "parent_foreign": 0,
+   "kid": 0,
+   "kid_foreign": 0
+  },
+  {
+   "table": "reading_plan_days",
+   "parent": 0,
+   "parent_foreign": 0,
+   "kid": 12,
+   "kid_foreign": 0
+  },
+  {
+   "table": "reading_plans",
+   "parent": 0,
+   "parent_foreign": 0,
+   "kid": 2,
+   "kid_foreign": 0
+  },
+  {
+   "table": "reading_progress",
+   "parent": 0,
+   "parent_foreign": 0,
+   "kid": 0,
+   "kid_foreign": 0
+  },
+  {
+   "table": "registration_events",
+   "parent": "HTTP 403",
+   "kid": "HTTP 403"
+  },
+  {
+   "table": "seasons",
+   "parent": 0,
+   "parent_foreign": 0,
+   "kid": 0,
+   "kid_foreign": 0
+  },
+  {
+   "table": "submissions",
+   "parent": 0,
+   "parent_foreign": 0,
+   "kid": 0,
+   "kid_foreign": 0
+  },
+  {
+   "table": "subscriptions",
+   "parent": 0,
+   "parent_foreign": 0,
+   "kid": 0,
+   "kid_foreign": 0
+  },
+  {
+   "table": "teacher_requests",
+   "parent": 0,
+   "parent_foreign": 0,
+   "kid": 0,
+   "kid_foreign": 0
+  },
+  {
+   "table": "team_invites",
+   "parent": "HTTP 403",
+   "kid": "HTTP 403"
+  },
+  {
+   "table": "training_runs",
+   "parent": 0,
+   "parent_foreign": 0,
+   "kid": 0,
+   "kid_foreign": 0
+  },
+  {
+   "table": "verse_recordings",
+   "parent": 0,
+   "parent_foreign": 0,
+   "kid": 0,
+   "kid_foreign": 0
+  }
+ ]
+}

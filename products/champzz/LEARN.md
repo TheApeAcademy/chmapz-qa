@@ -65,7 +65,6 @@ In three layers:
 
 ### 10. "If you had another week on this product, what would you do?"
 
-1. Register a QA kid and parent on production and run the API probes with their tokens. Today only adults' tokens were used there.
-2. Test storage bucket access by direct URL on staging, since production has no uploads yet.
-3. Get the CI pipeline running on GitHub, so both suites and the ZAP baseline run on every push. 21 stale tests is exactly what happens without that.
-4. Turn the probes into a Playwright API project, so they run in the same report as everything else.
+1. Test storage bucket access by direct URL on staging, since production has no uploads yet.
+2. Get the CI pipeline running on GitHub, so both suites and the ZAP baseline run on every push. 21 stale tests is exactly what happens without that.
+3. Turn the probes into a Playwright API project, so they run in the same report as everything else.

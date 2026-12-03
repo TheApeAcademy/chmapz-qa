@@ -1,0 +1,181 @@
+{
+ "at": "2026-12-03T22:16:49.160Z",
+ "out": [
+  {
+   "caller": "kid",
+   "attempt": "set own points and stars directly",
+   "status": 403,
+   "rows": null,
+   "error": "permission denied for table kid_stats",
+   "body": null
+  },
+  {
+   "caller": "kid",
+   "attempt": "insert a points event",
+   "status": 400,
+   "rows": null,
+   "error": "Could not find the 'reason' column of 'point_events' in the schema cac",
+   "body": null
+  },
+  {
+   "caller": "kid",
+   "attempt": "insert a badge",
+   "status": 403,
+   "rows": null,
+   "error": "permission denied for table kid_badges",
+   "body": null
+  },
+  {
+   "caller": "kid",
+   "attempt": "insert a certificate",
+   "status": 403,
+   "rows": null,
+   "error": "permission denied for table certificates",
+   "body": null
+  },
+  {
+   "caller": "kid",
+   "attempt": "confirm itself (skip teacher check)",
+   "status": 403,
+   "rows": null,
+   "error": "permission denied for table kids",
+   "body": null
+  },
+  {
+   "caller": "kid",
+   "attempt": "give itself a star (staff function)",
+   "status": 400,
+   "rows": null,
+   "error": "not_allowed",
+   "body": null
+  },
+  {
+   "caller": "kid",
+   "attempt": "issue itself a certificate",
+   "status": 400,
+   "rows": null,
+   "error": "not_allowed",
+   "body": null
+  },
+  {
+   "caller": "kid",
+   "attempt": "award itself a collectible",
+   "status": 400,
+   "rows": null,
+   "error": "not_allowed",
+   "body": null
+  },
+  {
+   "caller": "kid",
+   "attempt": "check itself in",
+   "status": 400,
+   "rows": null,
+   "error": "not_allowed",
+   "body": null
+  },
+  {
+   "caller": "kid",
+   "attempt": "confirm itself",
+   "status": 400,
+   "rows": null,
+   "error": "not_allowed",
+   "body": null
+  },
+  {
+   "caller": "kid",
+   "attempt": "claim a huge Arena score",
+   "status": 400,
+   "rows": null,
+   "error": "bad_game",
+   "body": null
+  },
+  {
+   "caller": "parent",
+   "attempt": "set own points and stars directly",
+   "status": 403,
+   "rows": null,
+   "error": "permission denied for table kid_stats",
+   "body": null
+  },
+  {
+   "caller": "parent",
+   "attempt": "insert a points event",
+   "status": 400,
+   "rows": null,
+   "error": "Could not find the 'reason' column of 'point_events' in the schema cac",
+   "body": null
+  },
+  {
+   "caller": "parent",
+   "attempt": "insert a badge",
+   "status": 403,
+   "rows": null,
+   "error": "permission denied for table kid_badges",
+   "body": null
+  },
+  {
+   "caller": "parent",
+   "attempt": "insert a certificate",
+   "status": 403,
+   "rows": null,
+   "error": "permission denied for table certificates",
+   "body": null
+  },
+  {
+   "caller": "parent",
+   "attempt": "confirm itself (skip teacher check)",
+   "status": 403,
+   "rows": null,
+   "error": "permission denied for table kids",
+   "body": null
+  },
+  {
+   "caller": "parent",
+   "attempt": "give itself a star (staff function)",
+   "status": 400,
+   "rows": null,
+   "error": "not_allowed",
+   "body": null
+  },
+  {
+   "caller": "parent",
+   "attempt": "issue itself a certificate",
+   "status": 400,
+   "rows": null,
+   "error": "not_allowed",
+   "body": null
+  },
+  {
+   "caller": "parent",
+   "attempt": "award itself a collectible",
+   "status": 400,
+   "rows": null,
+   "error": "not_allowed",
+   "body": null
+  },
+  {
+   "caller": "parent",
+   "attempt": "check itself in",
+   "status": 400,
+   "rows": null,
+   "error": "not_allowed",
+   "body": null
+  },
+  {
+   "caller": "parent",
+   "attempt": "confirm itself",
+   "status": 400,
+   "rows": null,
+   "error": "not_allowed",
+   "body": null
+  },
+  {
+   "caller": "parent",
+   "attempt": "claim a huge Arena score",
+   "status": 400,
+   "rows": null,
+   "error": "not_allowed",
+   "body": null
+  }
+ ]
+}

@@ -9,7 +9,7 @@ Date: 2026-12-03. Target: https://champzz.vercel.app and its Supabase project, w
 | Critical / High findings | **0** |
 | Medium | 3 (CHZ-SEC-001, 002, 003) |
 | Low | 1 (CHZ-SEC-004) |
-| Controls checked | 30 (section 3): 27 working, 3 failing (the Medium findings) |
+| Controls checked | 32 (section 3): 29 working, 3 failing (the Medium findings) |
 
 The core risk, one club seeing another club's children, was tested at all three enforcement layers on production and **no leak was found**. The open findings are about account enumeration, missing browser hardening and abuse of sign-up.
 
@@ -38,6 +38,8 @@ Full write-ups with steps, root cause and evidence: [`05-defects.md`](05-defects
 | Exports for Org Admin only | Run 012 | Pass |
 | Invite links single-use | Run 012 | Pass |
 | Kids cannot open staff pages; parents see only their children | E2E, Run 006 | Pass |
+| Parent and Kid tokens: 0 cross-club rows in 68 tables; quiz answers and PIN data hidden | Run 013 | Pass |
+| Kid and Parent cannot award themselves stars, points, badges, certificates, check-ins or confirmation; Arena score clamped | Run 013 | Pass |
 
 ### Authentication and session (API2)
 
@@ -86,7 +88,6 @@ Full write-ups with steps, root cause and evidence: [`05-defects.md`](05-defects
 | Item | Reason | Plan |
 |---|---|---|
 | Storage buckets by direct URL | No objects on production | Staging test with uploads |
-| Kid and Parent tokens against the database API | Needs a registered kid on production | Register a QA kid in QA club A |
 | ZAP baseline scan | CI workflow being added (`.github/workflows/`); not run yet | First CI run |
 | Dependency audit of the CHAMPZZ repo | `npm audit` in CI | First CI run |
 

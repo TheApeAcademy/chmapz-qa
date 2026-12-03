@@ -44,6 +44,8 @@ Result values: **Pass**, **Fail** (a defect ID is linked), **Not run** (with the
 | CHZ-TC-028 | Parents see only their own children; other parents are shut out | P1 | E2E | `08-parents.spec.ts` | Pass, Run 006 |
 | CHZ-TC-029 | Only a Super Admin can open the console | P1 | E2E | `01-org-lifecycle.spec.ts` | Pass, Run 006 |
 | CHZ-TC-030 | RLS policies and grants, table by table | P1 | pgTAP | `supabase/tests/` | Pass (1,142 of 1,142), Run 003 |
+| CHZ-TC-031 | Parent and Kid tokens read no other club's rows (68 tables); quiz answers and PIN data hidden from both | P1 | Probe | `tenant-isolation-reads-kid-parent.cjs`, production | Pass (0 cross-club rows), Run 013 |
+| CHZ-TC-032 | Kid and Parent cannot award stars, points, badges, certificates or check-ins, nor confirm the kid | P1 | Probe | `kid-self-reward.cjs`, `kid-self-reward-rerun.cjs` | Pass (all refused; Arena score clamped, points once a day), Run 013 |
 
 ## 3. Team and registration (R1, R2)
 
@@ -128,13 +130,13 @@ Result values: **Pass**, **Fail** (a defect ID is linked), **Not run** (with the
 | Area | Cases | Pass | Fail | Not run |
 |---|---|---|---|---|
 | Authentication and accounts | 11 | 8 | 2 | 0 (1 observation) |
-| Tenant isolation and roles | 11 | 11 | 0 | 0 |
+| Tenant isolation and roles | 13 | 13 | 0 | 0 |
 | Team and registration | 7 | 7 | 0 | 0 |
 | Child safety | 11 | 10 | 0 | 1 |
 | Payments and billing | 8 | 8 | 0 | 0 |
 | Kids' experience and class life | 12 | 12 | 0 | 0 |
 | Staff tools | 4 | 4 | 0 | 0 |
 | Public site and non-functional | 6 | 3 | 1 | 2 (pending Lighthouse, axe and k6 runs, file 08) |
-| **Total** | **70** | **63** | **3** | **3** (plus 1 observation) |
+| **Total** | **72** | **65** | **3** | **3** (plus 1 observation) |
 
 CHZ-TC-024 is counted as Pass because no cross-club data was read or changed; the Low finding it raised (CHZ-SEC-004) is tracked in `05-defects.md`.

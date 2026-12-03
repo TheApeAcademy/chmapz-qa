@@ -1,0 +1,35 @@
+{
+ "at": "2026-12-03T22:17:11.106Z",
+ "out": [
+  {
+   "caller": "kid",
+   "attempt": "insert a 5000-point event",
+   "status": 403,
+   "body": "{\"code\":\"42501\",\"details\":null,\"hint\":\"Grant the required privileges to the current role with: GRANT INSERT ON public.po"
+  },
+  {
+   "caller": "parent",
+   "attempt": "insert a 5000-point event",
+   "status": 403,
+   "body": "{\"code\":\"42501\",\"details\":null,\"hint\":\"Grant the required privileges to the current role with: GRANT INSERT ON public.po"
+  },
+  {
+   "caller": "kid",
+   "attempt": "finish scramble with score 1,000,000 (1st)",
+   "status": 200,
+   "body": "5"
+  },
+  {
+   "caller": "kid",
+   "attempt": "finish scramble with score 1,000,000 (2nd, same day)",
+   "status": 200,
+   "body": "0"
+  },
+  {
+   "caller": "kid",
+   "attempt": "finish scramble with score -50",
+   "status": 200,
+   "body": "0"
+  }
+ ]
+}

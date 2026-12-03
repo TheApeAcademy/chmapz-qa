@@ -236,3 +236,39 @@ Related checks in the same run:
 | `/o/<club>/billing/return` has no sign-in check | By design: the query string is never trusted; `settleTransaction` re-verifies the transaction with Flutterwave and checks the amount against the stored checkout, same as the webhook (Run 007 showed forged webhooks are refused) |
 
 Not covered yet: Parent and Kid roles on production (need a kid registered through the join code; covered locally by e2e `08-parents.spec.ts` and `04-isolation.spec.ts`, Run 006).
+
+## Run 013: Parent and Kid tokens on production
+
+Setup (22:47 UTC, [`automation/probes/qa-kid-parent-setup.cjs`](../../automation/probes/qa-kid-parent-setup.cjs)): a new adult `qa_iso_parent_a` signed up, opened QA club A's Clubhouse (`/c/qa-isolation-a`), entered the club's join code and added a child "Qakid Q." with a 4-picture PIN. The product gave the kid the username `shining-star-44`. The kid then signed in at `/k/qa-isolation-a` with username + pictures and landed on `/k/qa-isolation-a/home`. Session tokens for both were taken from their own sign-in cookies (kids have no password; their only way in is the picture PIN check). Screenshot: [evidence/2026-12-03-qa-kid-registered.png](evidence/2026-12-03-qa-kid-registered.png).
+
+### Reads: 68 tables as Parent and as Kid
+
+Probe: [`tenant-isolation-reads-kid-parent.cjs`](../../automation/probes/tenant-isolation-reads-kid-parent.cjs). Evidence: [evidence/2026-12-03-tenant-isolation-reads-kid-parent-live.json](evidence/2026-12-03-tenant-isolation-reads-kid-parent-live.json).
+
+| Result | Detail |
+|---|---|
+| **Rows from another club: 0** for both | Production has 12 demo clubs with kids, so a leak would show |
+| `kids` | Parent 1, Kid 1: only their own child / themselves |
+| `questions` | Parent 0, Kid 0 (admins see 581): quiz answers are not exposed to kids or parents |
+| `kid_credentials` | Parent 0, Kid 0: PIN data never readable |
+| `guardians`, `consents`, `memberships` | Parent 1 each (their own link to the child); Kid 0 |
+| Shared library (`badges`, `arena_content`, `levels`, …) | Same counts as for admins, all `organization_id` NULL |
+
+### Writes: can a kid or parent award unearned rewards?
+
+Probes: [`kid-self-reward.cjs`](../../automation/probes/kid-self-reward.cjs) and [`kid-self-reward-rerun.cjs`](../../automation/probes/kid-self-reward-rerun.cjs). Evidence: [first run](evidence/2026-12-03-kid-self-reward-live.json), [rerun](evidence/2026-12-03-kid-self-reward-rerun-live.json). Kid state recorded before (read-only SQL, 22:49 UTC): 5 points, 0 stars, 1 point event, 2 badges, 1 collectible, 0 certificates, 0 attendance.
+
+| Attempt (as Kid, then as Parent) | Kid | Parent |
+|---|---|---|
+| Set own `kid_stats` points to 99,999 and stars to 999 | 403 | 403 |
+| Insert a 5,000-point event (rerun with the real columns; first attempt had a wrong column, discarded) | 403 | 403 |
+| Insert a badge / a certificate | 403 / 403 | 403 / 403 |
+| Mark the kid confirmed directly (skip the teacher) | 403 | 403 |
+| Staff functions on itself: `give_star`, `issue_certificate`, `award_collectible`, `check_in_kid`, `confirm_kid` | `not_allowed` × 5 | `not_allowed` × 5 |
+| `finish_arena_game('scramble', 1000000)` (a kid's normal call after a game), twice, then score `-50` | 200: returned 5 points, then 0, then 0 | `not_allowed` |
+
+Check afterwards (read-only SQL): stored Arena scores `[100000, 100000, 0]`, so the score is clamped to 0–100,000; points 5 → 10 (the one legitimate Arena play, 5 points once per game per day); point events 1 → 2 (that play); badges, collectibles, certificates and attendance unchanged; the kid's own row unchanged (same md5). The first Arena call in the first run used an invalid game name (`bad_game`), so it was rerun with a real one.
+
+**Conclusion:** no data from other clubs reaches parents or kids through the API, and neither can award rewards the rules do not give. All 22 valid attempts behaved as designed.
+
+QA accounts added: `qa_iso_parent_a` (Parent, club A), kid `shining-star-44` (club A). Kept for regression.

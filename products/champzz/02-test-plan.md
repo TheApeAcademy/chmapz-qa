@@ -19,7 +19,7 @@ Approach and reasoning: [`01-test-strategy.md`](01-test-strategy.md). The older 
 
 ## 3. Test items and coverage
 
-70 test cases in [`03-test-cases.md`](03-test-cases.md), grouped by risk. 60 product E2E tests and 1,142 pgTAP checks back them on staging; 9 probe scripts in `automation/probes/` back them on production.
+72 test cases in [`03-test-cases.md`](03-test-cases.md), grouped by risk. 60 product E2E tests and 1,142 pgTAP checks back them on staging; 13 probe scripts in `automation/probes/` back them on production.
 
 ## 4. Schedule (as executed)
 
@@ -36,6 +36,7 @@ Approach and reasoning: [`01-test-strategy.md`](01-test-strategy.md). The older 
 | 010 | 18:46–18:59 | Tenant isolation reads, writes, billing escalation | Production |
 | 011 | 19:02–19:06 | Database functions across clubs | Production |
 | 012 | 22:08–22:20 | Role matrix, exports | Production |
+| 013 | 22:47–22:55 | Parent and Kid tokens: reads, self-reward attempts | Production |
 
 ## 5. Entry criteria
 
@@ -68,6 +69,8 @@ Testing on production stops at once if a probe changes data it should not (detec
 | `qa_iso_admin_a` | Org Admin | QA Isolation Club A (`qa-isolation-a`) | 18:46 UTC | Kept for regression |
 | `qa_iso_admin_b` | Org Admin | QA Isolation Club B (`qa-isolation-b`) | 18:46 UTC | Kept for regression |
 | `qa_iso_teacher_a` | Teacher | QA Isolation Club A | 22:08 UTC | Kept for regression |
+| `qa_iso_parent_a` | Parent | QA Isolation Club A | 22:47 UTC | Kept for regression |
+| kid `shining-star-44` | Kid | QA Isolation Club A | 22:47 UTC | Kept for regression |
 
 Passwords are kept outside the repository. The QA clubs are on the Starter trial and are not listed publicly.
 
