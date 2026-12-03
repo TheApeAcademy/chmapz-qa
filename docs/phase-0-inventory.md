@@ -13,7 +13,7 @@ Date: 2026-12-03. Everything below was observed in this session (repo contents, 
 | `ZEBRAISH-` | Pitch decks, proposals, collaboration agreements (HTML, PDF, PPTX). Not a website codebase | 61eb0fc |
 | `BANKYS-PORTFOLIO` | **The real Zebraish product** (confirmed by the product owner 2026-12-03). npm-workspace monorepo: `apps/studio` (public site, `/start` configurator, Flutterwave checkout, webhook, client tracker, collaborator dashboard), `apps/admin` (founder admin with MFA, payments, payouts, audit log, cron routes), `packages/lib` (auth, rate limit, contact), 42 Supabase migrations. Read-only clone in this session | 5363ec1, 2026-10-08 |
 
-No ApeAcademy code repository is attached to this session.
+ApeAcademy code: `TheApeAcademy/DEPLOY-1` (confirmed by the product owner 2026-12-03): Vite + React app in `app/`, serverless `api/`, Supabase functions, browser extension. Last commit 3e719ba, 2026-04-11.
 
 ## 2. Live apps and backends
 
@@ -24,7 +24,7 @@ No ApeAcademy code repository is attached to this session.
 | Zebraish | zebraish.com and www.zebraish.com (308 to apex), Vercel project `bankys-portfolio` (Next.js) | `zebraish` (`rxyqoaucuwdgpbzgfjqp`), INACTIVE (paused) | Front end domain attached. With the backend paused, every feature that reads the database (login, `/start`, `/track`, dashboards, checkout) is expected to fail on live. Not yet verified: no network access from this session. Admin app domain unknown |
 | ApeAcademy | Several Vercel projects (`theapeacademy`, `the-ape-academy`, `the_ape_academy_v2`, others) | `theapeacademy`, INACTIVE | Being rebuilt; no code in this session |
 
-Reachability from this cloud session: **blocked**. The session's network proxy refused HTTPS to champzz.vercel.app and doberman-kappa.vercel.app (CONNECT 403). The environment allowlist needs updating before any live UI, API or security test can run from here.
+Reachability from this cloud session: **blocked until 2026-12-03 17:25 UTC**, then opened by a dedicated QA environment. Checked at 17:26 UTC: champzz.vercel.app 200, doberman-kappa.vercel.app 200, zebraish.com 200, saucedemo.com 200, restful-booker /ping 201. Earlier: The session's network proxy refused HTTPS to champzz.vercel.app and doberman-kappa.vercel.app (CONNECT 403). The environment allowlist needs updating before any live UI, API or security test can run from here.
 
 ## 3. Early observations (not yet findings; to be verified in Phase 2)
 

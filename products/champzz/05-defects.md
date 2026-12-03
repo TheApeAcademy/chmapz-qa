@@ -24,6 +24,8 @@ All found in Run 001 (pgTAP, local staging, 2026-12-03). Evidence: [evidence/202
 | TD-013 | Sign-out helper assumes a button on every page | 07-team-tools | Invite page has no sign-out | Medium | P2 | Open |
 | TD-014 | Motto locator not exact | 07-team-tools | Motto shown twice | Low | P3 | Open |
 
+| TD-015 | Trophy count test fails in December 2026 | 05-kids-core | Christmas Cup 2026 is awarded for any visit in December 2026 (migration `kids_core`). Test was calendar-dependent | Medium | P2 | Open |
+
 TD-009 and TD-010 are High: they stop the payment, webhook and cross-club isolation tests before their security assertions run.
 
 TD-003 and TD-007 are Medium: while they fail, a real regression in "pending clubs cannot issue join codes" or "drafts stay hidden on the public page" would go unnoticed.
@@ -38,7 +40,7 @@ TD-003 and TD-007 are Medium: while they fail, a real regression in "pending clu
 
 | ID | Question | Raised |
 |---|---|---|
-| Q-001 | After one visit a new kid holds 2 trophies (test expects 1). Is a second trophy on day one intended after the collectibles change of 2026-12-03? | 2026-12-03 |
+| Q-001 | After one visit a new kid holds 2 trophies (test expects 1). Is a second trophy on day one intended? | 2026-12-03. **Closed 2026-12-03**: owner expects one trophy, the next on another achievement. Investigation (local database, kid Ada) showed the two trophies are `welcome` and `christmas_cup_2026`; the second is the seasonal December 2026 trophy, which is another achievement. Product correct. Reclassified as TD-015 |
 
 ## Observations (not defects)
 
