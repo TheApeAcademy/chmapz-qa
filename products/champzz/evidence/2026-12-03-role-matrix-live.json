@@ -1,0 +1,659 @@
+{
+ "at": "2026-12-03T22:08:15.263Z",
+ "setup": {
+  "invite_created": true,
+  "invite_heading": false,
+  "after_accept": "/o/qa-isolation-a",
+  "reuse_alert": "This invite link has expired, been used, or been cancelled. Ask the club leader for a new one."
+ },
+ "matrix": [
+  {
+   "page": "/o/qa-isolation-a",
+   "kind": "staff",
+   "admin": {
+    "path": "/o/qa-isolation-a",
+    "status": 200,
+    "final": "/o/qa-isolation-a"
+   },
+   "teacher": {
+    "path": "/o/qa-isolation-a",
+    "status": 200,
+    "final": "/o/qa-isolation-a"
+   },
+   "other_club_admin": {
+    "path": "/o/qa-isolation-a",
+    "status": 404,
+    "final": "/o/qa-isolation-a"
+   },
+   "anonymous": {
+    "path": "/o/qa-isolation-a",
+    "status": 200,
+    "final": "/login"
+   }
+  },
+  {
+   "page": "/o/qa-isolation-a/arena",
+   "kind": "staff",
+   "admin": {
+    "path": "/o/qa-isolation-a/arena",
+    "status": 200,
+    "final": "/o/qa-isolation-a/arena"
+   },
+   "teacher": {
+    "path": "/o/qa-isolation-a/arena",
+    "status": 200,
+    "final": "/o/qa-isolation-a/arena"
+   },
+   "other_club_admin": {
+    "path": "/o/qa-isolation-a/arena",
+    "status": 404,
+    "final": "/o/qa-isolation-a/arena"
+   },
+   "anonymous": {
+    "path": "/o/qa-isolation-a/arena",
+    "status": 200,
+    "final": "/login"
+   }
+  },
+  {
+   "page": "/o/qa-isolation-a/assignments",
+   "kind": "staff",
+   "admin": {
+    "path": "/o/qa-isolation-a/assignments",
+    "status": 200,
+    "final": "/o/qa-isolation-a/assignments"
+   },
+   "teacher": {
+    "path": "/o/qa-isolation-a/assignments",
+    "status": 200,
+    "final": "/o/qa-isolation-a/assignments"
+   },
+   "other_club_admin": {
+    "path": "/o/qa-isolation-a/assignments",
+    "status": 404,
+    "final": "/o/qa-isolation-a/assignments"
+   },
+   "anonymous": {
+    "path": "/o/qa-isolation-a/assignments",
+    "status": 200,
+    "final": "/login"
+   }
+  },
+  {
+   "page": "/o/qa-isolation-a/buddy",
+   "kind": "staff",
+   "admin": {
+    "path": "/o/qa-isolation-a/buddy",
+    "status": 200,
+    "final": "/o/qa-isolation-a/buddy"
+   },
+   "teacher": {
+    "path": "/o/qa-isolation-a/buddy",
+    "status": 200,
+    "final": "/o/qa-isolation-a/buddy"
+   },
+   "other_club_admin": {
+    "path": "/o/qa-isolation-a/buddy",
+    "status": 404,
+    "final": "/o/qa-isolation-a/buddy"
+   },
+   "anonymous": {
+    "path": "/o/qa-isolation-a/buddy",
+    "status": 200,
+    "final": "/login"
+   }
+  },
+  {
+   "page": "/o/qa-isolation-a/certificates",
+   "kind": "staff",
+   "admin": {
+    "path": "/o/qa-isolation-a/certificates",
+    "status": 200,
+    "final": "/o/qa-isolation-a/certificates"
+   },
+   "teacher": {
+    "path": "/o/qa-isolation-a/certificates",
+    "status": 200,
+    "final": "/o/qa-isolation-a/certificates"
+   },
+   "other_club_admin": {
+    "path": "/o/qa-isolation-a/certificates",
+    "status": 404,
+    "final": "/o/qa-isolation-a/certificates"
+   },
+   "anonymous": {
+    "path": "/o/qa-isolation-a/certificates",
+    "status": 200,
+    "final": "/login"
+   }
+  },
+  {
+   "page": "/o/qa-isolation-a/checkin",
+   "kind": "staff",
+   "admin": {
+    "path": "/o/qa-isolation-a/checkin",
+    "status": 200,
+    "final": "/o/qa-isolation-a/checkin"
+   },
+   "teacher": {
+    "path": "/o/qa-isolation-a/checkin",
+    "status": 200,
+    "final": "/o/qa-isolation-a/checkin"
+   },
+   "other_club_admin": {
+    "path": "/o/qa-isolation-a/checkin",
+    "status": 404,
+    "final": "/o/qa-isolation-a/checkin"
+   },
+   "anonymous": {
+    "path": "/o/qa-isolation-a/checkin",
+    "status": 200,
+    "final": "/login"
+   }
+  },
+  {
+   "page": "/o/qa-isolation-a/events",
+   "kind": "staff",
+   "admin": {
+    "path": "/o/qa-isolation-a/events",
+    "status": 200,
+    "final": "/o/qa-isolation-a/events"
+   },
+   "teacher": {
+    "path": "/o/qa-isolation-a/events",
+    "status": 200,
+    "final": "/o/qa-isolation-a/events"
+   },
+   "other_club_admin": {
+    "path": "/o/qa-isolation-a/events",
+    "status": 404,
+    "final": "/o/qa-isolation-a/events"
+   },
+   "anonymous": {
+    "path": "/o/qa-isolation-a/events",
+    "status": 200,
+    "final": "/login"
+   }
+  },
+  {
+   "page": "/o/qa-isolation-a/hall",
+   "kind": "staff",
+   "admin": {
+    "path": "/o/qa-isolation-a/hall",
+    "status": 200,
+    "final": "/o/qa-isolation-a/hall"
+   },
+   "teacher": {
+    "path": "/o/qa-isolation-a/hall",
+    "status": 200,
+    "final": "/o/qa-isolation-a/hall"
+   },
+   "other_club_admin": {
+    "path": "/o/qa-isolation-a/hall",
+    "status": 404,
+    "final": "/o/qa-isolation-a/hall"
+   },
+   "anonymous": {
+    "path": "/o/qa-isolation-a/hall",
+    "status": 200,
+    "final": "/login"
+   }
+  },
+  {
+   "page": "/o/qa-isolation-a/insights",
+   "kind": "staff",
+   "admin": {
+    "path": "/o/qa-isolation-a/insights",
+    "status": 200,
+    "final": "/o/qa-isolation-a/insights"
+   },
+   "teacher": {
+    "path": "/o/qa-isolation-a/insights",
+    "status": 200,
+    "final": "/o/qa-isolation-a/insights"
+   },
+   "other_club_admin": {
+    "path": "/o/qa-isolation-a/insights",
+    "status": 404,
+    "final": "/o/qa-isolation-a/insights"
+   },
+   "anonymous": {
+    "path": "/o/qa-isolation-a/insights",
+    "status": 200,
+    "final": "/login"
+   }
+  },
+  {
+   "page": "/o/qa-isolation-a/lessons",
+   "kind": "staff",
+   "admin": {
+    "path": "/o/qa-isolation-a/lessons",
+    "status": 200,
+    "final": "/o/qa-isolation-a/lessons"
+   },
+   "teacher": {
+    "path": "/o/qa-isolation-a/lessons",
+    "status": 200,
+    "final": "/o/qa-isolation-a/lessons"
+   },
+   "other_club_admin": {
+    "path": "/o/qa-isolation-a/lessons",
+    "status": 404,
+    "final": "/o/qa-isolation-a/lessons"
+   },
+   "anonymous": {
+    "path": "/o/qa-isolation-a/lessons",
+    "status": 200,
+    "final": "/login"
+   }
+  },
+  {
+   "page": "/o/qa-isolation-a/media",
+   "kind": "staff",
+   "admin": {
+    "path": "/o/qa-isolation-a/media",
+    "status": 200,
+    "final": "/o/qa-isolation-a/media"
+   },
+   "teacher": {
+    "path": "/o/qa-isolation-a/media",
+    "status": 200,
+    "final": "/o/qa-isolation-a/media"
+   },
+   "other_club_admin": {
+    "path": "/o/qa-isolation-a/media",
+    "status": 404,
+    "final": "/o/qa-isolation-a/media"
+   },
+   "anonymous": {
+    "path": "/o/qa-isolation-a/media",
+    "status": 200,
+    "final": "/login"
+   }
+  },
+  {
+   "page": "/o/qa-isolation-a/messages",
+   "kind": "staff",
+   "admin": {
+    "path": "/o/qa-isolation-a/messages",
+    "status": 200,
+    "final": "/o/qa-isolation-a/messages"
+   },
+   "teacher": {
+    "path": "/o/qa-isolation-a/messages",
+    "status": 200,
+    "final": "/o/qa-isolation-a/messages"
+   },
+   "other_club_admin": {
+    "path": "/o/qa-isolation-a/messages",
+    "status": 404,
+    "final": "/o/qa-isolation-a/messages"
+   },
+   "anonymous": {
+    "path": "/o/qa-isolation-a/messages",
+    "status": 200,
+    "final": "/login"
+   }
+  },
+  {
+   "page": "/o/qa-isolation-a/moderation",
+   "kind": "staff",
+   "admin": {
+    "path": "/o/qa-isolation-a/moderation",
+    "status": 200,
+    "final": "/o/qa-isolation-a/moderation"
+   },
+   "teacher": {
+    "path": "/o/qa-isolation-a/moderation",
+    "status": 200,
+    "final": "/o/qa-isolation-a/moderation"
+   },
+   "other_club_admin": {
+    "path": "/o/qa-isolation-a/moderation",
+    "status": 404,
+    "final": "/o/qa-isolation-a/moderation"
+   },
+   "anonymous": {
+    "path": "/o/qa-isolation-a/moderation",
+    "status": 200,
+    "final": "/login"
+   }
+  },
+  {
+   "page": "/o/qa-isolation-a/posts",
+   "kind": "staff",
+   "admin": {
+    "path": "/o/qa-isolation-a/posts",
+    "status": 200,
+    "final": "/o/qa-isolation-a/posts"
+   },
+   "teacher": {
+    "path": "/o/qa-isolation-a/posts",
+    "status": 200,
+    "final": "/o/qa-isolation-a/posts"
+   },
+   "other_club_admin": {
+    "path": "/o/qa-isolation-a/posts",
+    "status": 404,
+    "final": "/o/qa-isolation-a/posts"
+   },
+   "anonymous": {
+    "path": "/o/qa-isolation-a/posts",
+    "status": 200,
+    "final": "/login"
+   }
+  },
+  {
+   "page": "/o/qa-isolation-a/quests",
+   "kind": "staff",
+   "admin": {
+    "path": "/o/qa-isolation-a/quests",
+    "status": 200,
+    "final": "/o/qa-isolation-a/quests"
+   },
+   "teacher": {
+    "path": "/o/qa-isolation-a/quests",
+    "status": 200,
+    "final": "/o/qa-isolation-a/quests"
+   },
+   "other_club_admin": {
+    "path": "/o/qa-isolation-a/quests",
+    "status": 404,
+    "final": "/o/qa-isolation-a/quests"
+   },
+   "anonymous": {
+    "path": "/o/qa-isolation-a/quests",
+    "status": 200,
+    "final": "/login"
+   }
+  },
+  {
+   "page": "/o/qa-isolation-a/quiz",
+   "kind": "staff",
+   "admin": {
+    "path": "/o/qa-isolation-a/quiz",
+    "status": 200,
+    "final": "/o/qa-isolation-a/quiz"
+   },
+   "teacher": {
+    "path": "/o/qa-isolation-a/quiz",
+    "status": 200,
+    "final": "/o/qa-isolation-a/quiz"
+   },
+   "other_club_admin": {
+    "path": "/o/qa-isolation-a/quiz",
+    "status": 404,
+    "final": "/o/qa-isolation-a/quiz"
+   },
+   "anonymous": {
+    "path": "/o/qa-isolation-a/quiz",
+    "status": 200,
+    "final": "/login"
+   }
+  },
+  {
+   "page": "/o/qa-isolation-a/quiz/bank",
+   "kind": "staff",
+   "admin": {
+    "path": "/o/qa-isolation-a/quiz/bank",
+    "status": 200,
+    "final": "/o/qa-isolation-a/quiz/bank"
+   },
+   "teacher": {
+    "path": "/o/qa-isolation-a/quiz/bank",
+    "status": 200,
+    "final": "/o/qa-isolation-a/quiz/bank"
+   },
+   "other_club_admin": {
+    "path": "/o/qa-isolation-a/quiz/bank",
+    "status": 404,
+    "final": "/o/qa-isolation-a/quiz/bank"
+   },
+   "anonymous": {
+    "path": "/o/qa-isolation-a/quiz/bank",
+    "status": 200,
+    "final": "/login"
+   }
+  },
+  {
+   "page": "/o/qa-isolation-a/search",
+   "kind": "staff",
+   "admin": {
+    "path": "/o/qa-isolation-a/search",
+    "status": 200,
+    "final": "/o/qa-isolation-a/search"
+   },
+   "teacher": {
+    "path": "/o/qa-isolation-a/search",
+    "status": 200,
+    "final": "/o/qa-isolation-a/search"
+   },
+   "other_club_admin": {
+    "path": "/o/qa-isolation-a/search",
+    "status": 404,
+    "final": "/o/qa-isolation-a/search"
+   },
+   "anonymous": {
+    "path": "/o/qa-isolation-a/search",
+    "status": 200,
+    "final": "/login"
+   }
+  },
+  {
+   "page": "/o/qa-isolation-a/tags",
+   "kind": "staff",
+   "admin": {
+    "path": "/o/qa-isolation-a/tags",
+    "status": 200,
+    "final": "/o/qa-isolation-a/tags"
+   },
+   "teacher": {
+    "path": "/o/qa-isolation-a/tags",
+    "status": 200,
+    "final": "/o/qa-isolation-a/tags"
+   },
+   "other_club_admin": {
+    "path": "/o/qa-isolation-a/tags",
+    "status": 404,
+    "final": "/o/qa-isolation-a/tags"
+   },
+   "anonymous": {
+    "path": "/o/qa-isolation-a/tags",
+    "status": 200,
+    "final": "/login"
+   }
+  },
+  {
+   "page": "/o/qa-isolation-a/talk",
+   "kind": "staff",
+   "admin": {
+    "path": "/o/qa-isolation-a/talk",
+    "status": 200,
+    "final": "/o/qa-isolation-a/talk"
+   },
+   "teacher": {
+    "path": "/o/qa-isolation-a/talk",
+    "status": 200,
+    "final": "/o/qa-isolation-a/talk"
+   },
+   "other_club_admin": {
+    "path": "/o/qa-isolation-a/talk",
+    "status": 404,
+    "final": "/o/qa-isolation-a/talk"
+   },
+   "anonymous": {
+    "path": "/o/qa-isolation-a/talk",
+    "status": 200,
+    "final": "/login"
+   }
+  },
+  {
+   "page": "/o/qa-isolation-a/verses",
+   "kind": "staff",
+   "admin": {
+    "path": "/o/qa-isolation-a/verses",
+    "status": 200,
+    "final": "/o/qa-isolation-a/verses"
+   },
+   "teacher": {
+    "path": "/o/qa-isolation-a/verses",
+    "status": 200,
+    "final": "/o/qa-isolation-a/verses"
+   },
+   "other_club_admin": {
+    "path": "/o/qa-isolation-a/verses",
+    "status": 404,
+    "final": "/o/qa-isolation-a/verses"
+   },
+   "anonymous": {
+    "path": "/o/qa-isolation-a/verses",
+    "status": 200,
+    "final": "/login"
+   }
+  },
+  {
+   "page": "/o/qa-isolation-a/audit",
+   "kind": "admin-only",
+   "admin": {
+    "path": "/o/qa-isolation-a/audit",
+    "status": 200,
+    "final": "/o/qa-isolation-a/audit"
+   },
+   "teacher": {
+    "path": "/o/qa-isolation-a/audit",
+    "status": 404,
+    "final": "/o/qa-isolation-a/audit"
+   },
+   "other_club_admin": {
+    "path": "/o/qa-isolation-a/audit",
+    "status": 404,
+    "final": "/o/qa-isolation-a/audit"
+   },
+   "anonymous": {
+    "path": "/o/qa-isolation-a/audit",
+    "status": 200,
+    "final": "/login"
+   }
+  },
+  {
+   "page": "/o/qa-isolation-a/seasons",
+   "kind": "admin-only",
+   "admin": {
+    "path": "/o/qa-isolation-a/seasons",
+    "status": 200,
+    "final": "/o/qa-isolation-a/seasons"
+   },
+   "teacher": {
+    "path": "/o/qa-isolation-a/seasons",
+    "status": 404,
+    "final": "/o/qa-isolation-a/seasons"
+   },
+   "other_club_admin": {
+    "path": "/o/qa-isolation-a/seasons",
+    "status": 404,
+    "final": "/o/qa-isolation-a/seasons"
+   },
+   "anonymous": {
+    "path": "/o/qa-isolation-a/seasons",
+    "status": 200,
+    "final": "/login"
+   }
+  },
+  {
+   "page": "/o/qa-isolation-a/settings",
+   "kind": "admin-only",
+   "admin": {
+    "path": "/o/qa-isolation-a/settings",
+    "status": 200,
+    "final": "/o/qa-isolation-a/settings"
+   },
+   "teacher": {
+    "path": "/o/qa-isolation-a/settings",
+    "status": 404,
+    "final": "/o/qa-isolation-a/settings"
+   },
+   "other_club_admin": {
+    "path": "/o/qa-isolation-a/settings",
+    "status": 404,
+    "final": "/o/qa-isolation-a/settings"
+   },
+   "anonymous": {
+    "path": "/o/qa-isolation-a/settings",
+    "status": 200,
+    "final": "/login"
+   }
+  },
+  {
+   "page": "/o/qa-isolation-a/team",
+   "kind": "admin-only",
+   "admin": {
+    "path": "/o/qa-isolation-a/team",
+    "status": 200,
+    "final": "/o/qa-isolation-a/team"
+   },
+   "teacher": {
+    "path": "/o/qa-isolation-a/team",
+    "status": 404,
+    "final": "/o/qa-isolation-a/team"
+   },
+   "other_club_admin": {
+    "path": "/o/qa-isolation-a/team",
+    "status": 404,
+    "final": "/o/qa-isolation-a/team"
+   },
+   "anonymous": {
+    "path": "/o/qa-isolation-a/team",
+    "status": 200,
+    "final": "/login"
+   }
+  },
+  {
+   "page": "/o/qa-isolation-a/export/kids",
+   "kind": "admin-only",
+   "admin": {
+    "path": "/o/qa-isolation-a/export/kids",
+    "status": null,
+    "final": "/o/qa-isolation-a/team"
+   },
+   "teacher": {
+    "path": "/o/qa-isolation-a/export/kids",
+    "status": 404,
+    "final": "/o/qa-isolation-a/export/kids"
+   },
+   "other_club_admin": {
+    "path": "/o/qa-isolation-a/export/kids",
+    "status": 404,
+    "final": "/o/qa-isolation-a/export/kids"
+   },
+   "anonymous": {
+    "path": "/o/qa-isolation-a/export/kids",
+    "status": 404,
+    "final": "/o/qa-isolation-a/export/kids"
+   }
+  },
+  {
+   "page": "/o/qa-isolation-a/export/attendance",
+   "kind": "admin-only",
+   "admin": {
+    "path": "/o/qa-isolation-a/export/attendance",
+    "status": null,
+    "final": "/o/qa-isolation-a/team"
+   },
+   "teacher": {
+    "path": "/o/qa-isolation-a/export/attendance",
+    "status": 404,
+    "final": "/o/qa-isolation-a/export/attendance"
+   },
+   "other_club_admin": {
+    "path": "/o/qa-isolation-a/export/attendance",
+    "status": 404,
+    "final": "/o/qa-isolation-a/export/attendance"
+   },
+   "anonymous": {
+    "path": "/o/qa-isolation-a/export/attendance",
+    "status": 404,
+    "final": "/o/qa-isolation-a/export/attendance"
+   }
+  }
+ ]
+}

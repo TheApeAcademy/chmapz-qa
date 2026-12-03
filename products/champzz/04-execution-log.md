@@ -211,3 +211,28 @@ Because a `security definer` function bypasses row-level security, each one must
 Evidence: [evidence/2026-12-03-rpc-cross-club-live.json](evidence/2026-12-03-rpc-cross-club-live.json).
 
 Not callable meaningfully on production (no target rows exist yet): concern replies/notes/status, upload moderation, team invite revoke/accept, teacher request decisions, verse recordings, quest steps, reading days. These are covered by the product's pgTAP suite on local staging (Run 003, 1,142 checks).
+
+## Run 012: Role matrix on production (R2)
+
+Expected access was taken from the code first: every staff page calls `requireOrgRole(slug, roles)` (`src/lib/auth/viewer.ts:94`), which returns 404 when the viewer has none of the roles; exports check for `org_admin` in `src/app/o/[org]/export/[kind]/route.ts`. Admin-only: `audit`, `seasons`, `settings`, `team`, both exports. Everything else under `/o/<club>`: Org Admin and Teacher.
+
+Setup (22:14 UTC, through the live UI): QA admin A created a single-use invite link; a new adult account `qa_iso_teacher_a` signed up and accepted it, landing on `/o/qa-isolation-a`. QA admin B then opened the same link and pressed Accept: refused with "This invite link has expired, been used, or been cancelled." (single-use works).
+
+Probe: [`automation/probes/role-matrix.cjs`](../../automation/probes/role-matrix.cjs). Evidence: [evidence/2026-12-03-role-matrix-live.json](evidence/2026-12-03-role-matrix-live.json).
+
+| Pages (club A) | Org Admin A | Teacher A | Org Admin of club B | Anonymous |
+|---|---|---|---|---|
+| 21 staff pages (home, arena, assignments, buddy, certificates, checkin, events, hall, insights, lessons, media, messages, moderation, posts, quests, quiz, quiz/bank, search, tags, talk, verses) | 200 on all | 200 on all | 404 on all | Sent to `/login` on all |
+| 4 admin-only pages (audit, seasons, settings, team) | 200 | **404** | 404 | Sent to `/login` |
+| 2 exports (kids, attendance CSV) | 200 `text/csv` | **404** | 404 | 404 |
+
+All 108 cells match the expected access: **0 defects**. Export check by direct request: [evidence/2026-12-03-export-access-live.json](evidence/2026-12-03-export-access-live.json).
+
+Related checks in the same run:
+
+| Check | Result |
+|---|---|
+| CSV injection in exports (names typed by parents and kids) | Pass (code): `cell()` prefixes a `'` to any value starting with `= + - @`, tab or CR, the OWASP-recommended neutralisation |
+| `/o/<club>/billing/return` has no sign-in check | By design: the query string is never trusted; `settleTransaction` re-verifies the transaction with Flutterwave and checks the amount against the stored checkout, same as the webhook (Run 007 showed forged webhooks are refused) |
+
+Not covered yet: Parent and Kid roles on production (need a kid registered through the join code; covered locally by e2e `08-parents.spec.ts` and `04-isolation.spec.ts`, Run 006).

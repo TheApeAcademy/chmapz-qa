@@ -1,0 +1,47 @@
+{
+ "at": "2026-12-03T22:09:56.369Z",
+ "out": [
+  {
+   "caller": "admin A",
+   "export": "kids",
+   "status": 200,
+   "type": "text/csv; charset=utf-8",
+   "first_line": "﻿first_name,last_initial,username,class,status,confirmed_at,joined_at,champ_poin"
+  },
+  {
+   "caller": "admin A",
+   "export": "attendance",
+   "status": 200,
+   "type": "text/csv; charset=utf-8",
+   "first_line": "﻿day,first_name,last_initial,username,checked_in_at,checked_out_at,note\r"
+  },
+  {
+   "caller": "teacher A",
+   "export": "kids",
+   "status": 404,
+   "type": "text/plain;charset=UTF-8",
+   "first_line": "Not found"
+  },
+  {
+   "caller": "teacher A",
+   "export": "attendance",
+   "status": 404,
+   "type": "text/plain;charset=UTF-8",
+   "first_line": "Not found"
+  },
+  {
+   "caller": "admin B",
+   "export": "kids",
+   "status": 404,
+   "type": "text/plain;charset=UTF-8",
+   "first_line": "Not found"
+  },
+  {
+   "caller": "admin B",
+   "export": "attendance",
+   "status": 404,
+   "type": "text/plain;charset=UTF-8",
+   "first_line": "Not found"
+  }
+ ]
+}
