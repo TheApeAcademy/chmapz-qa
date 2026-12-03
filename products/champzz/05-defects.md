@@ -42,6 +42,8 @@ TD-003 and TD-007 are Medium: while they fail, a real regression in "pending clu
 | ID | Question | Raised |
 |---|---|---|
 | Q-001 | After one visit a new kid holds 2 trophies (test expects 1). Is a second trophy on day one intended? | 2026-12-03. **Closed 2026-12-03**: owner expects one trophy, the next on another achievement. Investigation (local database, kid Ada) showed the two trophies are `welcome` and `christmas_cup_2026`; the second is the seasonal December 2026 trophy, which is another achievement. Product correct. Reclassified as TD-015 |
+| Q-002 | Sign-up "Your name": the browser limits it to 80 characters but the server accepts 120. Intended? (raised by the test-case generator from `signUpSchema` and the form) | 2026-12-03. **Closed 2026-12-03**: owner confirms intended. Not a defect |
+| Q-003 | Sign-up accepts a password of 8 spaces (not trimmed, meets the 8-character minimum). Acceptable? | 2026-12-03. **Closed 2026-12-03**: owner confirms acceptable. Not a defect |
 
 ## Observations (not defects)
 
