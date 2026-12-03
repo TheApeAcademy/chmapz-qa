@@ -22,6 +22,6 @@ export default defineConfig({
       testIgnore: /.*\.setup\.ts/,
     },
     // Spotify Web API (owner's own developer app). Run: npx playwright test --project=spotify-api
-    { name: 'spotify-api', testDir: './automation/playwright/tests/api/spotify' },
+    { name: 'spotify-api', testDir: './tests/api/spotify' },
   ],
 });
