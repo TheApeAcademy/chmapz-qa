@@ -47,3 +47,15 @@ Reachability from this cloud session: **blocked until 2026-12-03 17:25 UTC**, th
 ## 5. Blocked until answered
 
 See the question list sent to the product owner on 2026-12-03.
+
+## 6. Decisions log
+
+| Date | Decision |
+|---|---|
+| 2026-12-03 | Zebraish tested as zebraish.com only; backend stays paused; admin app is code review only (real visitor data) |
+| 2026-12-03 | Live accounts may be created on all owned apps; ZAP active scans and k6 allowed; `diag-*` functions may be called |
+| 2026-12-03 | DOBERMAN test budget follows the app's own free-tier limits per QA user per day: 3 EYES, 3 NOSE, 10 BRAIN, 3 NEWS |
+| 2026-12-03 | No Anthropic API key available: bots get an offline mode; AI mode marked Not run until a key exists |
+| 2026-12-03 | DEPLOY-1 kept (it is the ApeAcademy codebase) |
+| 2026-12-03 | Repository to be renamed `qa-engineering-portfolio` at the final roll-up |
+| 2026-12-03 | Stale tests in the Champzz repo fixed now (test files only), on the working branch for owner review |
