@@ -1,7 +1,7 @@
 // Role matrix on live Champzz: Org Admin vs Teacher vs anonymous vs other-club admin, across every staff page.
 // Expected access comes from the code (requireOrgRole lists in src/app/o/[org]/**/page.tsx and the export route).
 const { chromium } = require("playwright"); const fs = require("fs"); const crypto = require("crypto");
-const base = "https://champzz.vercel.app"; const accFile = "/tmp/claude-0/probe/private/iso-accounts.json";
+const base = "https://champzz.vercel.app"; const accFile = "/tmp/qa-probe/private/iso-accounts.json";
 const acc = JSON.parse(fs.readFileSync(accFile));
 const adminOnly = ["audit", "seasons", "settings", "team", "export/kids", "export/attendance"];
 const staff = ["", "arena", "assignments", "buddy", "certificates", "checkin", "events", "hall", "insights", "lessons", "media", "messages", "moderation", "posts", "quests", "quiz", "quiz/bank", "search", "tags", "talk", "verses"];

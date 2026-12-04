@@ -2,8 +2,8 @@
 
 ## Input
 
-- Report: [products/champzz/evidence/2026-12-03-e2e-local.json](../../../products/champzz/evidence/2026-12-03-e2e-local.json), the Playwright JSON report of Champzz Run 002 (60 tests, 46 passed, 14 failed, 2026-12-03 16:28 UTC, CHAMPZZ build `b49f153`).
-- Spec source: `/home/user/CHAMPZZ/tests/e2e` on the machine that ran the demo. This is the CHAMPZZ repository after test maintenance (Runs 003 to 006), not the `b49f153` version that produced the report.
+- Report: [products/champzz/evidence/2026-12-03-e2e-local.json](../../../products/champzz/evidence/2026-12-03-e2e-local.json), the Playwright JSON report of Champzz Run 002 (60 tests, 46 passed, 14 failed, 2026-12-03 16:28 UTC, CHAMPZZ build `34aa838`).
+- Spec source: `/home/user/CHAMPZZ/tests/e2e` on the machine that ran the demo. This is the CHAMPZZ repository after test maintenance (Runs 003 to 006), not the `34aa838` version that produced the report.
 
 ## Command
 
@@ -16,7 +16,7 @@ which runs:
 
 ```bash
 node src/cli.ts ../../products/champzz/evidence/2026-12-03-e2e-local.json --out demo/output \
-  --source-root /home/user/CHAMPZZ/tests/e2e --base-url http://localhost:3000 --commit b49f153 \
+  --source-root /home/user/CHAMPZZ/tests/e2e --base-url http://localhost:3000 --commit 34aa838 \
   --browser "Chromium, Pixel 7 profile" --env "Local staging (Champzz Run 002)" --id-prefix BUG --github-json
 ```
 
@@ -56,6 +56,6 @@ Differences, and why:
 - The bot does not decide whether a failure is a product, test or environment defect. 13 of the 14 failures in Run 002 were test or environment defects. The bot writes each one up as a candidate defect with a suggested severity, and a person decides.
 - Severity rules read the test title, so they rate what the test protects, not what broke. BUG-003 is Critical because one of its tests is the cross-club isolation test. The manual triage rated TD-010 High because the failure was in the sign-out step and stopped the isolation checks from running.
 - BUG-004 is High because the title contains "password" and "refused". A person can see that only the message wording changed.
-- **Steps:** the CHAMPZZ spec files changed after Run 002 (test maintenance). The bot compared the code frame in each error with the file on disk, found a mismatch for 9 of the 10 reports, and did not take steps from the changed files. It listed only the lines in the error's code frame and said so in each report. For BUG-007 (error inside a helper, stack points to `07-team-tools.spec.ts:43`) line 43 no longer calls `signOut`, so it fell back to the title. Only BUG-009 (`10-delight.spec.ts`, unchanged) has full steps from the source. Using the source at commit `b49f153` would give full steps for all 10. Not run: this session could not read the CHAMPZZ git history.
+- **Steps:** the CHAMPZZ spec files changed after Run 002 (test maintenance). The bot compared the code frame in each error with the file on disk, found a mismatch for 9 of the 10 reports, and did not take steps from the changed files. It listed only the lines in the error's code frame and said so in each report. For BUG-007 (error inside a helper, stack points to `07-team-tools.spec.ts:43`) line 43 no longer calls `signOut`, so it fell back to the title. Only BUG-009 (`10-delight.spec.ts`, unchanged) has full steps from the source. Using the source at commit `34aa838` would give full steps for all 10. Not run: this session could not read the CHAMPZZ git history.
 - Attachment paths (`error-context.md`) point to `/home/user/CHAMPZZ/test-results/`, which later runs overwrote. Each report says the file was not found on this machine.
 - Run 002 has no `test.step` calls and no tags, so steps come from source or code frames, and severity comes from titles only.

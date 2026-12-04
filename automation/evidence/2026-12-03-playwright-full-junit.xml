@@ -124,7 +124,7 @@
       18 |   });
       19 | }
       20 |
-        at /home/user/chmapz-qa/.claude/worktrees/agent-a2fb9c6a2af80a102/automation/playwright/tests/ui/champzz/a11y.spec.ts:17:75
+        at <repo>/automation/playwright/tests/ui/champzz/a11y.spec.ts:17:75
 
     attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
     ../test-results/a11y-A11Y-has-no-serious-or-critical-WCAG-2-1-AA-violations-champzz-chromium/test-failed-1.png
@@ -198,7 +198,7 @@
       18 |   });
       19 | }
       20 |
-        at /home/user/chmapz-qa/.claude/worktrees/agent-a2fb9c6a2af80a102/automation/playwright/tests/ui/champzz/a11y.spec.ts:17:75
+        at <repo>/automation/playwright/tests/ui/champzz/a11y.spec.ts:17:75
 
     attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
     ../test-results/a11y-A11Y-clubs-has-no-ser-f70e5-ical-WCAG-2-1-AA-violations-champzz-chromium/test-failed-1.png
@@ -268,7 +268,7 @@
       18 |   });
       19 | }
       20 |
-        at /home/user/chmapz-qa/.claude/worktrees/agent-a2fb9c6a2af80a102/automation/playwright/tests/ui/champzz/a11y.spec.ts:17:75
+        at <repo>/automation/playwright/tests/ui/champzz/a11y.spec.ts:17:75
 
     attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
     ../test-results/a11y-A11Y-safety-has-no-se-fc72b-ical-WCAG-2-1-AA-violations-champzz-chromium/test-failed-1.png

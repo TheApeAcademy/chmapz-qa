@@ -7,7 +7,7 @@ Approach and reasoning: [`01-test-strategy.md`](01-test-strategy.md). The older 
 | Field | Value |
 |---|---|
 | Product | Champzz, https://champzz.vercel.app |
-| Build under test | CHAMPZZ repo, branch `claude/test-account-setup-docs-nhallb`, commit `6a21775` (production build) for staging; production as deployed on 2026-12-03 (migrations up to `20261203154907`) |
+| Build under test | CHAMPZZ repo, `main`, commit `c2f4a73` (production build) for staging; production as deployed on 2026-12-03 (migrations up to `20261203154907`) |
 | Test window | 2026-12-03 |
 | Tester | Joshua Bankole |
 

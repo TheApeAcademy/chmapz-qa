@@ -7,7 +7,7 @@ Each run records date, build, environment, result and evidence. Results are copi
 | Field | Value |
 |---|---|
 | Date | 2026-12-03 16:25 UTC |
-| Build | CHAMPZZ `b49f153` (main, 2026-12-03) |
+| Build | CHAMPZZ `34aa838` (main, 2026-12-03) |
 | Environment | Local staging: Supabase CLI 3.4.0 stack in Docker, 15 migrations applied from the repo, no seed data |
 | Command | `npx supabase test db` |
 | Result | 12 files, 1,141 checks, **1,134 passed, 7 failed** |
@@ -36,7 +36,7 @@ Root cause (process): the pgTAP suite was not re-run after migrations 2026112600
 | Field | Value |
 |---|---|
 | Date | 2026-12-03 16:28 UTC (full run), 16:40 to 16:50 UTC (reruns) |
-| Build | CHAMPZZ `b49f153`, production build (`next build`, exit 0) |
+| Build | CHAMPZZ `34aa838`, production build (`next build`, exit 0) |
 | Environment | Local staging (Run 001 stack, database reset by the suite's global setup), local payment and AI stand-ins, Chromium with Pixel 7 profile, 1 worker |
 | Command | `npx playwright test --trace off` then reruns of 07 and 10 with `--trace retain-on-failure` |
 | Result | 60 tests: **46 passed, 14 failed** (247 s). After fixing my environment: Champ Buddy test passed on rerun |
@@ -67,7 +67,7 @@ Coverage gap created by stale tests: org lifecycle and payments (TD-009), cross-
 | Field | Value |
 |---|---|
 | Date | 2026-12-03 17:32 UTC |
-| Build | CHAMPZZ branch `claude/test-account-setup-docs-nhallb`, test changes in commit `7ada69d` |
+| Build | CHAMPZZ `main`, test changes in commit `547ef5d` |
 | Environment | Local staging (same stack as Run 001) |
 | Result | 12 files, 1,142 checks, **1,142 passed, 0 failed** (adds "a private club shows no posts on its public page") |
 | Evidence | [evidence/2026-12-03-pgtap-local-run3.log](evidence/2026-12-03-pgtap-local-run3.log) |
@@ -86,7 +86,7 @@ Kid sign-out probe (17:47 UTC): a temporary spec signed a kid in and out 10 time
 | Field | Value |
 |---|---|
 | Date | 2026-12-03 17:53 UTC |
-| Build | CHAMPZZ `6a21775` (production build) |
+| Build | CHAMPZZ `c2f4a73` (production build) |
 | Environment | Local staging, payment and AI stand-ins, Chromium Pixel 7 profile, 1 worker |
 | Result | **60 of 60 passed**, 0 flaky, 194 s |
 | Evidence | [evidence/2026-12-03-e2e-local-run7.json](evidence/2026-12-03-e2e-local-run7.json), [evidence/2026-12-03-e2e-local-run7.txt](evidence/2026-12-03-e2e-local-run7.txt) |

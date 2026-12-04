@@ -18,10 +18,10 @@ const base = "https://champzz.vercel.app";
     await p.getByRole("button", { name: "Create my club" }).click();
     await p.waitForURL(new RegExp(`/o/${slug}`), { waitUntil: "commit", timeout: 30000 }).catch(() => {});
     out[k] = { username, password, slug, landed: p.url() };
-    await p.screenshot({ path: `/tmp/claude-0/probe/iso-setup-${k}.png` });
+    await p.screenshot({ path: `/tmp/qa-probe/iso-setup-${k}.png` });
     await ctx.close();
   }
   await b.close();
-  fs.writeFileSync("/tmp/claude-0/probe/private/iso-accounts.json", JSON.stringify(out, null, 1));
+  fs.writeFileSync("/tmp/qa-probe/private/iso-accounts.json", JSON.stringify(out, null, 1));
   console.log(Object.fromEntries(Object.entries(out).map(([k, v]) => [k, { username: v.username, slug: v.slug, landed: v.landed }])));
 })();

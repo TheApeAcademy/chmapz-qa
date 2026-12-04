@@ -1,6 +1,6 @@
 # Champzz: Product analysis
 
-Sources: the CHAMPZZ repository at commit `b49f153` (routes, migrations, server actions), the live app at https://champzz.vercel.app, and the product's own docs (`docs/ARCHITECTURE.md`, `docs/DESIGN.md`, `docs/PAYMENTS.md`). Date: 2026-12-03.
+Sources: the CHAMPZZ repository at commit `34aa838` (routes, migrations, server actions), the live app at https://champzz.vercel.app, and the product's own docs (`docs/ARCHITECTURE.md`, `docs/DESIGN.md`, `docs/PAYMENTS.md`). Date: 2026-12-03.
 
 ## 1. What the product is
 

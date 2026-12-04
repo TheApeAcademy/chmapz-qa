@@ -13,7 +13,7 @@ async function attempt(label, email) {
   const msg = p.locator('[role="alert"]:not(#__next-route-announcer__), [role="status"]').first();
   await msg.waitFor({ timeout: 20000 }).catch(() => {});
   const text = (await msg.innerText().catch(() => "")).trim();
-  await p.screenshot({ path: `/tmp/claude-0/probe/enum-${label}.png` });
+  await p.screenshot({ path: `/tmp/qa-probe/enum-${label}.png` });
   out.push({ at: new Date().toISOString(), label, email, url: p.url(), message: text });
   await ctx.close();
 }

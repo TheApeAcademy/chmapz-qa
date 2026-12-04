@@ -7,7 +7,7 @@ Date: 2026-12-03. Everything below was observed in this session (repo contents, 
 | Repo | What it actually contains | Last commit |
 |---|---|---|
 | `chmapz-qa` | This QA repo. Champzz docs (TC-001 to TC-042), Playwright smoke/auth specs, Spotify case study (SP-TC-001 to 017), roadmap, rules of engagement, HANDOFF.md | b8e7651 |
-| `CHAMPZZ` | Next.js 16 + Supabase app. 15 migrations, 12 pgTAP test files, 14 Playwright e2e specs, seed scripts `scripts/test-club.sql` and `scripts/demo-clubs.sql` | b49f153, 2026-12-03 |
+| `CHAMPZZ` | Next.js 16 + Supabase app. 15 migrations, 12 pgTAP test files, 14 Playwright e2e specs, seed scripts `scripts/test-club.sql` and `scripts/demo-clubs.sql` | 34aa838, 2026-12-03 |
 | `DOBERMAN-` | Vite + React app, Chrome extension (MV3, `<all_urls>`), 4 edge functions, 1 migration | 53b33b3, 2026-06-02 |
 | `PM-PORTFOLIO-` | Personal PM portfolio site (React + Vite + Three.js). Not ApeAcademy | 3060a79 |
 | `ZEBRAISH-` | Pitch decks, proposals, collaboration agreements (HTML, PDF, PPTX). Not a website codebase | 61eb0fc |

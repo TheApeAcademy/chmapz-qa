@@ -5,7 +5,7 @@
 | Product | Champzz, multi-tenant platform for kids' clubs and children's ministries (https://champzz.vercel.app) |
 | Test window | 2026-12-03 |
 | Tester | Joshua Bankole |
-| Builds | Staging: CHAMPZZ `6a21775`; production as deployed on 2026-12-03 |
+| Builds | Staging: CHAMPZZ `c2f4a73`; production as deployed on 2026-12-03 |
 | Detailed records | Plan [`02`](02-test-plan.md), cases [`03`](03-test-cases.md), execution log [`04`](04-execution-log.md) (Runs 001–013), defects [`05`](05-defects.md), API [`06`](06-api-testing.md), security [`07`](07-security-assessment.md), accessibility [`08`](08-performance-accessibility.md) |
 
 ## 1. Recommendation

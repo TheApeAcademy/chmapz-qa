@@ -1,4 +1,4 @@
-const { chromium } = require("playwright"); const acc = JSON.parse(require("fs").readFileSync("/tmp/claude-0/probe/private/iso-accounts.json"));
+const { chromium } = require("playwright"); const acc = JSON.parse(require("fs").readFileSync("/tmp/qa-probe/private/iso-accounts.json"));
 (async () => { const b = await chromium.launch(); const out = [];
   for (const who of ["a", "t", "b"]) { const ctx = await b.newContext(); const p = await ctx.newPage();
     await p.goto("https://champzz.vercel.app/login"); await p.getByLabel("Email").fill(acc[who].username); await p.getByLabel("Password").fill(acc[who].password);

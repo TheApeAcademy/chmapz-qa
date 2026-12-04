@@ -14,4 +14,3 @@ test-results/
 playwright-report/
 
 case-studies/spotify/.env
-.claude/worktrees/
