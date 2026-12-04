@@ -19,11 +19,11 @@ Every claim usable on a CV or LinkedIn, with where to prove it. If it is not in 
 | 11 | Code review of 18 deployed serverless functions; 6 security findings (OWASP API Top 10) | `products/doberman/02-code-review-findings.md` (status: code review, not reproduced live) |
 | 12 | Wrote test plans and 113 manual test cases for Spotify, Amazon and Tinder; executed 17 Spotify cases (14 Pass, 3 Invalid) | `case-studies/` |
 | 13 | Test documentation to IEEE 829-style structure: strategy, plan, traced cases, execution log, defect reports, summary report | `products/champzz/` |
-| 14 | CI with GitHub Actions for Playwright, Selenium and unit tests | `.github/workflows/` (**claim only after it has run green on GitHub**) |
+| 14 | CI with GitHub Actions for Playwright, Selenium and unit tests, green on main | `.github/workflows/`; run 47284185858: Playwright 146 passed, 22 skipped (Spotify needs credentials); Selenium 18 run, 16 passed, 2 skipped (Champzz QA secrets not set); bot unit tests passed |
 
 ## Tools: claim only these
 
-Playwright (TypeScript), Selenium WebDriver 4 (Java), Cucumber (BDD/Gherkin), JUnit 5, Maven, Postman, Newman, axe-core, pgTAP, PostgreSQL / Supabase (RLS), Node.js, TypeScript, Vitest, Git, GitHub Actions (after the first green run).
+Playwright (TypeScript), Selenium WebDriver 4 (Java), Cucumber (BDD/Gherkin), JUnit 5, Maven, Postman, Newman, axe-core, pgTAP, PostgreSQL / Supabase (RLS), Node.js, TypeScript, Vitest, Git, GitHub Actions.
 
 ## Do not claim
 

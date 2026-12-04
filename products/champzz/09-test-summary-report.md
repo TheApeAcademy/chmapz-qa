@@ -53,7 +53,7 @@ Also recorded: 15 test defects (TD-001 to TD-015, all fixed), 2 environment defe
 | Storage buckets by direct URL (no objects on production yet) | Medium: private child uploads; covered only by staging E2E |
 | Lighthouse performance, k6 load | Low–Medium: mobile users on slow networks (R9) |
 | Real payments and real AI calls | Low: covered by stand-ins plus live negative checks |
-| CI on every push | Workflow added (`.github/workflows/tests.yml`); counts once it has run green on GitHub |
+| CI on every push | Green on main, run 47284185858: Playwright 146 passed and 22 skipped, Selenium 16 of 18 with 2 skipped (no QA credentials in CI), bot unit tests passed |
 
 ## 5. Lessons
 

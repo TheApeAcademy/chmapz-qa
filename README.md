@@ -47,4 +47,4 @@ cd automation/selenium-java && mvn -B test
 cd bots/bug-report-bot && npm ci && npm test
 ```
 
-CI: [`.github/workflows/tests.yml`](.github/workflows/tests.yml) runs Playwright and Selenium on every push; [`bots-unit-tests.yml`](.github/workflows/bots-unit-tests.yml) runs the bots' unit tests.
+CI: [`.github/workflows/tests.yml`](.github/workflows/tests.yml) runs Playwright and Selenium on every push; [`bots-unit-tests.yml`](.github/workflows/bots-unit-tests.yml) runs the bots' unit tests. Green on main ([run 47284185858](https://github.com/TheApeAcademy/qa-engineering-portfolio/actions/runs/47284185858)): Playwright 146 passed and 22 skipped, Selenium 16 of 18 scenarios passed with 2 skipped. The skipped tests need credentials that CI does not have yet.
