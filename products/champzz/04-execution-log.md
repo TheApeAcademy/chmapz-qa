@@ -2,6 +2,8 @@
 
 Each run records date, build, environment, result and evidence. Results are copied from tool output, never summarised upward.
 
+Note (2026-12-04): the CHAMPZZ repository history was re-authored after these runs (author names only; code unchanged). Commit IDs below are the new IDs: `b49f153` is now `34aa838`, `7ada69d` is now `547ef5d`, `6a21775` is now `c2f4a73`.
+
 ## Run 001: Database security and business-rule suite (pgTAP), baseline
 
 | Field | Value |
